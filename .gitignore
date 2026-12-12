@@ -9,3 +9,6 @@ __pycache__/
 # Accidental empty db created in data/ root
 data/*.db
 .claude/settings.local.json
+
+# Local review screenshots
+screenshots/

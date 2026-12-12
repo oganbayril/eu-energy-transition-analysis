@@ -1,0 +1,79 @@
+# Portfolio theme (oganbayril.com). Colours mirror utils/data_palette.py TOKENS.
+# Streamlit 1.56: [theme] holds shared options, [theme.light] / [theme.dark] the
+# per-mode colours. Fonts are self-hosted from dashboard/static (no third-party requests).
+
+[server]
+enableStaticServing = true
+
+[theme]
+font = "Inter, sans-serif"
+headingFont = "Fraunces, serif"
+baseRadius = "none"
+buttonRadius = "none"
+linkUnderline = true
+showSidebarBorder = true
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-latin.woff2"
+weight = "400 700"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-latin-ext.woff2"
+weight = "400 700"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[[theme.fontFaces]]
+family = "Fraunces"
+url = "app/static/fonts/Fraunces-latin.woff2"
+weight = "400 700"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Fraunces"
+url = "app/static/fonts/Fraunces-latin-ext.woff2"
+weight = "400 700"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[theme.light]
+backgroundColor = "#f6f1e7"           # paper
+secondaryBackgroundColor = "#ede6d7"  # wash (sidebar, expanders)
+textColor = "#33302a"                 # body
+primaryColor = "#9c2f17"              # accent (active tab, focus)
+linkColor = "#9c2f17"
+borderColor = "#d9d0bd"               # soft rule
+blueBackgroundColor = "#ede6d7"       # st.info box: flat wash, body text
+blueTextColor = "#33302a"
+codeBackgroundColor = "#ede6d7"
+# KPI deltas: no red/green. Good = blue, bad = orange (data_palette diverging ends),
+# neutral = muted (TOKENS).
+greenColor = "#135198"
+greenTextColor = "#135198"
+greenBackgroundColor = "#ede6d7"
+redColor = "#7a4400"
+redTextColor = "#7a4400"
+redBackgroundColor = "#ede6d7"
+# Neutral KPI delta (delta_color="off"): muted text on wash.
+grayTextColor = "#4a463e"
+grayBackgroundColor = "#ede6d7"
+
+[theme.dark]
+backgroundColor = "#16140f"
+secondaryBackgroundColor = "#201d17"
+textColor = "#d6cfbe"
+primaryColor = "#e8805a"
+linkColor = "#e8805a"
+borderColor = "#3a352b"
+blueBackgroundColor = "#201d17"
+blueTextColor = "#d6cfbe"
+codeBackgroundColor = "#201d17"
+greenColor = "#66a3ef"
+greenTextColor = "#66a3ef"
+greenBackgroundColor = "#201d17"
+redColor = "#d39256"
+redTextColor = "#d39256"
+redBackgroundColor = "#201d17"
+grayTextColor = "#b9b19f"
+grayBackgroundColor = "#201d17"
