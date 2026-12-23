@@ -1,7 +1,7 @@
 [project]
 name = "eu-energy-transition-analysis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Analysis of the EU energy transition, 2005-2024: dashboards, forecasting and panel regression"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

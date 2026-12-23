@@ -1,15 +1,13 @@
 import json
 import sys
+from contextlib import closing
 from pathlib import Path
 
-import pandas as pd
-import sqlite3
 import streamlit as st
 
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
-from utils.config import DB_PATH
 from utils.charts import (
     chart_yoy_renewable_growth,
     chart_yoy_fossil_vs_renewable,
@@ -25,6 +23,7 @@ from utils.charts import (
     chart_country_scorecard,
 )
 from utils import data_palette as dp
+from utils import queries
 from utils.plot_theme import THEMES, variants
 
 # ── Page config ───────────────────────────────────────────────────────────────
@@ -111,272 +110,21 @@ st.markdown(
 # ── Data loading (cached) ─────────────────────────────────────────────────────
 @st.cache_data
 def load_all():
-    conn = sqlite3.connect(DB_PATH)
+    with closing(queries.connect()) as conn:
+        return {
+            'yoy':       queries.yoy_changes(conn),
+            'eu':        queries.eu_trend(conn),
+            'countries': queries.country_trends(conn),
+            'germany':   queries.germany_transition(conn),
+            'scorecard': queries.country_scorecard(conn),
+        }
 
-    yoy_renewable = pd.read_sql("""
-        WITH eu_totals AS (
-            SELECT year, SUM(value_gwh) AS total_renewable
-            FROM renewables
-            WHERE energy_source = 'Renewables and biofuels'
-              AND balance_type = 'Primary production'
-            GROUP BY year
-        )
-        SELECT year,
-            ROUND(
-                (total_renewable - LAG(total_renewable) OVER (ORDER BY year))
-                / LAG(total_renewable) OVER (ORDER BY year) * 100,
-                2
-            ) AS yoy_change_pct
-        FROM eu_totals ORDER BY year
-    """, conn)
 
-    yoy_comparison = pd.read_sql("""
-        WITH fossil_totals AS (
-            SELECT year, SUM(value_gwh) AS total_fossil
-            FROM fossil_fuels WHERE balance_type = 'Gross available energy' GROUP BY year
-        ),
-        renewable_totals AS (
-            SELECT year, SUM(value_gwh) AS total_renewable
-            FROM renewables
-            WHERE energy_source = 'Renewables and biofuels'
-              AND balance_type = 'Primary production'
-            GROUP BY year
-        )
-        SELECT f.year,
-            ROUND(
-                (f.total_fossil - LAG(f.total_fossil) OVER (ORDER BY f.year))
-                / LAG(f.total_fossil) OVER (ORDER BY f.year) * 100, 2
-            ) AS fossil_yoy_pct,
-            ROUND(
-                (r.total_renewable - LAG(r.total_renewable) OVER (ORDER BY r.year))
-                / LAG(r.total_renewable) OVER (ORDER BY r.year) * 100, 2
-            ) AS renewable_yoy_pct
-        FROM fossil_totals f JOIN renewable_totals r ON f.year = r.year
-        ORDER BY f.year
-    """, conn)
-
-    rolling_dep = pd.read_sql("""
-        WITH
-        -- EU-wide rate: total net imports / total energy, so large countries weigh more
-        eu_dep AS (
-            SELECT year,
-                ROUND(
-                    (SUM(CASE WHEN balance_type = 'Imports' THEN value_gwh ELSE 0 END)
-                     - SUM(CASE WHEN balance_type = 'Exports' THEN value_gwh ELSE 0 END))
-                    / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100, 2
-                ) AS dependency_rate
-            FROM energy_dependency WHERE energy_source = 'Total' GROUP BY year
-        )
-        SELECT year, dependency_rate,
-            ROUND(AVG(dependency_rate) OVER (ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS rolling_avg
-        FROM eu_dep ORDER BY year
-    """, conn)
-
-    rolling_share = pd.read_sql("""
-        WITH country_renew AS (
-            SELECT year, country, SUM(value_gwh) AS renewable_gwh
-            FROM renewables WHERE energy_source = 'Renewables and biofuels'
-              AND balance_type = 'Primary production' GROUP BY year, country
-        ),
-        country_gae AS (
-            SELECT year, country, SUM(value_gwh) AS gae
-            FROM energy_dependency WHERE balance_type = 'Gross available energy'
-              AND energy_source = 'Total' GROUP BY year, country
-        ),
-        shares AS (
-            SELECT r.year, r.country,
-                ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
-            FROM country_renew r JOIN country_gae g ON r.year = g.year AND r.country = g.country
-        )
-        SELECT year, country,
-            ROUND(AVG(renewable_share) OVER (PARTITION BY country ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS rolling_share
-        FROM shares
-        WHERE country IN ('Germany', 'France', 'Italy', 'Denmark')
-        ORDER BY country, year
-    """, conn)
-
-    germany_indexed = pd.read_sql("""
-        WITH nuclear AS (
-            SELECT year, value_gwh AS nuclear_gwh FROM renewables
-            WHERE country = 'Germany' AND energy_source = 'Nuclear heat' AND balance_type = 'Primary production'
-        ),
-        renew AS (
-            SELECT year, value_gwh AS renewable_gwh FROM renewables
-            WHERE country = 'Germany' AND energy_source = 'Renewables and biofuels' AND balance_type = 'Primary production'
-        ),
-        fossil AS (
-            SELECT year, SUM(value_gwh) AS fossil_gwh FROM fossil_fuels
-            WHERE country = 'Germany' AND balance_type = 'Gross available energy' GROUP BY year
-        ),
-        dep AS (
-            SELECT year,
-                ROUND(
-                    (SUM(CASE WHEN balance_type = 'Imports' THEN value_gwh ELSE 0 END)
-                     - SUM(CASE WHEN balance_type = 'Exports' THEN value_gwh ELSE 0 END))
-                    / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100, 2
-                ) AS dependency_rate
-            FROM energy_dependency WHERE country = 'Germany' AND energy_source = 'Total' GROUP BY year
-        ),
-        combined AS (
-            SELECT n.year, n.nuclear_gwh, r.renewable_gwh, f.fossil_gwh, d.dependency_rate
-            FROM nuclear n JOIN renew r ON n.year = r.year JOIN fossil f ON n.year = f.year JOIN dep d ON n.year = d.year
-        )
-        SELECT year,
-            ROUND(nuclear_gwh     / FIRST_VALUE(nuclear_gwh)     OVER (ORDER BY year) * 100, 1) AS nuclear_idx,
-            ROUND(renewable_gwh   / FIRST_VALUE(renewable_gwh)   OVER (ORDER BY year) * 100, 1) AS renewable_idx,
-            ROUND(fossil_gwh      / FIRST_VALUE(fossil_gwh)      OVER (ORDER BY year) * 100, 1) AS fossil_idx,
-            ROUND(dependency_rate / FIRST_VALUE(dependency_rate) OVER (ORDER BY year) * 100, 1) AS dependency_idx
-        FROM combined ORDER BY year
-    """, conn)
-
-    germany_gap = pd.read_sql("""
-        WITH germany_annual AS (
-            SELECT year,
-                SUM(CASE WHEN energy_source = 'Nuclear heat'            THEN value_gwh ELSE 0 END) AS nuclear_gwh,
-                SUM(CASE WHEN energy_source = 'Renewables and biofuels' THEN value_gwh ELSE 0 END) AS renewable_gwh
-            FROM renewables WHERE country = 'Germany' AND balance_type = 'Primary production' GROUP BY year
-        ),
-        annual_changes AS (
-            SELECT year,
-                nuclear_gwh   - LAG(nuclear_gwh)   OVER (ORDER BY year) AS nuclear_yoy,
-                renewable_gwh - LAG(renewable_gwh) OVER (ORDER BY year) AS renewable_yoy
-            FROM germany_annual
-        )
-        SELECT year,
-            ROUND(SUM(nuclear_yoy)   OVER (ORDER BY year) / 1e6, 3) AS nuclear_loss_cumulative,
-            ROUND(SUM(renewable_yoy) OVER (ORDER BY year) / 1e6, 3) AS renewable_gain_cumulative
-        FROM annual_changes ORDER BY year
-    """, conn)
-
-    archetype_share = pd.read_sql("""
-        WITH country_renew AS (
-            SELECT year, country, SUM(value_gwh) AS renewable_gwh FROM renewables
-            WHERE energy_source = 'Renewables and biofuels' AND balance_type = 'Primary production'
-            GROUP BY year, country
-        ),
-        country_gae AS (
-            SELECT year, country, SUM(value_gwh) AS gae FROM energy_dependency
-            WHERE balance_type = 'Gross available energy' AND energy_source = 'Total'
-            GROUP BY year, country
-        )
-        SELECT r.year, r.country,
-            ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
-        FROM country_renew r JOIN country_gae g ON r.year = g.year AND r.country = g.country
-        WHERE r.country IN ('Germany', 'France', 'Italy', 'Denmark')
-        ORDER BY r.country, r.year
-    """, conn)
-
-    archetype_dep = pd.read_sql("""
-        SELECT year, country,
-            ROUND(
-                (SUM(CASE WHEN balance_type = 'Imports' THEN value_gwh ELSE 0 END)
-                 - SUM(CASE WHEN balance_type = 'Exports' THEN value_gwh ELSE 0 END))
-                / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100,
-                2
-            ) AS dependency_rate
-        FROM energy_dependency
-        WHERE energy_source = 'Total' AND country IN ('Germany', 'France', 'Italy', 'Denmark')
-        GROUP BY year, country ORDER BY country, year
-    """, conn)
-
-    archetype_rank = pd.read_sql("""
-        WITH country_renew AS (
-            SELECT year, country, SUM(value_gwh) AS renewable_gwh FROM renewables
-            WHERE energy_source = 'Renewables and biofuels' AND balance_type = 'Primary production'
-            GROUP BY year, country
-        ),
-        country_gae AS (
-            SELECT year, country, SUM(value_gwh) AS gae FROM energy_dependency
-            WHERE balance_type = 'Gross available energy' AND energy_source = 'Total'
-            GROUP BY year, country
-        ),
-        shares AS (
-            SELECT r.year, r.country,
-                ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
-            FROM country_renew r JOIN country_gae g ON r.year = g.year AND r.country = g.country
-        ),
-        ranked AS (
-            SELECT year, country,
-                RANK() OVER (PARTITION BY year ORDER BY renewable_share DESC) AS rank
-            FROM shares
-        )
-        SELECT year, country, rank FROM ranked
-        WHERE country IN ('Germany', 'France', 'Italy', 'Denmark')
-        ORDER BY country, year
-    """, conn)
-
-    eu_share_trend = pd.read_sql("""
-        WITH eu_renew AS (
-            SELECT year, SUM(value_gwh) AS renewable_gwh FROM renewables
-            WHERE energy_source = 'Renewables and biofuels' AND balance_type = 'Primary production'
-            GROUP BY year
-        ),
-        eu_gae AS (
-            SELECT year, SUM(value_gwh) AS gae FROM energy_dependency
-            WHERE balance_type = 'Gross available energy' AND energy_source = 'Total'
-            GROUP BY year
-        ),
-        shares AS (
-            SELECT r.year, ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
-            FROM eu_renew r JOIN eu_gae g ON r.year = g.year
-        )
-        SELECT year, renewable_share,
-            ROUND(AVG(renewable_share) OVER (ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS rolling_share
-        FROM shares ORDER BY year
-    """, conn)
-
-    fossil_absolute = pd.read_sql("""
-        SELECT year, ROUND(SUM(value_gwh) / 1e6, 3) AS fossil_gwh_m
-        FROM fossil_fuels WHERE balance_type = 'Gross available energy'
-        GROUP BY year ORDER BY year
-    """, conn)
-
-    country_scorecard = pd.read_sql("""
-        WITH country_renew AS (
-            SELECT year, country, SUM(value_gwh) AS renewable_gwh FROM renewables
-            WHERE energy_source = 'Renewables and biofuels' AND balance_type = 'Primary production'
-            GROUP BY year, country
-        ),
-        country_gae AS (
-            SELECT year, country, SUM(value_gwh) AS gae FROM energy_dependency
-            WHERE balance_type = 'Gross available energy' AND energy_source = 'Total'
-            GROUP BY year, country
-        ),
-        shares AS (
-            SELECT r.year, r.country,
-                ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
-            FROM country_renew r JOIN country_gae g ON r.year = g.year AND r.country = g.country
-        )
-        SELECT country,
-            MAX(CASE WHEN year = (SELECT MIN(year) FROM shares) THEN renewable_share END) AS share_2005,
-            MAX(CASE WHEN year = (SELECT MAX(year) FROM shares) THEN renewable_share END) AS share_2024,
-            ROUND(
-                MAX(CASE WHEN year = (SELECT MAX(year) FROM shares) THEN renewable_share END)
-                - MAX(CASE WHEN year = (SELECT MIN(year) FROM shares) THEN renewable_share END),
-                2
-            ) AS growth
-        FROM shares GROUP BY country
-        HAVING share_2005 IS NOT NULL AND share_2024 IS NOT NULL
-        ORDER BY growth DESC
-    """, conn)
-
-    conn.close()
-    return {
-        'yoy_renewable':    yoy_renewable,
-        'yoy_comparison':   yoy_comparison,
-        'rolling_dep':      rolling_dep,
-        'rolling_share':    rolling_share,
-        'germany_indexed':  germany_indexed,
-        'germany_gap':      germany_gap,
-        'archetype_share':  archetype_share,
-        'archetype_dep':    archetype_dep,
-        'archetype_rank':   archetype_rank,
-        'eu_share_trend':   eu_share_trend,
-        'fossil_absolute':  fossil_absolute,
-        'scorecard':        country_scorecard,
-    }
-
-data = load_all()
+try:
+    data = load_all()
+except FileNotFoundError as error:
+    st.error(str(error))
+    st.stop()
 
 # ── Header ────────────────────────────────────────────────────────────────────
 st.title("EU Energy Transition Analysis")
@@ -388,13 +136,24 @@ st.markdown(
 st.divider()
 
 # ── KPI row ───────────────────────────────────────────────────────────────────
+first, last = data['eu'].iloc[0], data['eu'].iloc[-1]
+first_year, last_year = int(first['year']), int(last['year'])
+period = f"{first_year} → {last_year}"
+energy_change = (last['energy_gwh_m'] / first['energy_gwh_m'] - 1) * 100
+dependency_change = last['dependency_rate'] - first['dependency_rate']
+share_change = last['renewable_share'] - first['renewable_share']
+
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("EU energy consumption", "−19%", "2005 → 2024", delta_color="off", delta_arrow="off")  # neutral
-k2.metric("Import dependency (2024)", "57.3%", "-0.5pp vs 2005", delta_color="inverse")  # falling is good
-k3.metric("EU renewable share (2024)", "19.8%", "+12.6pp vs 2005")
-k4.metric("Wind production growth", "7×", "2005 → 2024")
+k1.metric("EU energy consumption", f"{energy_change:+.0f}%".replace('-', '−'), period, delta_color="off", delta_arrow="off")  # neutral
+# The deltas keep an ASCII hyphen, so Streamlit reads them as negative.
+k2.metric(f"Import dependency ({last_year})", f"{last['dependency_rate']:.1f}%", f"{dependency_change:+.1f}pp vs {first_year}", delta_color="inverse")  # falling is good
+k3.metric(f"EU renewable share ({last_year})", f"{last['renewable_share']:.1f}%", f"{share_change:+.1f}pp vs {first_year}")
+k4.metric("Wind production growth", f"{last['wind_gwh_m'] / first['wind_gwh_m']:.0f}×", period)
 
 st.divider()
+
+# The dependency chart (tabs 2 and 6) expects the rolling column to be called rolling_avg.
+eu_dependency = data['eu'].rename(columns={'rolling_dependency': 'rolling_avg'})
 
 # ── Tabs ──────────────────────────────────────────────────────────────────────
 tabs = st.tabs([
@@ -416,9 +175,10 @@ with tabs[0]:
     )
     col1, col2 = st.columns(2)
     with col1:
-        show_chart('yoy_renewable', chart_yoy_renewable_growth, data['yoy_renewable'])
+        show_chart('yoy_renewable', chart_yoy_renewable_growth,
+                   data['yoy'].rename(columns={'renewable_yoy_pct': 'yoy_change_pct'}))
     with col2:
-        show_chart('yoy_comparison', chart_yoy_fossil_vs_renewable, data['yoy_comparison'])
+        show_chart('yoy_comparison', chart_yoy_fossil_vs_renewable, data['yoy'])
 
 # ── Tab 2: Rolling averages ───────────────────────────────────────────────────
 with tabs[1]:
@@ -433,11 +193,11 @@ with tabs[1]:
     )
     col1, col2 = st.columns(2)
     with col1:
-        show_chart('rolling_dep', chart_rolling_dependency, data['rolling_dep'])
+        show_chart('rolling_dep', chart_rolling_dependency, eu_dependency)
     with col2:
         show_chart(
             'rolling_share', chart_rolling_renewable_share,
-            data['rolling_share'], ['Germany', 'France', 'Italy', 'Denmark'],
+            data['countries'], ['Germany', 'France', 'Italy', 'Denmark'],
         )
 
 # ── Tab 3: Germany indexed ────────────────────────────────────────────────────
@@ -449,7 +209,7 @@ with tabs[2]:
         "fossil fuel use declined to ~70% — yet the dependency rate ended 10% *above* 2005, "
         "so Germany is more reliant on imports than it was at the start."
     )
-    show_chart('germany_indexed', chart_germany_indexed, data['germany_indexed'])
+    show_chart('germany_indexed', chart_germany_indexed, data['germany'])
 
 # ── Tab 4: Germany gap ────────────────────────────────────────────────────────
 with tabs[3]:
@@ -459,7 +219,7 @@ with tabs[3]:
         "Renewable gains exceeded nuclear losses in most years, but the gap reopened in 2022–2024 "
         "as the final reactors shut down. By 2024: +0.38M GWh renewable gain vs −0.49M GWh nuclear loss."
     )
-    show_chart('germany_gap', chart_germany_gap, data['germany_gap'])
+    show_chart('germany_gap', chart_germany_gap, data['germany'])
 
 # ── Tab 5: Archetypes ─────────────────────────────────────────────────────────
 with tabs[4]:
@@ -482,10 +242,10 @@ with tabs[4]:
     )
     col1, col2 = st.columns(2)
     with col1:
-        show_chart('archetype_share', chart_archetype_renewable_share, data['archetype_share'])
-        show_chart('archetype_rank', chart_archetype_rank, data['archetype_rank'])
+        show_chart('archetype_share', chart_archetype_renewable_share, data['countries'])
+        show_chart('archetype_rank', chart_archetype_rank, data['countries'])
     with col2:
-        show_chart('archetype_dep', chart_archetype_dependency, data['archetype_dep'])
+        show_chart('archetype_dep', chart_archetype_dependency, data['countries'])
 
 # ── Tab 6: Reality check ──────────────────────────────────────────────────────
 with tabs[5]:
@@ -505,10 +265,10 @@ with tabs[5]:
     )
     col1, col2 = st.columns(2)
     with col1:
-        show_chart('eu_share_trend', chart_eu_renewable_share_trend, data['eu_share_trend'])
+        show_chart('eu_share_trend', chart_eu_renewable_share_trend, data['eu'])
     with col2:
-        show_chart('rolling_dep_tab6', chart_rolling_dependency, data['rolling_dep'])
-    show_chart('fossil_absolute', chart_absolute_fossil_consumption, data['fossil_absolute'])
+        show_chart('rolling_dep_tab6', chart_rolling_dependency, eu_dependency)
+    show_chart('fossil_absolute', chart_absolute_fossil_consumption, data['eu'])
     st.markdown(
         "**Who actually moved?** Estonia (+33pp) and Latvia (+32pp) lead the EU scorecard -- "
         "Baltic states, not the large western economies that dominate the policy narrative. "
