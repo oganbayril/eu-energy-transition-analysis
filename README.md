@@ -68,7 +68,7 @@ The contrast is the finding. **Renewable share** has a strong trend a linear mod
 
 Additional findings:
 - **Denmark Paradox** — Denmark led EU renewable growth yet flipped from a net energy exporter (-51% dependency) to a net importer (+38%) over the period. North Sea fossil reserves depleted faster than wind could compensate — electricity and oil/gas serve different end uses. A country can lead on renewables and still become more import-dependent.
-- **Germany** — completed nuclear phaseout by 2024 but energy dependency *rose* to 110.1 (index: 2005=100) despite tripling renewables
+- **Germany** — completed nuclear phaseout by 2024 but energy dependency *rose* to 110.1 (index: 2005=100) even though renewables grew 2.8×
 - **Estonia** led EU renewable growth (+33.1pp), **Malta** lagged (+1.8pp)
 - Post-2015 divergence: renewable YoY growth accelerated while fossil YoY consistently declined
 
