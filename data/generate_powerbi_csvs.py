@@ -51,17 +51,16 @@ eu_trend = pd.read_sql("""
         SELECT r.year, ROUND(r.renewable_gwh / NULLIF(g.gae, 0) * 100, 2) AS renewable_share
         FROM eu_renew r JOIN eu_gae g ON r.year = g.year
     ),
-    country_dep AS (
-        SELECT year, country,
+    -- EU-wide rate: total net imports / total energy, so large countries weigh more.
+    -- The column keeps the name avg_dependency because the .pbix refers to it.
+    eu_dep AS (
+        SELECT year,
             ROUND(
                 (SUM(CASE WHEN balance_type = 'Imports' THEN value_gwh ELSE 0 END)
                  - SUM(CASE WHEN balance_type = 'Exports' THEN value_gwh ELSE 0 END))
                 / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100, 2
-            ) AS dependency_rate
-        FROM energy_dependency WHERE energy_source = 'Total' GROUP BY year, country
-    ),
-    eu_dep AS (
-        SELECT year, ROUND(AVG(dependency_rate), 2) AS avg_dependency FROM country_dep GROUP BY year
+            ) AS avg_dependency
+        FROM energy_dependency WHERE energy_source = 'Total' GROUP BY year
     ),
     fossil_abs AS (
         SELECT year, ROUND(SUM(value_gwh) / 1e6, 3) AS fossil_gwh_m

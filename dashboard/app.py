@@ -156,23 +156,20 @@ def load_all():
     """, conn)
 
     rolling_dep = pd.read_sql("""
-        WITH country_dep AS (
-            SELECT year, country,
+        WITH
+        -- EU-wide rate: total net imports / total energy, so large countries weigh more
+        eu_dep AS (
+            SELECT year,
                 ROUND(
                     (SUM(CASE WHEN balance_type = 'Imports' THEN value_gwh ELSE 0 END)
                      - SUM(CASE WHEN balance_type = 'Exports' THEN value_gwh ELSE 0 END))
-                    / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100,
-                    2
+                    / NULLIF(SUM(CASE WHEN balance_type = 'Gross available energy' THEN value_gwh ELSE 0 END), 0) * 100, 2
                 ) AS dependency_rate
-            FROM energy_dependency WHERE energy_source = 'Total' GROUP BY year, country
-        ),
-        eu_avg AS (
-            SELECT year, ROUND(AVG(dependency_rate), 2) AS avg_dependency
-            FROM country_dep GROUP BY year
+            FROM energy_dependency WHERE energy_source = 'Total' GROUP BY year
         )
-        SELECT year, avg_dependency,
-            ROUND(AVG(avg_dependency) OVER (ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS rolling_avg
-        FROM eu_avg ORDER BY year
+        SELECT year, dependency_rate,
+            ROUND(AVG(dependency_rate) OVER (ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS rolling_avg
+        FROM eu_dep ORDER BY year
     """, conn)
 
     rolling_share = pd.read_sql("""
@@ -393,7 +390,7 @@ st.divider()
 # ── KPI row ───────────────────────────────────────────────────────────────────
 k1, k2, k3, k4 = st.columns(4)
 k1.metric("EU energy consumption", "−19%", "2005 → 2024", delta_color="off", delta_arrow="off")  # neutral
-k2.metric("Import dependency (2024)", "56.0%", "-1.4pp vs 2005", delta_color="inverse")  # falling is good
+k2.metric("Import dependency (2024)", "57.3%", "-0.5pp vs 2005", delta_color="inverse")  # falling is good
 k3.metric("EU renewable share (2024)", "19.8%", "+12.6pp vs 2005")
 k4.metric("Wind production growth", "7×", "2005 → 2024")
 
@@ -429,7 +426,7 @@ with tabs[1]:
     st.markdown(
         "A 3-year rolling average smooths out single-year shocks (COVID 2020, gas crisis 2022) "
         "to reveal the underlying trend. "
-        "EU dependency peaked at 61% during the 2022 energy crisis before partially recovering -- "
+        "EU dependency peaked at 62.5% during the 2022 energy crisis before partially recovering -- "
         "but even post-crisis it sits at nearly the same level as 2005. "
         "Denmark stands out: its renewable share grew fastest of the four archetypes, "
         "yet its dependency story is far more complicated than the headline suggests (see tab 5)."
@@ -449,7 +446,7 @@ with tabs[2]:
     st.markdown(
         "All metrics indexed to 2005 = 100, so they can be compared on the same scale. "
         "Nuclear reached zero by 2024, renewables grew to ~2.8× their 2005 level, "
-        "fossil imports declined to ~70% — yet the dependency rate ended 10% *above* 2005, "
+        "fossil fuel use declined to ~70% — yet the dependency rate ended 10% *above* 2005, "
         "meaning the phaseout permanently raised Germany's import exposure."
     )
     show_chart('germany_indexed', chart_germany_indexed, data['germany_indexed'])
@@ -497,8 +494,8 @@ with tabs[5]:
         "The EU nearly tripled its renewable share from 7.2% to 19.8% over 19 years -- "
         "and absolute fossil consumption fell from ~15M to ~10.4M GWh, confirming real displacement. "
         "But look at both charts below together: while renewable share climbed steadily, "
-        "EU import dependency went from 57.5% in 2005 to 56.0% in 2024 -- "
-        "a reduction of just **1.4 percentage points** after nearly two decades of investment. "
+        "EU import dependency went from 57.8% in 2005 to 57.3% in 2024 -- "
+        "a reduction of just **0.5 percentage points** after nearly two decades of investment. "
         "Import dependency is shaped by far more than renewable share alone -- "
         "domestic fossil production, nuclear policy, total demand, and trade patterns all move it. "
         "Several countries that built renewables aggressively also closed nuclear plants over the same period, "

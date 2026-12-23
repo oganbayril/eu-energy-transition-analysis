@@ -54,7 +54,7 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 
 EU renewable share nearly tripled from 7.2% to 19.8% over 19 years, and absolute fossil consumption fell from ~15M to ~10.4M GWh — confirming real displacement.
 
-However, EU import dependency only fell from 57.5% to 56.0% (-1.4pp) over the same period. Import dependency is shaped by far more than renewable share alone — domestic fossil production, nuclear policy, total demand, and trade patterns all move it. Several countries that built renewables aggressively also closed nuclear plants, pushing dependency in the opposite direction.
+However, EU import dependency only fell from 57.8% to 57.3% (-0.5pp) over the same period. (This is the EU-wide rate: total net imports divided by total gross available energy.) Import dependency is shaped by far more than renewable share alone — domestic fossil production, nuclear policy, total demand, and trade patterns all move it. Several countries that built renewables aggressively also closed nuclear plants, pushing dependency in the opposite direction.
 
 **What the data can say:** renewables grew substantially and fossil consumption fell in real terms.
 
@@ -64,7 +64,7 @@ However, EU import dependency only fell from 57.5% to 56.0% (-1.4pp) over the sa
 
 The forecasting notebook extends the analysis with a first machine-learning workflow, deliberately kept simple given only 20 annual data points. It forecasts two EU metrics and contrasts the results: a time-ordered train/test split (2005–2018 train, 2019–2024 test), a naive persistence baseline, linear regression, and an overfitting demonstration, all evaluated with MAE/RMSE/MAPE.
 
-The contrast is the finding. **Renewable share** has a strong trend a linear model rides easily — it cuts test error to ~1/5 of the naive baseline (MAE 0.6 vs 3.0pp, train R²=0.97) and projects ~23% by 2030. **Dependency rate** resists prediction: the naive baseline *beats* the trend model (R²=0.28), because — exactly as the analysis concluded — dependency is driven by many forces at once with no single direction. The ML restates the project's central finding in predictive terms: one metric carries signal a simple model can ride, the other does not, and honest evaluation is what tells them apart.
+The contrast is the finding. **Renewable share** has a strong trend a linear model rides easily — it cuts test error to ~1/5 of the naive baseline (MAE 0.6 vs 3.0pp, train R²=0.97) and projects ~23% by 2030. **Dependency rate** resists prediction: the naive baseline *beats* the trend model (MAE 1.9 vs 3.2pp, train R²=0.11), because — exactly as the analysis concluded — dependency is driven by many forces at once with no single direction. The ML restates the project's central finding in predictive terms: one metric carries signal a simple model can ride, the other does not, and honest evaluation is what tells them apart.
 
 Additional findings:
 - **Denmark Paradox** — Denmark led EU renewable growth yet flipped from a net energy exporter (-51% dependency) to a net importer (+38%) over the period. North Sea fossil reserves depleted faster than wind could compensate — electricity and oil/gas serve different end uses. A country can lead on renewables and still become more import-dependent.
@@ -89,25 +89,25 @@ uv run python data/generate_powerbi_csvs.py
 
 ### Data Enrichment (notebook 05)
 
-The first four notebooks treat each country as a single time series. Notebook 05 builds a 27-country panel by pulling two additional dimensions from the Eurostat Statistics REST API: GDP per capita (PPS, chain-linked) and household electricity prices (€/kWh, band 2 500–4 999 kWh/year). Both datasets are fetched programmatically, parsed from Eurostat's SDMX-JSON format, cleaned, and merged with the existing energy data into a `country_panel` table in SQLite — 485 rows covering 2007–2024.
+The first four notebooks treat each country as a single time series. Notebook 05 builds a 27-country panel by pulling two additional dimensions from the Eurostat Statistics REST API: GDP per capita (PPS, current prices) and household electricity prices (€/kWh, band 2 500–4 999 kWh/year). Both datasets are fetched programmatically, parsed from Eurostat's SDMX-JSON format, cleaned, and merged with the existing energy data into a `country_panel` table in SQLite — 485 rows covering 2007–2024.
 
-The enrichment is validated with six sanity checks before being stored: price range bounds, the 2022 German energy crisis spike, GDP plausibility, Luxembourg's known outlier status, absence of duplicates, and Sweden's high renewable baseline.
+The enrichment is validated with seven sanity checks before being stored: price range bounds, the 2022 German energy crisis spike, GDP plausibility, Luxembourg's known outlier status, absence of duplicates, Sweden's high renewable baseline, and an exact match with the renewable shares used in the dashboards.
 
 ### Panel Regression (notebook 06)
 
 The final notebook uses the enriched panel to explain *why* some countries transition faster. A regularised linear model — country fixed effects (26 dummies, Austria as reference) plus three continuous predictors — is evaluated with expanding-window cross-validation: each fold trains on all years up to *t* and tests on *t+1*, avoiding any leakage of future data.
 
 Key findings:
-- **Persistence is a hard baseline** — renewable share shifts by only 1–2 pp per year per country; the structural model's value is in explaining cross-country differences, not year-to-year increments.
-- **Electricity price (+1.4 pp per SD)** — the strongest positive driver: higher consumer prices correlate with greater investment in self-generation and renewables.
-- **GDP per capita (−1.4 pp per SD)** — negative *within* countries: economic boom years increase total energy demand, with fossil peaker plants dispatched to meet peaks, diluting renewable share.
-- **Latvia and Estonia** structurally over-perform their economic characteristics; **Luxembourg and Denmark** under-perform relative to Austria's hydro-dominant 96% baseline.
-- **Lasso zeroes out only France** (28/29 features kept) — France's moderate, stable renewable share is well-explained by the continuous predictors alone.
+- **Persistence is a hard baseline** — renewable share shifts by only about 1.2 pp per year per country, so "same as last year" (MAE 1.2 pp) beats both Ridge (2.1 pp) and Lasso (2.6 pp). The model describes differences between countries; it is not a better forecaster.
+- **Time trend (+3.2 pp per SD, roughly +0.6 pp per year)** — the largest of the three continuous predictors: most of the growth is a steady rise shared across the EU.
+- **Electricity price (+1.7 pp per SD, about €0.065/kWh)** — higher household prices go together with higher renewable shares. This is an association; the model does not show which causes which.
+- **GDP per capita (−0.8 pp per SD)** — a weak effect that Lasso drops entirely, the only one of 29 features it removes. Once country and time are accounted for, GDP adds little. GDP is in current prices, so it also carries inflation.
+- **Country effects** — **Latvia, Sweden and Finland** sit above Austria (the reference country) after accounting for the three predictors; **Malta, Belgium, Cyprus, Luxembourg and the Netherlands** sit furthest below.
 
 ## Data Sources
 
 - [Eurostat Energy Balances (nrg_bal_c)](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_bal_c) — energy dependency, imports/exports, fossil and renewable production (GWh, 2005–2024)
-- [Eurostat National Accounts (nama_10_pc)](https://ec.europa.eu/eurostat/databrowser/product/view/nama_10_pc) — GDP per capita in PPS (chain-linked, EU27=100 base)
+- [Eurostat National Accounts (nama_10_pc)](https://ec.europa.eu/eurostat/databrowser/product/view/nama_10_pc) — GDP per capita in PPS (current prices, EU27 from 2020)
 - [Eurostat Electricity Prices (nrg_pc_204)](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_pc_204) — household electricity prices by band (€/kWh, 2007–2024)
 - [UNHCR/HDX](https://data.humdata.org) — supplementary country data
 
