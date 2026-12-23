@@ -143,7 +143,7 @@ def chart_germany_indexed(df, theme="light"):
     traces = [
         ('nuclear_idx',     'Nuclear',          COLORS['nuclear']),
         ('renewable_idx',   'Renewables',       COLORS['renewables']),
-        ('fossil_idx',      'Fossil imports',   COLORS['fossil']),
+        ('fossil_idx',      'Fossil fuels',     COLORS['fossil']),
         ('dependency_idx',  'Dependency rate',  COLORS['dependency']),
     ]
 
