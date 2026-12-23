@@ -147,7 +147,8 @@ k1, k2, k3, k4 = st.columns(4)
 k1.metric("EU energy consumption", f"{energy_change:+.0f}%".replace('-', '−'), period, delta_color="off", delta_arrow="off")  # neutral
 # The deltas keep an ASCII hyphen, so Streamlit reads them as negative.
 k2.metric(f"Import dependency ({last_year})", f"{last['dependency_rate']:.1f}%", f"{dependency_change:+.1f}pp vs {first_year}", delta_color="inverse")  # falling is good
-k3.metric(f"EU renewable share ({last_year})", f"{last['renewable_share']:.1f}%", f"{share_change:+.1f}pp vs {first_year}")
+k3.metric(f"EU renewable share ({last_year})", f"{last['renewable_share']:.1f}%", f"{share_change:+.1f}pp vs {first_year}",
+          help="Share of all energy available in the EU. The EU's official figure (25.2% in 2024) is higher because it is measured against final energy consumption only.")
 k4.metric("Wind production growth", f"{last['wind_gwh_m'] / first['wind_gwh_m']:.0f}×", period)
 
 st.divider()
@@ -219,6 +220,12 @@ with tabs[3]:
         "Renewable gains exceeded nuclear losses in most years, but the gap reopened in 2022–2024 "
         "as the final reactors shut down. By 2024: +0.38M GWh renewable gain vs −0.49M GWh nuclear loss."
     )
+    st.info(
+        "**Measured as electricity, the answer is yes.** This chart uses primary energy, which counts nuclear as the heat "
+        "a reactor produces, about three times the electricity that comes out. Wind and solar are counted as electricity. "
+        "Comparing electricity only, renewables had gained 0.22M GWh by 2024 while nuclear had lost 0.16M GWh, "
+        "and renewables were ahead in every year since 2006."
+    )
     show_chart('germany_gap', chart_germany_gap, data['germany'])
 
 # ── Tab 5: Archetypes ─────────────────────────────────────────────────────────
@@ -251,7 +258,8 @@ with tabs[4]:
 with tabs[5]:
     st.subheader("EU Green Energy Reality Check")
     st.markdown(
-        "The EU nearly tripled its renewable share from 7.2% to 19.8% over 19 years -- "
+        "The EU nearly tripled its renewable share from 7.2% to 19.8% of all available energy over 19 years "
+        "(the EU's official figure, 25.2%, is measured against final consumption only) -- "
         "and absolute fossil consumption fell from ~15M to ~10.4M GWh, confirming real displacement. "
         "But look at both charts below together: while renewable share climbed steadily, "
         "EU import dependency went from 57.8% in 2005 to 57.3% in 2024 -- "
@@ -272,7 +280,9 @@ with tabs[5]:
     st.markdown(
         "**Who actually moved?** Estonia (+33pp) and Latvia (+32pp) lead the EU scorecard -- "
         "Baltic states, not the large western economies that dominate the policy narrative. "
-        "Germany ranks 9th despite being the most discussed case."
+        "Germany ranks 9th despite being the most discussed case. "
+        "The ranking counts renewable energy where it is produced, including exports. "
+        "Counting what is available for use in each country instead, Denmark leads (+28pp), ahead of Estonia (+25pp)."
     )
     show_chart('scorecard', chart_country_scorecard, data['scorecard'])
 

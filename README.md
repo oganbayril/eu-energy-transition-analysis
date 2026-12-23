@@ -53,7 +53,7 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 
 ## Key Findings & Interpretation
 
-EU renewable share nearly tripled from 7.2% to 19.8% over 19 years, and absolute fossil consumption fell from ~15M to ~10.4M GWh — confirming real displacement.
+EU renewable share nearly tripled from 7.2% to 19.8% over 19 years, and absolute fossil consumption fell from ~15M to ~10.4M GWh — confirming real displacement. (This is the share of all available energy. The EU's official figure, 25.2% in 2024, is measured against final consumption only.)
 
 However, EU import dependency only fell from 57.8% to 57.3% (-0.5pp) over the same period. (This is the EU-wide rate: total net imports divided by total gross available energy.) Import dependency is shaped by far more than renewable share alone — domestic fossil production, nuclear policy, total demand, and trade patterns all move it. Several countries that built renewables aggressively also closed nuclear plants, pushing dependency in the opposite direction.
 
@@ -68,9 +68,10 @@ The forecasting notebook extends the analysis with a first machine-learning work
 The contrast is the finding. **Renewable share** has a strong trend a linear model rides easily — it cuts test error to ~1/5 of the naive baseline (MAE 0.6 vs 3.0pp, train R²=0.97) and projects ~23% by 2030. **Dependency rate** resists prediction: the naive baseline *beats* the trend model (MAE 1.9 vs 3.2pp, train R²=0.11), because — exactly as the analysis concluded — dependency is driven by many forces at once with no single direction. The ML restates the project's central finding in predictive terms: one metric carries signal a simple model can ride, the other does not, and honest evaluation is what tells them apart.
 
 Additional findings:
-- **Denmark Paradox** — Denmark led EU renewable growth yet flipped from a net energy exporter (-51% dependency) to a net importer (+38%) over the period. North Sea fossil reserves depleted faster than wind could compensate — electricity and oil/gas serve different end uses. A country can lead on renewables and still become more import-dependent.
+- **Denmark Paradox** — Denmark is one of the EU's strongest renewable growers, yet it flipped from a net energy exporter (-51% dependency) to a net importer (+38%) over the period. North Sea fossil reserves depleted faster than wind could compensate — electricity and oil/gas serve different end uses. A country can lead on renewables and still become more import-dependent.
 - **Germany** — completed nuclear phaseout by 2024 but energy dependency *rose* to 110.1 (index: 2005=100) even though renewables grew 2.8×
-- **Estonia** led EU renewable growth (+33.1pp), **Malta** lagged (+1.8pp)
+- **Did renewables replace German nuclear?** It depends on how nuclear is counted. In primary energy, which counts reactor heat, renewables fell ~0.11M GWh short by 2024. Measured as electricity, they more than covered it: +0.22M GWh against −0.16M GWh.
+- **Estonia** led EU renewable growth (+33.1pp), **Malta** lagged (+1.8pp). This counts energy where it is produced, including exports; counting what is available for use in each country, Denmark leads (+28.4pp)
 - Post-2015 divergence: renewable YoY growth accelerated while fossil YoY consistently declined
 
 ## How to Run
@@ -106,14 +107,15 @@ Key findings:
 - **Time trend (+3.2 pp per SD, roughly +0.6 pp per year)** — the largest of the three continuous predictors: most of the growth is a steady rise shared across the EU.
 - **Electricity price (+1.7 pp per SD, about €0.065/kWh)** — higher household prices go together with higher renewable shares. This is an association; the model does not show which causes which.
 - **GDP per capita (−0.8 pp per SD)** — a weak effect that Lasso drops entirely, the only one of 29 features it removes. Once country and time are accounted for, GDP adds little. GDP is in current prices, so it also carries inflation.
-- **Country effects** — **Latvia, Sweden and Finland** sit above Austria (the reference country) after accounting for the three predictors; **Malta, Belgium, Cyprus, Luxembourg and the Netherlands** sit furthest below.
+- **Country effects** — **Latvia, Sweden and Finland** sit above Austria (the reference country) after accounting for the three predictors; **Malta, Belgium, Cyprus, Luxembourg and the Netherlands** sit furthest below. Latvia's lead is partly due to counting exported renewable energy.
 
 ## Data Sources
 
 - [Eurostat Energy Balances (nrg_bal_c)](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_bal_c) — energy dependency, imports/exports, fossil and renewable production (GWh, 2005–2024)
 - [Eurostat National Accounts (nama_10_pc)](https://ec.europa.eu/eurostat/databrowser/product/view/nama_10_pc) — GDP per capita in PPS (current prices, EU27 from 2020)
 - [Eurostat Electricity Prices (nrg_pc_204)](https://ec.europa.eu/eurostat/databrowser/product/view/nrg_pc_204) — household electricity prices by band (€/kWh, 2007–2024)
-- [UNHCR/HDX](https://data.humdata.org) — supplementary country data
+
+Definitions, decisions and known data issues: [DATA_NOTES.md](DATA_NOTES.md).
 
 ## Tech Stack
 
