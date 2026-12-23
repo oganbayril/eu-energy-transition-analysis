@@ -77,16 +77,16 @@ def chart_yoy_fossil_vs_renewable(df, theme="light"):
 
 def chart_rolling_dependency(df, theme="light"):
     """
-    Line chart of EU average dependency rate with a 3-year rolling average
+    Line chart of the EU-wide (energy-weighted) dependency rate with a 3-year rolling average
     overlaid on the raw annual values.
 
-    Expected df columns: year, avg_dependency, rolling_avg
+    Expected df columns: year, dependency_rate, rolling_avg
     """
     COLORS = series_colors(theme)
     fig = go.Figure()
     fig.add_trace(go.Scatter(
-        x=df['year'], y=df['avg_dependency'],
-        name='Annual average',
+        x=df['year'], y=df['dependency_rate'],
+        name='Annual rate',
         line=dict(color=COLORS['dependency'], width=1, dash='dot'),
     ))
     fig.add_trace(go.Scatter(
@@ -95,7 +95,7 @@ def chart_rolling_dependency(df, theme="light"):
         line=dict(color=COLORS['dependency'], width=3),
     ))
     fig.update_layout(
-        title='EU Average Energy Dependency Rate',
+        title='EU Energy Dependency Rate',
         xaxis_title=None,
         yaxis_title='Dependency Rate (%)',
         legend=dict(orientation='h', yanchor='bottom', y=1.02, xanchor='right', x=1),
