@@ -30,6 +30,7 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 │   ├── 04_forecasting.ipynb          # ML forecasting (train/test, baselines, evaluation)
 │   ├── 05_data_enrichment.ipynb      # Eurostat API: GDP & electricity price panel
 │   └── 06_modeling.ipynb             # Panel regression, Ridge/Lasso, expanding-window CV
+├── tests/                            # Data, dashboard and notebook checks
 └── utils/                            # Shared utility functions
 ```
 
@@ -85,6 +86,9 @@ uv run streamlit run dashboard/app.py
 
 # Regenerate Power BI CSVs
 uv run python data/generate_powerbi_csvs.py
+
+# Run the checks (also run on GitHub for every pull request)
+uv run pytest
 ```
 
 ### Data Enrichment (notebook 05)
