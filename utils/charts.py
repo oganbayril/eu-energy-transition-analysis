@@ -172,8 +172,9 @@ def chart_germany_gap(df, theme="light"):
     Expected df columns: year, nuclear_loss_cumulative, renewable_gain_cumulative
     """
     COLORS = series_colors(theme)
-    # nuclear_loss_cumulative is negative (nuclear declined); negate for display
-    nuclear_loss = df['nuclear_loss_cumulative'].abs()
+    # nuclear_loss_cumulative is negative (nuclear declined); flip the sign for display.
+    # Not abs(): nuclear rose slightly in 2006, which must not show as a loss.
+    nuclear_loss = -df['nuclear_loss_cumulative']
 
     fig = go.Figure()
     fig.add_trace(go.Scatter(

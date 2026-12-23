@@ -447,7 +447,7 @@ with tabs[2]:
         "All metrics indexed to 2005 = 100, so they can be compared on the same scale. "
         "Nuclear reached zero by 2024, renewables grew to ~2.8× their 2005 level, "
         "fossil fuel use declined to ~70% — yet the dependency rate ended 10% *above* 2005, "
-        "meaning the phaseout permanently raised Germany's import exposure."
+        "so Germany is more reliant on imports than it was at the start."
     )
     show_chart('germany_indexed', chart_germany_indexed, data['germany_indexed'])
 
