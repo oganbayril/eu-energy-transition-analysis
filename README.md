@@ -8,7 +8,7 @@ An end-to-end data analysis and machine learning project examining the EU's ener
 Interactive web dashboard with time series analysis, country archetypes, and rolling averages.
 
 **Power BI** — `dashboard/eu-energy-transition-analysis.pbix`
-5-page BI dashboard with dynamic DAX measures, synchronized slicers, and conditional formatting.
+5-page BI dashboard with dynamic DAX measures, synchronized slicers, and conditional formatting. It opens in Power BI Desktop. **Refresh** reads the CSV files in `data/powerbi/` from this repo's `main` branch on GitHub, so it works on any computer (choose "Anonymous" if asked how to connect).
 
 ## Project Structure
 
@@ -89,7 +89,7 @@ uv run streamlit run dashboard/app.py
 # Refresh the raw energy data from Eurostat (what to run next is listed in the script)
 uv run python data/download_energy_data.py
 
-# Regenerate Power BI CSVs
+# Regenerate Power BI CSVs (once they are on main, refresh the .pbix and save it)
 uv run python data/generate_powerbi_csvs.py
 
 # Run the checks (also run on GitHub for every pull request)
