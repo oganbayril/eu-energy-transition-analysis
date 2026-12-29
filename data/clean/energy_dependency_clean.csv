@@ -4,21 +4,21 @@ Exports,Total,Austria,2006,38614.345
 Exports,Total,Austria,2007,45452.897
 Exports,Total,Austria,2008,48449.491
 Exports,Total,Austria,2009,48748.58
-Exports,Total,Austria,2010,47955.359
-Exports,Total,Austria,2011,47535.014
-Exports,Total,Austria,2012,54067.142
-Exports,Total,Austria,2013,51555.857
-Exports,Total,Austria,2014,53741.713
-Exports,Total,Austria,2015,58172.866
-Exports,Total,Austria,2016,57474.653
-Exports,Total,Austria,2017,61484.878
-Exports,Total,Austria,2018,64236.713
-Exports,Total,Austria,2019,65538.201
+Exports,Total,Austria,2010,47955.369
+Exports,Total,Austria,2011,47535.024
+Exports,Total,Austria,2012,54067.132
+Exports,Total,Austria,2013,51555.376
+Exports,Total,Austria,2014,54029.756
+Exports,Total,Austria,2015,58172.55
+Exports,Total,Austria,2016,57474.635
+Exports,Total,Austria,2017,61483.734
+Exports,Total,Austria,2018,64235.901
+Exports,Total,Austria,2019,65537.323
 Exports,Total,Austria,2020,64041.118
 Exports,Total,Austria,2021,62715.422
 Exports,Total,Austria,2022,48209.051
-Exports,Total,Austria,2023,57508.69
-Exports,Total,Austria,2024,62312.922
+Exports,Total,Austria,2023,57196.53
+Exports,Total,Austria,2024,62143.902
 Exports,Total,Belgium,2005,318269.933
 Exports,Total,Belgium,2006,301858.75
 Exports,Total,Belgium,2007,312098.801
@@ -31,13 +31,13 @@ Exports,Total,Belgium,2013,345789.114
 Exports,Total,Belgium,2014,367327.564
 Exports,Total,Belgium,2015,364757.903
 Exports,Total,Belgium,2016,363424.788
-Exports,Total,Belgium,2017,411135.228
-Exports,Total,Belgium,2018,402695.766
-Exports,Total,Belgium,2019,442314.505
+Exports,Total,Belgium,2017,411135.203
+Exports,Total,Belgium,2018,402695.741
+Exports,Total,Belgium,2019,442314.53
 Exports,Total,Belgium,2020,369281.978
-Exports,Total,Belgium,2021,417951.86
+Exports,Total,Belgium,2021,417951.835
 Exports,Total,Belgium,2022,445287.866
-Exports,Total,Belgium,2023,462459.239
+Exports,Total,Belgium,2023,462459.214
 Exports,Total,Belgium,2024,431171.449
 Exports,Total,Bulgaria,2005,39262.756
 Exports,Total,Bulgaria,2006,52308.926
@@ -84,8 +84,8 @@ Exports,Total,Czechia,2006,105160.218
 Exports,Total,Czechia,2007,105647.452
 Exports,Total,Czechia,2008,99140.304
 Exports,Total,Czechia,2009,101697.819
-Exports,Total,Czechia,2010,105825.361
-Exports,Total,Czechia,2011,102314.983
+Exports,Total,Czechia,2010,105825.37
+Exports,Total,Czechia,2011,102314.992
 Exports,Total,Czechia,2012,100775.913
 Exports,Total,Czechia,2013,97215.251
 Exports,Total,Czechia,2014,97533.846
@@ -97,8 +97,8 @@ Exports,Total,Czechia,2019,75126.405
 Exports,Total,Czechia,2020,64371.406
 Exports,Total,Czechia,2021,78267.987
 Exports,Total,Czechia,2022,75792.412
-Exports,Total,Czechia,2023,66166.999
-Exports,Total,Czechia,2024,63640.831
+Exports,Total,Czechia,2023,66169.716
+Exports,Total,Czechia,2024,63642.983
 Exports,Total,Germany,2005,585534.59
 Exports,Total,Germany,2006,559596.551
 Exports,Total,Germany,2007,572184.387
@@ -118,7 +118,7 @@ Exports,Total,Germany,2020,375224.364
 Exports,Total,Germany,2021,417738.546
 Exports,Total,Germany,2022,448586.154
 Exports,Total,Germany,2023,393336.459
-Exports,Total,Germany,2024,436749.715
+Exports,Total,Germany,2024,442128.636
 Exports,Total,Denmark,2005,283142.285
 Exports,Total,Denmark,2006,262031.141
 Exports,Total,Denmark,2007,227796.678
@@ -136,9 +136,9 @@ Exports,Total,Denmark,2018,137973.757
 Exports,Total,Denmark,2019,128285.688
 Exports,Total,Denmark,2020,125200.865
 Exports,Total,Denmark,2021,131447.456
-Exports,Total,Denmark,2022,117648.551
-Exports,Total,Denmark,2023,177518.298
-Exports,Total,Denmark,2024,178178.608
+Exports,Total,Denmark,2022,117648.536
+Exports,Total,Denmark,2023,177518.327
+Exports,Total,Denmark,2024,178174.644
 Exports,Total,Estonia,2005,6258.979
 Exports,Total,Estonia,2006,6144.296
 Exports,Total,Estonia,2007,9421.861
@@ -176,9 +176,9 @@ Exports,Total,Greece,2018,239092.491
 Exports,Total,Greece,2019,217197.997
 Exports,Total,Greece,2020,223450.915
 Exports,Total,Greece,2021,250535.121
-Exports,Total,Greece,2022,217232.521
-Exports,Total,Greece,2023,217821.706
-Exports,Total,Greece,2024,209637.734
+Exports,Total,Greece,2022,217499.075
+Exports,Total,Greece,2023,218088.293
+Exports,Total,Greece,2024,209839.908
 Exports,Total,Spain,2005,114541.583
 Exports,Total,Spain,2006,136810.083
 Exports,Total,Spain,2007,156126.899
@@ -198,7 +198,7 @@ Exports,Total,Spain,2020,336658.498
 Exports,Total,Spain,2021,347460.859
 Exports,Total,Spain,2022,367756.686
 Exports,Total,Spain,2023,400350.69
-Exports,Total,Spain,2024,344973.661
+Exports,Total,Spain,2024,344973.66
 Exports,Total,Finland,2005,61621.684
 Exports,Total,Finland,2006,69350.927
 Exports,Total,Finland,2007,78955.099
@@ -218,27 +218,27 @@ Exports,Total,Finland,2020,112332.121
 Exports,Total,Finland,2021,85141.903
 Exports,Total,Finland,2022,102267.663
 Exports,Total,Finland,2023,106747.755
-Exports,Total,Finland,2024,93745.358
+Exports,Total,Finland,2024,93780.323
 Exports,Total,France,2005,407664.319
 Exports,Total,France,2006,411450.124
 Exports,Total,France,2007,390556.138
 Exports,Total,France,2008,444042.487
 Exports,Total,France,2009,373593.331
 Exports,Total,France,2010,353529.228
-Exports,Total,France,2011,392091.493
-Exports,Total,France,2012,359068.641
-Exports,Total,France,2013,342709.238
-Exports,Total,France,2014,353273.599
+Exports,Total,France,2011,392091.495
+Exports,Total,France,2012,359068.645
+Exports,Total,France,2013,342709.232
+Exports,Total,France,2014,353273.601
 Exports,Total,France,2015,365532.291
-Exports,Total,France,2016,328914.628
-Exports,Total,France,2017,350082.436
-Exports,Total,France,2018,361600.213
-Exports,Total,France,2019,382733.933
-Exports,Total,France,2020,308442.565
-Exports,Total,France,2021,281882.484
-Exports,Total,France,2022,361525.219
-Exports,Total,France,2023,395529.979
-Exports,Total,France,2024,444435.386
+Exports,Total,France,2016,328914.633
+Exports,Total,France,2017,350082.439
+Exports,Total,France,2018,361600.214
+Exports,Total,France,2019,383718.706
+Exports,Total,France,2020,309044.946
+Exports,Total,France,2021,283846.237
+Exports,Total,France,2022,362314.242
+Exports,Total,France,2023,396906.657
+Exports,Total,France,2024,444916.717
 Exports,Total,Croatia,2005,30854.987
 Exports,Total,Croatia,2006,34340.757
 Exports,Total,Croatia,2007,33680.064
@@ -278,7 +278,7 @@ Exports,Total,Hungary,2020,49313.268
 Exports,Total,Hungary,2021,48631.945
 Exports,Total,Hungary,2022,43803.51
 Exports,Total,Hungary,2023,46537.68
-Exports,Total,Hungary,2024,62786.821
+Exports,Total,Hungary,2024,62793.21
 Exports,Total,Ireland,2005,17206.767
 Exports,Total,Ireland,2006,15410.833
 Exports,Total,Ireland,2007,14564.352
@@ -296,9 +296,9 @@ Exports,Total,Ireland,2018,21815.328
 Exports,Total,Ireland,2019,19419.615
 Exports,Total,Ireland,2020,20075.474
 Exports,Total,Ireland,2021,19983.179
-Exports,Total,Ireland,2022,18879.568
-Exports,Total,Ireland,2023,14724.935
-Exports,Total,Ireland,2024,13146.396
+Exports,Total,Ireland,2022,18879.775
+Exports,Total,Ireland,2023,14732.229
+Exports,Total,Ireland,2024,13158.792
 Exports,Total,Italy,2005,352109.156
 Exports,Total,Italy,2006,334456.989
 Exports,Total,Italy,2007,373979.367
@@ -318,7 +318,7 @@ Exports,Total,Italy,2020,294580.37
 Exports,Total,Italy,2021,341209.89
 Exports,Total,Italy,2022,384758.783
 Exports,Total,Italy,2023,363362.066
-Exports,Total,Italy,2024,312340.05
+Exports,Total,Italy,2024,312340.8
 Exports,Total,Lithuania,2005,90155.308
 Exports,Total,Lithuania,2006,81977.039
 Exports,Total,Lithuania,2007,54010.555
@@ -358,7 +358,7 @@ Exports,Total,Luxembourg,2020,1335.486
 Exports,Total,Luxembourg,2021,1293.515
 Exports,Total,Luxembourg,2022,1498.072
 Exports,Total,Luxembourg,2023,1361.738
-Exports,Total,Luxembourg,2024,1524.814
+Exports,Total,Luxembourg,2024,1573.837
 Exports,Total,Latvia,2005,11094.683
 Exports,Total,Latvia,2006,8258.306
 Exports,Total,Latvia,2007,8398.821
@@ -374,11 +374,11 @@ Exports,Total,Latvia,2016,24665.779
 Exports,Total,Latvia,2017,23894.954
 Exports,Total,Latvia,2018,26421.438
 Exports,Total,Latvia,2019,24670.385
-Exports,Total,Latvia,2020,21648.77
-Exports,Total,Latvia,2021,23922.187
-Exports,Total,Latvia,2022,24439.613
+Exports,Total,Latvia,2020,21649.305
+Exports,Total,Latvia,2021,23922.551
+Exports,Total,Latvia,2022,24439.987
 Exports,Total,Latvia,2023,23685.085
-Exports,Total,Latvia,2024,27969.698
+Exports,Total,Latvia,2024,27920.843
 Exports,Total,Malta,2005,0.0
 Exports,Total,Malta,2006,0.0
 Exports,Total,Malta,2007,0.0
@@ -409,36 +409,36 @@ Exports,Total,Netherlands,2011,1667160.113
 Exports,Total,Netherlands,2012,1770035.298
 Exports,Total,Netherlands,2013,1826806.113
 Exports,Total,Netherlands,2014,1750771.139
-Exports,Total,Netherlands,2015,1788145.647
-Exports,Total,Netherlands,2016,1838895.037
-Exports,Total,Netherlands,2017,1548871.195
-Exports,Total,Netherlands,2018,1510144.517
-Exports,Total,Netherlands,2019,1468701.445
-Exports,Total,Netherlands,2020,1261904.345
-Exports,Total,Netherlands,2021,1455852.423
-Exports,Total,Netherlands,2022,1442567.917
-Exports,Total,Netherlands,2023,1457527.792
-Exports,Total,Netherlands,2024,1371528.83
+Exports,Total,Netherlands,2015,1788889.721
+Exports,Total,Netherlands,2016,1838840.593
+Exports,Total,Netherlands,2017,1548446.219
+Exports,Total,Netherlands,2018,1510116.857
+Exports,Total,Netherlands,2019,1468770.615
+Exports,Total,Netherlands,2020,1261850.89
+Exports,Total,Netherlands,2021,1455687.323
+Exports,Total,Netherlands,2022,1442024.77
+Exports,Total,Netherlands,2023,1448422.844
+Exports,Total,Netherlands,2024,1371327.855
 Exports,Total,Poland,2005,228204.589
 Exports,Total,Poland,2006,235442.272
 Exports,Total,Poland,2007,197126.053
 Exports,Total,Poland,2008,165393.406
 Exports,Total,Poland,2009,148355.503
-Exports,Total,Poland,2010,177234.878
-Exports,Total,Poland,2011,177639.64
-Exports,Total,Poland,2012,190535.331
-Exports,Total,Poland,2013,233084.289
-Exports,Total,Poland,2014,227339.825
-Exports,Total,Poland,2015,244640.056
-Exports,Total,Poland,2016,242811.238
-Exports,Total,Poland,2017,203655.151
-Exports,Total,Poland,2018,188313.813
-Exports,Total,Poland,2019,176986.522
-Exports,Total,Poland,2020,166648.041
+Exports,Total,Poland,2010,177409.878
+Exports,Total,Poland,2011,177862.307
+Exports,Total,Poland,2012,190791.998
+Exports,Total,Poland,2013,233372.289
+Exports,Total,Poland,2014,227661.269
+Exports,Total,Poland,2015,244944.833
+Exports,Total,Poland,2016,243090.572
+Exports,Total,Poland,2017,203929.72
+Exports,Total,Poland,2018,187977.037
+Exports,Total,Poland,2019,176675.791
+Exports,Total,Poland,2020,166496.717
 Exports,Total,Poland,2021,177389.471
-Exports,Total,Poland,2022,186061.653
-Exports,Total,Poland,2023,186442.36
-Exports,Total,Poland,2024,173985.316
+Exports,Total,Poland,2022,185940.617
+Exports,Total,Poland,2023,186450.028
+Exports,Total,Poland,2024,173986.259
 Exports,Total,Portugal,2005,30891.675
 Exports,Total,Portugal,2006,43333.597
 Exports,Total,Portugal,2007,31758.5
@@ -448,17 +448,17 @@ Exports,Total,Portugal,2010,39439.668
 Exports,Total,Portugal,2011,40069.63
 Exports,Total,Portugal,2012,49506.294
 Exports,Total,Portugal,2013,75008.996
-Exports,Total,Portugal,2014,66523.343
+Exports,Total,Portugal,2014,66463.771
 Exports,Total,Portugal,2015,90282.005
 Exports,Total,Portugal,2016,92565.501
 Exports,Total,Portugal,2017,93501.275
 Exports,Total,Portugal,2018,75024.036
 Exports,Total,Portugal,2019,66391.774
 Exports,Total,Portugal,2020,72763.117
-Exports,Total,Portugal,2021,67792.685
-Exports,Total,Portugal,2022,59507.62
-Exports,Total,Portugal,2023,54485.415
-Exports,Total,Portugal,2024,65866.721
+Exports,Total,Portugal,2021,67850.252
+Exports,Total,Portugal,2022,59531.913
+Exports,Total,Portugal,2023,54516.265
+Exports,Total,Portugal,2024,65895.332
 Exports,Total,Romania,2005,74426.505
 Exports,Total,Romania,2006,68291.306
 Exports,Total,Romania,2007,56235.833
@@ -498,7 +498,7 @@ Exports,Total,Sweden,2020,198508.353
 Exports,Total,Sweden,2021,239087.884
 Exports,Total,Sweden,2022,223773.854
 Exports,Total,Sweden,2023,217171.359
-Exports,Total,Sweden,2024,224330.563
+Exports,Total,Sweden,2024,224378.696
 Exports,Total,Slovenia,2005,12328.389
 Exports,Total,Slovenia,2006,12686.661
 Exports,Total,Slovenia,2007,10952.717
@@ -544,41 +544,41 @@ Gross available energy,Total,Austria,2006,403701.548
 Gross available energy,Total,Austria,2007,396820.246
 Gross available energy,Total,Austria,2008,399973.238
 Gross available energy,Total,Austria,2009,379731.45
-Gross available energy,Total,Austria,2010,405354.156
-Gross available energy,Total,Austria,2011,393560.22
-Gross available energy,Total,Austria,2012,392405.55
-Gross available energy,Total,Austria,2013,397002.907
-Gross available energy,Total,Austria,2014,383071.687
-Gross available energy,Total,Austria,2015,392418.001
-Gross available energy,Total,Austria,2016,397855.212
-Gross available energy,Total,Austria,2017,405013.188
-Gross available energy,Total,Austria,2018,395747.1
-Gross available energy,Total,Austria,2019,404526.282
+Gross available energy,Total,Austria,2010,405730.685
+Gross available energy,Total,Austria,2011,393798.617
+Gross available energy,Total,Austria,2012,392627.377
+Gross available energy,Total,Austria,2013,397323.884
+Gross available energy,Total,Austria,2014,383408.919
+Gross available energy,Total,Austria,2015,392734.41
+Gross available energy,Total,Austria,2016,398211.194
+Gross available energy,Total,Austria,2017,405317.982
+Gross available energy,Total,Austria,2018,395975.162
+Gross available energy,Total,Austria,2019,404752.517
 Gross available energy,Total,Austria,2020,375692.374
 Gross available energy,Total,Austria,2021,397402.63
-Gross available energy,Total,Austria,2022,380732.321
-Gross available energy,Total,Austria,2023,372457.106
-Gross available energy,Total,Austria,2024,369604.241
+Gross available energy,Total,Austria,2022,380732.322
+Gross available energy,Total,Austria,2023,370534.511
+Gross available energy,Total,Austria,2024,368601.207
 Gross available energy,Total,Belgium,2005,778265.538
 Gross available energy,Total,Belgium,2006,777849.225
 Gross available energy,Total,Belgium,2007,777500.793
 Gross available energy,Total,Belgium,2008,802687.555
 Gross available energy,Total,Belgium,2009,740026.943
-Gross available energy,Total,Belgium,2010,793974.132
+Gross available energy,Total,Belgium,2010,788767.476
 Gross available energy,Total,Belgium,2011,737203.741
 Gross available energy,Total,Belgium,2012,702247.021
 Gross available energy,Total,Belgium,2013,728521.668
-Gross available energy,Total,Belgium,2014,686210.072
-Gross available energy,Total,Belgium,2015,692023.763
-Gross available energy,Total,Belgium,2016,734401.899
-Gross available energy,Total,Belgium,2017,743435.196
-Gross available energy,Total,Belgium,2018,744219.381
-Gross available energy,Total,Belgium,2019,747891.587
-Gross available energy,Total,Belgium,2020,672464.706
-Gross available energy,Total,Belgium,2021,746354.448
-Gross available energy,Total,Belgium,2022,694667.607
-Gross available energy,Total,Belgium,2023,650165.858
-Gross available energy,Total,Belgium,2024,660626.319
+Gross available energy,Total,Belgium,2014,686127.509
+Gross available energy,Total,Belgium,2015,691880.538
+Gross available energy,Total,Belgium,2016,734265.405
+Gross available energy,Total,Belgium,2017,743168.974
+Gross available energy,Total,Belgium,2018,743950.516
+Gross available energy,Total,Belgium,2019,747594.134
+Gross available energy,Total,Belgium,2020,669182.807
+Gross available energy,Total,Belgium,2021,745973.944
+Gross available energy,Total,Belgium,2022,694269.933
+Gross available energy,Total,Belgium,2023,649753.078
+Gross available energy,Total,Belgium,2024,660153.939
 Gross available energy,Total,Bulgaria,2005,234854.698
 Gross available energy,Total,Bulgaria,2006,241866.759
 Gross available energy,Total,Bulgaria,2007,237288.281
@@ -598,7 +598,7 @@ Gross available energy,Total,Bulgaria,2020,206995.043
 Gross available energy,Total,Bulgaria,2021,225284.024
 Gross available energy,Total,Bulgaria,2022,228363.96
 Gross available energy,Total,Bulgaria,2023,202281.596
-Gross available energy,Total,Bulgaria,2024,201601.244
+Gross available energy,Total,Bulgaria,2024,201554.871
 Gross available energy,Total,Cyprus,2005,32975.121
 Gross available energy,Total,Cyprus,2006,34202.052
 Gross available energy,Total,Cyprus,2007,35336.038
@@ -624,21 +624,21 @@ Gross available energy,Total,Czechia,2006,541564.516
 Gross available energy,Total,Czechia,2007,540408.057
 Gross available energy,Total,Czechia,2008,530450.743
 Gross available energy,Total,Czechia,2009,498249.089
-Gross available energy,Total,Czechia,2010,528761.136
-Gross available energy,Total,Czechia,2011,507264.324
-Gross available energy,Total,Czechia,2012,502898.194
-Gross available energy,Total,Czechia,2013,505268.726
-Gross available energy,Total,Czechia,2014,488597.742
-Gross available energy,Total,Czechia,2015,489058.064
-Gross available energy,Total,Czechia,2016,484495.018
-Gross available energy,Total,Czechia,2017,505464.574
-Gross available energy,Total,Czechia,2018,507513.287
-Gross available energy,Total,Czechia,2019,499319.875
-Gross available energy,Total,Czechia,2020,468910.538
-Gross available energy,Total,Czechia,2021,496915.425
+Gross available energy,Total,Czechia,2010,528769.529
+Gross available energy,Total,Czechia,2011,507272.497
+Gross available energy,Total,Czechia,2012,502906.642
+Gross available energy,Total,Czechia,2013,505277.579
+Gross available energy,Total,Czechia,2014,488609.425
+Gross available energy,Total,Czechia,2015,489070.632
+Gross available energy,Total,Czechia,2016,484509.505
+Gross available energy,Total,Czechia,2017,505485.324
+Gross available energy,Total,Czechia,2018,507539.516
+Gross available energy,Total,Czechia,2019,499354.379
+Gross available energy,Total,Czechia,2020,468950.082
+Gross available energy,Total,Czechia,2021,496963.989
 Gross available energy,Total,Czechia,2022,486693.325
-Gross available energy,Total,Czechia,2023,447052.311
-Gross available energy,Total,Czechia,2024,441062.953
+Gross available energy,Total,Czechia,2023,447061.99
+Gross available energy,Total,Czechia,2024,439908.402
 Gross available energy,Total,Germany,2005,4058468.566
 Gross available energy,Total,Germany,2006,4182422.764
 Gross available energy,Total,Germany,2007,3983606.682
@@ -658,7 +658,7 @@ Gross available energy,Total,Germany,2020,3328611.334
 Gross available energy,Total,Germany,2021,3462842.599
 Gross available energy,Total,Germany,2022,3299754.398
 Gross available energy,Total,Germany,2023,2984182.231
-Gross available energy,Total,Germany,2024,2944434.262
+Gross available energy,Total,Germany,2024,2961869.644
 Gross available energy,Total,Denmark,2005,239496.933
 Gross available energy,Total,Denmark,2006,258729.84
 Gross available energy,Total,Denmark,2007,254008.219
@@ -675,10 +675,10 @@ Gross available energy,Total,Denmark,2017,214008.374
 Gross available energy,Total,Denmark,2018,215046.684
 Gross available energy,Total,Denmark,2019,210546.72
 Gross available energy,Total,Denmark,2020,192862.276
-Gross available energy,Total,Denmark,2021,202595.511
-Gross available energy,Total,Denmark,2022,198002.54
-Gross available energy,Total,Denmark,2023,195431.739
-Gross available energy,Total,Denmark,2024,201816.132
+Gross available energy,Total,Denmark,2021,202696.826
+Gross available energy,Total,Denmark,2022,198002.547
+Gross available energy,Total,Denmark,2023,196787.138
+Gross available energy,Total,Denmark,2024,203360.729
 Gross available energy,Total,Estonia,2005,65289.588
 Gross available energy,Total,Estonia,2006,65801.169
 Gross available energy,Total,Estonia,2007,76960.776
@@ -698,27 +698,27 @@ Gross available energy,Total,Estonia,2020,55709.41
 Gross available energy,Total,Estonia,2021,57097.799
 Gross available energy,Total,Estonia,2022,60049.285
 Gross available energy,Total,Estonia,2023,52214.455
-Gross available energy,Total,Estonia,2024,52430.098
+Gross available energy,Total,Estonia,2024,52430.144
 Gross available energy,Total,Greece,2005,394587.332
 Gross available energy,Total,Greece,2006,398738.741
 Gross available energy,Total,Greece,2007,399878.691
 Gross available energy,Total,Greece,2008,401338.074
 Gross available energy,Total,Greece,2009,383066.286
-Gross available energy,Total,Greece,2010,361187.335
-Gross available energy,Total,Greece,2011,352267.936
-Gross available energy,Total,Greece,2012,343210.351
-Gross available energy,Total,Greece,2013,304582.992
-Gross available energy,Total,Greece,2014,300741.774
-Gross available energy,Total,Greece,2015,300884.557
-Gross available energy,Total,Greece,2016,295101.301
+Gross available energy,Total,Greece,2010,361072.835
+Gross available energy,Total,Greece,2011,352167.547
+Gross available energy,Total,Greece,2012,343156.74
+Gross available energy,Total,Greece,2013,304507.715
+Gross available energy,Total,Greece,2014,300700.662
+Gross available energy,Total,Greece,2015,300071.89
+Gross available energy,Total,Greece,2016,294816.134
 Gross available energy,Total,Greece,2017,308529.528
-Gross available energy,Total,Greece,2018,302648.506
-Gross available energy,Total,Greece,2019,303222.562
-Gross available energy,Total,Greece,2020,256736.422
-Gross available energy,Total,Greece,2021,271227.101
-Gross available energy,Total,Greece,2022,276819.94
-Gross available energy,Total,Greece,2023,267542.935
-Gross available energy,Total,Greece,2024,283946.639
+Gross available energy,Total,Greece,2018,302883.972
+Gross available energy,Total,Greece,2019,303313.837
+Gross available energy,Total,Greece,2020,256704.562
+Gross available energy,Total,Greece,2021,271219.766
+Gross available energy,Total,Greece,2022,279704.565
+Gross available energy,Total,Greece,2023,270138.933
+Gross available energy,Total,Greece,2024,283491.722
 Gross available energy,Total,Spain,2005,1772256.065
 Gross available energy,Total,Spain,2006,1778387.885
 Gross available energy,Total,Spain,2007,1806626.147
@@ -735,10 +735,10 @@ Gross available energy,Total,Spain,2017,1594933.328
 Gross available energy,Total,Spain,2018,1596356.488
 Gross available energy,Total,Spain,2019,1558601.938
 Gross available energy,Total,Spain,2020,1374290.841
-Gross available energy,Total,Spain,2021,1458559.151
-Gross available energy,Total,Spain,2022,1494475.128
-Gross available energy,Total,Spain,2023,1453950.357
-Gross available energy,Total,Spain,2024,1491402.771
+Gross available energy,Total,Spain,2021,1461359.517
+Gross available energy,Total,Spain,2022,1497343.974
+Gross available energy,Total,Spain,2023,1457142.333
+Gross available energy,Total,Spain,2024,1495263.281
 Gross available energy,Total,Finland,2005,411165.564
 Gross available energy,Total,Finland,2006,447844.94
 Gross available energy,Total,Finland,2007,440514.816
@@ -755,30 +755,30 @@ Gross available energy,Total,Finland,2017,402506.696
 Gross available energy,Total,Finland,2018,409795.639
 Gross available energy,Total,Finland,2019,401762.329
 Gross available energy,Total,Finland,2020,377197.839
-Gross available energy,Total,Finland,2021,395269.556
-Gross available energy,Total,Finland,2022,381828.831
-Gross available energy,Total,Finland,2023,388725.078
-Gross available energy,Total,Finland,2024,379992.519
+Gross available energy,Total,Finland,2021,395264.501
+Gross available energy,Total,Finland,2022,381818.143
+Gross available energy,Total,Finland,2023,388663.057
+Gross available energy,Total,Finland,2024,379121.547
 Gross available energy,Total,France,2005,3253091.17
 Gross available energy,Total,France,2006,3207564.03
 Gross available energy,Total,France,2007,3179446.29
 Gross available energy,Total,France,2008,3193216.615
 Gross available energy,Total,France,2009,3069521.569
 Gross available energy,Total,France,2010,3163377.435
-Gross available energy,Total,France,2011,3109825.108
-Gross available energy,Total,France,2012,3111566.523
-Gross available energy,Total,France,2013,3125418.487
-Gross available energy,Total,France,2014,2999531.018
-Gross available energy,Total,France,2015,3048524.316
-Gross available energy,Total,France,2016,2996160.913
-Gross available energy,Total,France,2017,2998965.626
-Gross available energy,Total,France,2018,2987473.597
-Gross available energy,Total,France,2019,2949465.614
-Gross available energy,Total,France,2020,2614822.517
-Gross available energy,Total,France,2021,2832369.55
-Gross available energy,Total,France,2022,2575953.087
-Gross available energy,Total,France,2023,2623871.941
-Gross available energy,Total,France,2024,2546540.943
+Gross available energy,Total,France,2011,3107661.66
+Gross available energy,Total,France,2012,3109726.735
+Gross available energy,Total,France,2013,3123574.633
+Gross available energy,Total,France,2014,2997292.069
+Gross available energy,Total,France,2015,3046473.689
+Gross available energy,Total,France,2016,2994150.326
+Gross available energy,Total,France,2017,2996364.112
+Gross available energy,Total,France,2018,2985010.37
+Gross available energy,Total,France,2019,2947197.197
+Gross available energy,Total,France,2020,2612647.492
+Gross available energy,Total,France,2021,2829977.233
+Gross available energy,Total,France,2022,2572603.96
+Gross available energy,Total,France,2023,2622576.307
+Gross available energy,Total,France,2024,2672571.258
 Gross available energy,Total,Croatia,2005,114566.042
 Gross available energy,Total,Croatia,2006,113916.289
 Gross available energy,Total,Croatia,2007,118411.302
@@ -818,7 +818,7 @@ Gross available energy,Total,Hungary,2020,304002.6
 Gross available energy,Total,Hungary,2021,318377.099
 Gross available energy,Total,Hungary,2022,299823.925
 Gross available energy,Total,Hungary,2023,282577.204
-Gross available energy,Total,Hungary,2024,283617.452
+Gross available energy,Total,Hungary,2024,283611.341
 Gross available energy,Total,Ireland,2005,181141.328
 Gross available energy,Total,Ireland,2006,182384.963
 Gross available energy,Total,Ireland,2007,188719.551
@@ -836,9 +836,9 @@ Gross available energy,Total,Ireland,2018,175314.142
 Gross available energy,Total,Ireland,2019,175830.517
 Gross available energy,Total,Ireland,2020,162152.878
 Gross available energy,Total,Ireland,2021,168000.955
-Gross available energy,Total,Ireland,2022,172011.195
-Gross available energy,Total,Ireland,2023,168887.221
-Gross available energy,Total,Ireland,2024,171384.217
+Gross available energy,Total,Ireland,2022,172013.579
+Gross available energy,Total,Ireland,2023,168804.724
+Gross available energy,Total,Ireland,2024,170229.642
 Gross available energy,Total,Italy,2005,2229314.348
 Gross available energy,Total,Italy,2006,2213024.951
 Gross available energy,Total,Italy,2007,2209832.303
@@ -854,11 +854,11 @@ Gross available energy,Total,Italy,2016,1819982.563
 Gross available energy,Total,Italy,2017,1881911.58
 Gross available energy,Total,Italy,2018,1857437.632
 Gross available energy,Total,Italy,2019,1838545.276
-Gross available energy,Total,Italy,2020,1675125.761
-Gross available energy,Total,Italy,2021,1819363.197
-Gross available energy,Total,Italy,2022,1743507.454
-Gross available energy,Total,Italy,2023,1667640.619
-Gross available energy,Total,Italy,2024,1653381.866
+Gross available energy,Total,Italy,2020,1676728.469
+Gross available energy,Total,Italy,2021,1821194.864
+Gross available energy,Total,Italy,2022,1745186.482
+Gross available energy,Total,Italy,2023,1669167.008
+Gross available energy,Total,Italy,2024,1654144.318
 Gross available energy,Total,Lithuania,2005,106117.025
 Gross available energy,Total,Lithuania,2006,104775.264
 Gross available energy,Total,Lithuania,2007,113061.994
@@ -878,7 +878,7 @@ Gross available energy,Total,Lithuania,2020,90883.532
 Gross available energy,Total,Lithuania,2021,94626.803
 Gross available energy,Total,Lithuania,2022,84742.333
 Gross available energy,Total,Lithuania,2023,85135.092
-Gross available energy,Total,Lithuania,2024,89200.43
+Gross available energy,Total,Lithuania,2024,88999.319
 Gross available energy,Total,Luxembourg,2005,55847.359
 Gross available energy,Total,Luxembourg,2006,54944.757
 Gross available energy,Total,Luxembourg,2007,53899.249
@@ -898,7 +898,7 @@ Gross available energy,Total,Luxembourg,2020,46142.318
 Gross available energy,Total,Luxembourg,2021,49098.579
 Gross available energy,Total,Luxembourg,2022,44412.311
 Gross available energy,Total,Luxembourg,2023,42528.399
-Gross available energy,Total,Luxembourg,2024,42550.393
+Gross available energy,Total,Luxembourg,2024,42868.314
 Gross available energy,Total,Latvia,2005,56395.187
 Gross available energy,Total,Latvia,2006,57706.678
 Gross available energy,Total,Latvia,2007,58893.864
@@ -914,11 +914,11 @@ Gross available energy,Total,Latvia,2016,54738.796
 Gross available energy,Total,Latvia,2017,55952.026
 Gross available energy,Total,Latvia,2018,56187.014
 Gross available energy,Total,Latvia,2019,57450.72
-Gross available energy,Total,Latvia,2020,53124.566
-Gross available energy,Total,Latvia,2021,55679.444
-Gross available energy,Total,Latvia,2022,52112.675
+Gross available energy,Total,Latvia,2020,53127.892
+Gross available energy,Total,Latvia,2021,55684.233
+Gross available energy,Total,Latvia,2022,52113.587
 Gross available energy,Total,Latvia,2023,51424.455
-Gross available energy,Total,Latvia,2024,50781.018
+Gross available energy,Total,Latvia,2024,50862.065
 Gross available energy,Total,Malta,2005,18539.833
 Gross available energy,Total,Malta,2006,19650.167
 Gross available energy,Total,Malta,2007,20943.833
@@ -937,8 +937,8 @@ Gross available energy,Total,Malta,2019,36793.068
 Gross available energy,Total,Malta,2020,34272.196
 Gross available energy,Total,Malta,2021,31851.396
 Gross available energy,Total,Malta,2022,35389.58
-Gross available energy,Total,Malta,2023,37124.866
-Gross available energy,Total,Malta,2024,35643.173
+Gross available energy,Total,Malta,2023,37124.85
+Gross available energy,Total,Malta,2024,35649.137
 Gross available energy,Total,Netherlands,2005,1155096.746
 Gross available energy,Total,Netherlands,2006,1159592.819
 Gross available energy,Total,Netherlands,2007,1160896.667
@@ -949,36 +949,36 @@ Gross available energy,Total,Netherlands,2011,1110407.908
 Gross available energy,Total,Netherlands,2012,1098287.956
 Gross available energy,Total,Netherlands,2013,1072739.465
 Gross available energy,Total,Netherlands,2014,1022667.979
-Gross available energy,Total,Netherlands,2015,1028464.324
-Gross available energy,Total,Netherlands,2016,1047310.399
-Gross available energy,Total,Netherlands,2017,1059636.911
-Gross available energy,Total,Netherlands,2018,1037430.576
-Gross available energy,Total,Netherlands,2019,1019395.249
-Gross available energy,Total,Netherlands,2020,973967.01
-Gross available energy,Total,Netherlands,2021,996909.142
-Gross available energy,Total,Netherlands,2022,916318.28
-Gross available energy,Total,Netherlands,2023,882558.308
-Gross available energy,Total,Netherlands,2024,899986.783
+Gross available energy,Total,Netherlands,2015,1029052.726
+Gross available energy,Total,Netherlands,2016,1047376.373
+Gross available energy,Total,Netherlands,2017,1059689.733
+Gross available energy,Total,Netherlands,2018,1037474.113
+Gross available energy,Total,Netherlands,2019,1019331.189
+Gross available energy,Total,Netherlands,2020,974207.311
+Gross available energy,Total,Netherlands,2021,996913.083
+Gross available energy,Total,Netherlands,2022,916764.441
+Gross available energy,Total,Netherlands,2023,892785.616
+Gross available energy,Total,Netherlands,2024,900594.552
 Gross available energy,Total,Poland,2005,1080488.096
 Gross available energy,Total,Poland,2006,1137815.532
 Gross available energy,Total,Poland,2007,1132880.36
 Gross available energy,Total,Poland,2008,1146246.82
 Gross available energy,Total,Poland,2009,1099076.005
-Gross available energy,Total,Poland,2010,1184156.645
-Gross available energy,Total,Poland,2011,1184347.309
-Gross available energy,Total,Poland,2012,1139007.069
-Gross available energy,Total,Poland,2013,1147160.079
-Gross available energy,Total,Poland,2014,1104500.682
-Gross available energy,Total,Poland,2015,1117192.044
-Gross available energy,Total,Poland,2016,1171898.38
-Gross available energy,Total,Poland,2017,1226878.928
-Gross available energy,Total,Poland,2018,1282168.259
-Gross available energy,Total,Poland,2019,1236825.185
-Gross available energy,Total,Poland,2020,1200927.253
-Gross available energy,Total,Poland,2021,1278577.183
-Gross available energy,Total,Poland,2022,1218233.64
-Gross available energy,Total,Poland,2023,1144554.35
-Gross available energy,Total,Poland,2024,1142790.844
+Gross available energy,Total,Poland,2010,1183993.2
+Gross available energy,Total,Poland,2011,1184132.309
+Gross available energy,Total,Poland,2012,1138759.736
+Gross available energy,Total,Poland,2013,1146878.856
+Gross available energy,Total,Poland,2014,1104189.237
+Gross available energy,Total,Poland,2015,1116886.377
+Gross available energy,Total,Poland,2016,1171624.046
+Gross available energy,Total,Poland,2017,1226606.621
+Gross available energy,Total,Poland,2018,1282500.36
+Gross available energy,Total,Poland,2019,1237130.072
+Gross available energy,Total,Poland,2020,1201077.013
+Gross available energy,Total,Poland,2021,1278588.232
+Gross available energy,Total,Poland,2022,1218355.711
+Gross available energy,Total,Poland,2023,1145684.946
+Gross available energy,Total,Poland,2024,1142798.562
 Gross available energy,Total,Portugal,2005,325819.297
 Gross available energy,Total,Portugal,2006,311117.344
 Gross available energy,Total,Portugal,2007,310424.096
@@ -988,17 +988,17 @@ Gross available energy,Total,Portugal,2010,288910.327
 Gross available energy,Total,Portugal,2011,282943.003
 Gross available energy,Total,Portugal,2012,267095.609
 Gross available energy,Total,Portugal,2013,267957.695
-Gross available energy,Total,Portugal,2014,271218.258
+Gross available energy,Total,Portugal,2014,271277.831
 Gross available energy,Total,Portugal,2015,281797.221
 Gross available energy,Total,Portugal,2016,282423.862
 Gross available energy,Total,Portugal,2017,295633.286
 Gross available energy,Total,Portugal,2018,288925.243
 Gross available energy,Total,Portugal,2019,289097.433
 Gross available energy,Total,Portugal,2020,256868.162
-Gross available energy,Total,Portugal,2021,258224.738
-Gross available energy,Total,Portugal,2022,270851.632
-Gross available energy,Total,Portugal,2023,263728.023
-Gross available energy,Total,Portugal,2024,260171.325
+Gross available energy,Total,Portugal,2021,258477.482
+Gross available energy,Total,Portugal,2022,270983.919
+Gross available energy,Total,Portugal,2023,263878.497
+Gross available energy,Total,Portugal,2024,260435.116
 Gross available energy,Total,Romania,2005,449921.541
 Gross available energy,Total,Romania,2006,466339.695
 Gross available energy,Total,Romania,2007,463337.028
@@ -1017,8 +1017,8 @@ Gross available energy,Total,Romania,2019,386574.228
 Gross available energy,Total,Romania,2020,375241.363
 Gross available energy,Total,Romania,2021,399199.559
 Gross available energy,Total,Romania,2022,368350.011
-Gross available energy,Total,Romania,2023,358115.74
-Gross available energy,Total,Romania,2024,356603.648
+Gross available energy,Total,Romania,2023,361928.05
+Gross available energy,Total,Romania,2024,360415.958
 Gross available energy,Total,Sweden,2005,620405.328
 Gross available energy,Total,Sweden,2006,607050.799
 Gross available energy,Total,Sweden,2007,603921.603
@@ -1037,8 +1037,8 @@ Gross available energy,Total,Sweden,2019,602028.649
 Gross available energy,Total,Sweden,2020,550581.824
 Gross available energy,Total,Sweden,2021,578219.012
 Gross available energy,Total,Sweden,2022,557271.474
-Gross available energy,Total,Sweden,2023,546072.702
-Gross available energy,Total,Sweden,2024,548771.428
+Gross available energy,Total,Sweden,2023,546070.608
+Gross available energy,Total,Sweden,2024,560603.655
 Gross available energy,Total,Slovenia,2005,88204.984
 Gross available energy,Total,Slovenia,2006,87718.675
 Gross available energy,Total,Slovenia,2007,89019.084
@@ -1058,7 +1058,7 @@ Gross available energy,Total,Slovenia,2020,75097.138
 Gross available energy,Total,Slovenia,2021,77139.249
 Gross available energy,Total,Slovenia,2022,74146.064
 Gross available energy,Total,Slovenia,2023,70719.806
-Gross available energy,Total,Slovenia,2024,73441.081
+Gross available energy,Total,Slovenia,2024,73214.228
 Gross available energy,Total,Slovakia,2005,217468.644
 Gross available energy,Total,Slovakia,2006,215627.949
 Gross available energy,Total,Slovakia,2007,206504.363
@@ -1084,41 +1084,41 @@ Imports,Total,Austria,2006,330282.635
 Imports,Total,Austria,2007,317176.391
 Imports,Total,Austria,2008,323384.3
 Imports,Total,Austria,2009,296037.923
-Imports,Total,Austria,2010,302444.038
-Imports,Total,Austria,2011,322952.128
+Imports,Total,Austria,2010,302391.11
+Imports,Total,Austria,2011,322848.692
 Imports,Total,Austria,2012,304362.953
-Imports,Total,Austria,2013,294758.024
-Imports,Total,Austria,2014,305130.863
-Imports,Total,Austria,2015,295111.273
-Imports,Total,Austria,2016,304551.683
-Imports,Total,Austria,2017,320411.019
-Imports,Total,Austria,2018,318399.078
-Imports,Total,Austria,2019,355183.793
+Imports,Total,Austria,2013,294754.489
+Imports,Total,Austria,2014,305386.402
+Imports,Total,Austria,2015,295128.793
+Imports,Total,Austria,2016,304551.618
+Imports,Total,Austria,2017,320404.769
+Imports,Total,Austria,2018,318392.52
+Imports,Total,Austria,2019,355176.976
 Imports,Total,Austria,2020,282997.635
 Imports,Total,Austria,2021,269172.527
 Imports,Total,Austria,2022,329897.74
-Imports,Total,Austria,2023,282162.615
-Imports,Total,Austria,2024,259404.911
+Imports,Total,Austria,2023,280636.463
+Imports,Total,Austria,2024,258201.947
 Imports,Total,Belgium,2005,940196.969
 Imports,Total,Belgium,2006,920136.39
 Imports,Total,Belgium,2007,909854.227
 Imports,Total,Belgium,2008,956881.753
 Imports,Total,Belgium,2009,896471.885
-Imports,Total,Belgium,2010,958788.965
+Imports,Total,Belgium,2010,958731.42
 Imports,Total,Belgium,2011,908642.252
 Imports,Total,Belgium,2012,883612.074
 Imports,Total,Belgium,2013,913002.201
-Imports,Total,Belgium,2014,917598.06
-Imports,Total,Belgium,2015,947631.021
-Imports,Total,Belgium,2016,921435.101
-Imports,Total,Belgium,2017,971075.362
-Imports,Total,Belgium,2018,1020718.566
-Imports,Total,Belgium,2019,1023188.512
-Imports,Total,Belgium,2020,894695.557
-Imports,Total,Belgium,2021,946166.457
-Imports,Total,Belgium,2022,957239.577
-Imports,Total,Belgium,2023,955044.17
-Imports,Total,Belgium,2024,929600.441
+Imports,Total,Belgium,2014,917603.18
+Imports,Total,Belgium,2015,947633.202
+Imports,Total,Belgium,2016,921439.385
+Imports,Total,Belgium,2017,970939.993
+Imports,Total,Belgium,2018,1020603.778
+Imports,Total,Belgium,2019,1023037.496
+Imports,Total,Belgium,2020,894548.521
+Imports,Total,Belgium,2021,945949.728
+Imports,Total,Belgium,2022,957012.74
+Imports,Total,Belgium,2023,954808.764
+Imports,Total,Belgium,2024,929268.025
 Imports,Total,Bulgaria,2005,150449.05
 Imports,Total,Bulgaria,2006,164107.291
 Imports,Total,Bulgaria,2007,174034.298
@@ -1138,7 +1138,7 @@ Imports,Total,Bulgaria,2020,122277.536
 Imports,Total,Bulgaria,2021,117522.344
 Imports,Total,Bulgaria,2022,149715.989
 Imports,Total,Bulgaria,2023,131666.236
-Imports,Total,Bulgaria,2024,138283.259
+Imports,Total,Bulgaria,2024,138283.72
 Imports,Total,Cyprus,2005,33206.917
 Imports,Total,Cyprus,2006,35059.769
 Imports,Total,Cyprus,2007,33885.04
@@ -1164,12 +1164,12 @@ Imports,Total,Czechia,2006,254077.167
 Imports,Total,Czechia,2007,240691.032
 Imports,Total,Czechia,2008,246270.308
 Imports,Total,Czechia,2009,235560.061
-Imports,Total,Czechia,2010,240023.883
-Imports,Total,Czechia,2011,248569.671
+Imports,Total,Czechia,2010,240022.938
+Imports,Total,Czechia,2011,248570.448
 Imports,Total,Czechia,2012,228579.554
 Imports,Total,Czechia,2013,236570.423
 Imports,Total,Czechia,2014,245222.519
-Imports,Total,Czechia,2015,254962.328
+Imports,Total,Czechia,2015,254962.12
 Imports,Total,Czechia,2016,251299.688
 Imports,Total,Czechia,2017,277827.385
 Imports,Total,Czechia,2018,268454.683
@@ -1177,8 +1177,8 @@ Imports,Total,Czechia,2019,278897.085
 Imports,Total,Czechia,2020,246160.611
 Imports,Total,Czechia,2021,276824.573
 Imports,Total,Czechia,2022,279094.612
-Imports,Total,Czechia,2023,252493.614
-Imports,Total,Czechia,2024,237067.604
+Imports,Total,Czechia,2023,252506.01
+Imports,Total,Czechia,2024,236941.643
 Imports,Total,Germany,2005,3050647.357
 Imports,Total,Germany,2006,3110075.445
 Imports,Total,Germany,2007,2903247.88
@@ -1198,7 +1198,7 @@ Imports,Total,Germany,2020,2494739.48
 Imports,Total,Germany,2021,2612994.79
 Imports,Total,Germany,2022,2713918.791
 Imports,Total,Germany,2023,2387697.017
-Imports,Total,Germany,2024,2406344.916
+Imports,Total,Germany,2024,2420291.12
 Imports,Total,Denmark,2005,161913.136
 Imports,Total,Denmark,2006,170201.894
 Imports,Total,Denmark,2007,166208.208
@@ -1216,9 +1216,9 @@ Imports,Total,Denmark,2018,186798.498
 Imports,Total,Denmark,2019,210151.328
 Imports,Total,Denmark,2020,211777.242
 Imports,Total,Denmark,2021,196732.934
-Imports,Total,Denmark,2022,203070.019
-Imports,Total,Denmark,2023,255115.256
-Imports,Total,Denmark,2024,255331.725
+Imports,Total,Denmark,2022,203070.022
+Imports,Total,Denmark,2023,256208.126
+Imports,Total,Denmark,2024,256956.571
 Imports,Total,Estonia,2005,23807.256
 Imports,Total,Estonia,2006,25904.419
 Imports,Total,Estonia,2007,28113.915
@@ -1238,7 +1238,7 @@ Imports,Total,Estonia,2020,38268.995
 Imports,Total,Estonia,2021,36671.306
 Imports,Total,Estonia,2022,31514.491
 Imports,Total,Estonia,2023,27558.403
-Imports,Total,Estonia,2024,26063.455
+Imports,Total,Estonia,2024,26063.501
 Imports,Total,Greece,2005,340729.167
 Imports,Total,Greece,2006,369840.892
 Imports,Total,Greece,2007,373291.852
@@ -1256,9 +1256,9 @@ Imports,Total,Greece,2018,453008.954
 Imports,Total,Greece,2019,441895.51
 Imports,Total,Greece,2020,432472.048
 Imports,Total,Greece,2021,450752.935
-Imports,Total,Greece,2022,437322.169
-Imports,Total,Greece,2023,419674.285
-Imports,Total,Greece,2024,430303.554
+Imports,Total,Greece,2022,437332.046
+Imports,Total,Greece,2023,419684.329
+Imports,Total,Greece,2024,430313.432
 Imports,Total,Spain,2005,1559525.728
 Imports,Total,Spain,2006,1582707.261
 Imports,Total,Spain,2007,1593478.963
@@ -1278,7 +1278,7 @@ Imports,Total,Spain,2020,1269698.168
 Imports,Total,Spain,2021,1359411.365
 Imports,Total,Spain,2022,1476680.785
 Imports,Total,Spain,2023,1392833.545
-Imports,Total,Spain,2024,1372123.235
+Imports,Total,Spain,2024,1372123.233
 Imports,Total,Finland,2005,285537.577
 Imports,Total,Finland,2006,311514.483
 Imports,Total,Finland,2007,313837.739
@@ -1297,28 +1297,28 @@ Imports,Total,Finland,2019,291393.306
 Imports,Total,Finland,2020,274644.182
 Imports,Total,Finland,2021,235078.714
 Imports,Total,Finland,2022,258510.009
-Imports,Total,Finland,2023,222235.938
-Imports,Total,Finland,2024,219039.775
+Imports,Total,Finland,2023,222187.785
+Imports,Total,Finland,2024,218957.067
 Imports,Total,France,2005,2089455.646
 Imports,Total,France,2006,2063934.383
 Imports,Total,France,2007,1993627.701
 Imports,Total,France,2008,2064522.62
 Imports,Total,France,2009,1928356.065
 Imports,Total,France,2010,1893079.61
-Imports,Total,France,2011,1916287.183
-Imports,Total,France,2012,1856771.856
-Imports,Total,France,2013,1840858.094
-Imports,Total,France,2014,1739498.091
-Imports,Total,France,2015,1764647.97
-Imports,Total,France,2016,1746915.047
-Imports,Total,France,2017,1810674.035
-Imports,Total,France,2018,1757790.113
-Imports,Total,France,2019,1786207.943
-Imports,Total,France,2020,1470047.922
-Imports,Total,France,2021,1529142.899
-Imports,Total,France,2022,1696318.579
-Imports,Total,France,2023,1570307.033
-Imports,Total,France,2024,1505719.169
+Imports,Total,France,2011,1916287.182
+Imports,Total,France,2012,1856771.857
+Imports,Total,France,2013,1840858.092
+Imports,Total,France,2014,1739498.082
+Imports,Total,France,2015,1764647.971
+Imports,Total,France,2016,1746915.051
+Imports,Total,France,2017,1810674.033
+Imports,Total,France,2018,1757790.109
+Imports,Total,France,2019,1786091.333
+Imports,Total,France,2020,1469877.618
+Imports,Total,France,2021,1530329.36
+Imports,Total,France,2022,1697294.491
+Imports,Total,France,2023,1573197.174
+Imports,Total,France,2024,1504624.725
 Imports,Total,Croatia,2005,91110.497
 Imports,Total,Croatia,2006,90353.341
 Imports,Total,Croatia,2007,95023.572
@@ -1358,7 +1358,7 @@ Imports,Total,Hungary,2020,221433.681
 Imports,Total,Hungary,2021,220940.921
 Imports,Total,Hungary,2022,236308.79
 Imports,Total,Hungary,2023,221980.995
-Imports,Total,Hungary,2024,201596.377
+Imports,Total,Hungary,2024,201596.378
 Imports,Total,Ireland,2005,179593.713
 Imports,Total,Ireland,2006,180916.42
 Imports,Total,Ireland,2007,179784.355
@@ -1376,9 +1376,9 @@ Imports,Total,Ireland,2018,140285.094
 Imports,Total,Ireland,2019,140168.009
 Imports,Total,Ireland,2020,135407.093
 Imports,Total,Ireland,2021,149339.598
-Imports,Total,Ireland,2022,154915.89
-Imports,Total,Ireland,2023,146053.0
-Imports,Total,Ireland,2024,149453.825
+Imports,Total,Ireland,2022,154917.187
+Imports,Total,Ireland,2023,146118.314
+Imports,Total,Ireland,2024,148461.516
 Imports,Total,Italy,2005,2210192.549
 Imports,Total,Italy,2006,2234706.114
 Imports,Total,Italy,2007,2208179.664
@@ -1394,11 +1394,11 @@ Imports,Total,Italy,2016,1774692.768
 Imports,Total,Italy,2017,1836727.427
 Imports,Total,Italy,2018,1778686.094
 Imports,Total,Italy,2019,1766630.346
-Imports,Total,Italy,2020,1525019.107
-Imports,Total,Italy,2021,1676915.878
-Imports,Total,Italy,2022,1770676.81
-Imports,Total,Italy,2023,1620035.242
-Imports,Total,Italy,2024,1533925.172
+Imports,Total,Italy,2020,1526621.816
+Imports,Total,Italy,2021,1678747.544
+Imports,Total,Italy,2022,1772355.838
+Imports,Total,Italy,2023,1621561.631
+Imports,Total,Italy,2024,1534688.365
 Imports,Total,Lithuania,2005,148872.226
 Imports,Total,Lithuania,2006,145210.295
 Imports,Total,Lithuania,2007,120842.806
@@ -1438,7 +1438,7 @@ Imports,Total,Luxembourg,2020,43944.084
 Imports,Total,Luxembourg,2021,46647.957
 Imports,Total,Luxembourg,2022,42127.811
 Imports,Total,Luxembourg,2023,40253.223
-Imports,Total,Luxembourg,2024,40260.06
+Imports,Total,Luxembourg,2024,40579.999
 Imports,Total,Latvia,2005,47098.15
 Imports,Total,Latvia,2006,46752.851
 Imports,Total,Latvia,2007,45194.478
@@ -1456,9 +1456,9 @@ Imports,Total,Latvia,2018,51321.398
 Imports,Total,Latvia,2019,49900.821
 Imports,Total,Latvia,2020,45812.351
 Imports,Total,Latvia,2021,45266.706
-Imports,Total,Latvia,2022,44353.204
+Imports,Total,Latvia,2022,44352.757
 Imports,Total,Latvia,2023,40509.137
-Imports,Total,Latvia,2024,42828.452
+Imports,Total,Latvia,2024,42828.53
 Imports,Total,Malta,2005,18533.722
 Imports,Total,Malta,2006,19642.667
 Imports,Total,Malta,2007,20934.667
@@ -1478,7 +1478,7 @@ Imports,Total,Malta,2020,35693.498
 Imports,Total,Malta,2021,32171.549
 Imports,Total,Malta,2022,35440.957
 Imports,Total,Malta,2023,37287.199
-Imports,Total,Malta,2024,35534.598
+Imports,Total,Malta,2024,35540.602
 Imports,Total,Netherlands,2005,1778278.746
 Imports,Total,Netherlands,2006,1864848.638
 Imports,Total,Netherlands,2007,1817809.341
@@ -1489,36 +1489,36 @@ Imports,Total,Netherlands,2011,1993139.983
 Imports,Total,Netherlands,2012,2106494.403
 Imports,Total,Netherlands,2013,2081455.229
 Imports,Total,Netherlands,2014,2067266.873
-Imports,Total,Netherlands,2015,2285636.97
-Imports,Total,Netherlands,2016,2319342.665
-Imports,Total,Netherlands,2017,2096697.511
-Imports,Total,Netherlands,2018,2127593.688
-Imports,Total,Netherlands,2019,2124212.495
-Imports,Total,Netherlands,2020,1924421.29
-Imports,Total,Netherlands,2021,2038555.704
-Imports,Total,Netherlands,2022,2177838.903
-Imports,Total,Netherlands,2023,2078942.694
-Imports,Total,Netherlands,2024,2006593.967
+Imports,Total,Netherlands,2015,2287146.298
+Imports,Total,Netherlands,2016,2319353.966
+Imports,Total,Netherlands,2017,2096325.192
+Imports,Total,Netherlands,2018,2127617.716
+Imports,Total,Netherlands,2019,2124222.379
+Imports,Total,Netherlands,2020,1924561.099
+Imports,Total,Netherlands,2021,2038393.912
+Imports,Total,Netherlands,2022,2178172.732
+Imports,Total,Netherlands,2023,2080626.358
+Imports,Total,Netherlands,2024,2007053.352
 Imports,Total,Poland,2005,419967.977
 Imports,Total,Poland,2006,464697.823
 Imports,Total,Poland,2007,489291.173
 Imports,Total,Poland,2008,519144.561
 Imports,Total,Poland,2009,500506.613
-Imports,Total,Poland,2010,551058.134
-Imports,Total,Poland,2011,580549.556
-Imports,Total,Poland,2012,550777.817
-Imports,Total,Poland,2013,534264.114
-Imports,Total,Poland,2014,552227.437
-Imports,Total,Poland,2015,578104.393
-Imports,Total,Poland,2016,603286.877
-Imports,Total,Poland,2017,673165.936
-Imports,Total,Poland,2018,746125.873
-Imports,Total,Poland,2019,736493.594
-Imports,Total,Poland,2020,680262.301
+Imports,Total,Poland,2010,551067.689
+Imports,Total,Poland,2011,580557.445
+Imports,Total,Poland,2012,550784.594
+Imports,Total,Poland,2013,534271.003
+Imports,Total,Poland,2014,552235.437
+Imports,Total,Poland,2015,578104.615
+Imports,Total,Poland,2016,603292.1
+Imports,Total,Poland,2017,673170.168
+Imports,Total,Poland,2018,746120.035
+Imports,Total,Poland,2019,736491.454
+Imports,Total,Poland,2020,680258.111
 Imports,Total,Poland,2021,694755.272
-Imports,Total,Poland,2022,747781.307
-Imports,Total,Poland,2023,736506.439
-Imports,Total,Poland,2024,695891.846
+Imports,Total,Poland,2022,747780.589
+Imports,Total,Poland,2023,736511.626
+Imports,Total,Poland,2024,695900.505
 Imports,Total,Portugal,2005,319440.62
 Imports,Total,Portugal,2006,304569.478
 Imports,Total,Portugal,2007,284812.194
@@ -1535,10 +1535,10 @@ Imports,Total,Portugal,2017,323993.004
 Imports,Total,Portugal,2018,293615.76
 Imports,Total,Portugal,2019,279962.299
 Imports,Total,Portugal,2020,240451.824
-Imports,Total,Portugal,2021,240609.578
-Imports,Total,Portugal,2022,252555.47
-Imports,Total,Portugal,2023,230829.95
-Imports,Total,Portugal,2024,233739.796
+Imports,Total,Portugal,2021,240669.502
+Imports,Total,Portugal,2022,252577.412
+Imports,Total,Portugal,2023,230859.474
+Imports,Total,Portugal,2024,233784.72
 Imports,Total,Romania,2005,198039.876
 Imports,Total,Romania,2006,204268.779
 Imports,Total,Romania,2007,202000.69
@@ -1578,7 +1578,7 @@ Imports,Total,Sweden,2020,374596.092
 Imports,Total,Sweden,2021,361811.923
 Imports,Total,Sweden,2022,374021.528
 Imports,Total,Sweden,2023,361270.384
-Imports,Total,Sweden,2024,369774.307
+Imports,Total,Sweden,2024,369778.173
 Imports,Total,Slovenia,2005,57159.258
 Imports,Total,Slovenia,2006,57333.074
 Imports,Total,Slovenia,2007,56193.395
@@ -1598,7 +1598,7 @@ Imports,Total,Slovenia,2020,66037.64
 Imports,Total,Slovenia,2021,65055.818
 Imports,Total,Slovenia,2022,76055.971
 Imports,Total,Slovenia,2023,73324.645
-Imports,Total,Slovenia,2024,76110.817
+Imports,Total,Slovenia,2024,76106.593
 Imports,Total,Slovakia,2005,203096.46
 Imports,Total,Slovakia,2006,201469.897
 Imports,Total,Slovakia,2007,205846.334

@@ -118,7 +118,7 @@ Exports,Solid fossil fuels,Germany,2020,16445.558
 Exports,Solid fossil fuels,Germany,2021,19580.52
 Exports,Solid fossil fuels,Germany,2022,20919.374
 Exports,Solid fossil fuels,Germany,2023,16474.577
-Exports,Solid fossil fuels,Germany,2024,21364.972
+Exports,Solid fossil fuels,Germany,2024,21377.723
 Exports,Solid fossil fuels,Denmark,2005,650.693
 Exports,Solid fossil fuels,Denmark,2006,761.383
 Exports,Solid fossil fuels,Denmark,2007,1294.164
@@ -138,7 +138,7 @@ Exports,Solid fossil fuels,Denmark,2020,1337.334
 Exports,Solid fossil fuels,Denmark,2021,4035.538
 Exports,Solid fossil fuels,Denmark,2022,0.0
 Exports,Solid fossil fuels,Denmark,2023,64.162
-Exports,Solid fossil fuels,Denmark,2024,90.817
+Exports,Solid fossil fuels,Denmark,2024,86.661
 Exports,Solid fossil fuels,Estonia,2005,292.917
 Exports,Solid fossil fuels,Estonia,2006,261.25
 Exports,Solid fossil fuels,Estonia,2007,316.667
@@ -235,10 +235,10 @@ Exports,Solid fossil fuels,France,2017,43.758
 Exports,Solid fossil fuels,France,2018,387.714
 Exports,Solid fossil fuels,France,2019,48.004
 Exports,Solid fossil fuels,France,2020,97.23
-Exports,Solid fossil fuels,France,2021,49.708
-Exports,Solid fossil fuels,France,2022,84.762
-Exports,Solid fossil fuels,France,2023,21.101
-Exports,Solid fossil fuels,France,2024,873.416
+Exports,Solid fossil fuels,France,2021,0.0
+Exports,Solid fossil fuels,France,2022,0.0
+Exports,Solid fossil fuels,France,2023,0.0
+Exports,Solid fossil fuels,France,2024,0.0
 Exports,Solid fossil fuels,Croatia,2005,0.0
 Exports,Solid fossil fuels,Croatia,2006,0.0
 Exports,Solid fossil fuels,Croatia,2007,0.0
@@ -417,7 +417,7 @@ Exports,Solid fossil fuels,Netherlands,2019,683.518
 Exports,Solid fossil fuels,Netherlands,2020,2189.064
 Exports,Solid fossil fuels,Netherlands,2021,410.328
 Exports,Solid fossil fuels,Netherlands,2022,1266.422
-Exports,Solid fossil fuels,Netherlands,2023,3835.547
+Exports,Solid fossil fuels,Netherlands,2023,3835.61
 Exports,Solid fossil fuels,Netherlands,2024,1218.913
 Exports,Solid fossil fuels,Poland,2005,176118.386
 Exports,Solid fossil fuels,Poland,2006,181931.263
@@ -571,13 +571,13 @@ Exports,Natural gas,Belgium,2013,9215.627
 Exports,Natural gas,Belgium,2014,8148.979
 Exports,Natural gas,Belgium,2015,16607.066
 Exports,Natural gas,Belgium,2016,6761.079
-Exports,Natural gas,Belgium,2017,3132.658
-Exports,Natural gas,Belgium,2018,13369.197
-Exports,Natural gas,Belgium,2019,43854.704
+Exports,Natural gas,Belgium,2017,3132.633
+Exports,Natural gas,Belgium,2018,13369.171
+Exports,Natural gas,Belgium,2019,43854.729
 Exports,Natural gas,Belgium,2020,33937.084
-Exports,Natural gas,Belgium,2021,28206.941
+Exports,Natural gas,Belgium,2021,28206.916
 Exports,Natural gas,Belgium,2022,83838.743
-Exports,Natural gas,Belgium,2023,79843.196
+Exports,Natural gas,Belgium,2023,79843.171
 Exports,Natural gas,Belgium,2024,48154.404
 Exports,Natural gas,Bulgaria,2005,0.0
 Exports,Natural gas,Bulgaria,2006,0.0
@@ -624,8 +624,8 @@ Exports,Natural gas,Czechia,2006,799.5
 Exports,Natural gas,Czechia,2007,812.75
 Exports,Natural gas,Czechia,2008,218.5
 Exports,Natural gas,Czechia,2009,266.75
-Exports,Natural gas,Czechia,2010,1515.75
-Exports,Natural gas,Czechia,2011,1594.5
+Exports,Natural gas,Czechia,2010,1515.759
+Exports,Natural gas,Czechia,2011,1594.509
 Exports,Natural gas,Czechia,2012,71.0
 Exports,Natural gas,Czechia,2013,77.5
 Exports,Natural gas,Czechia,2014,11.25
@@ -738,7 +738,7 @@ Exports,Natural gas,Spain,2020,11852.091
 Exports,Natural gas,Spain,2021,30565.261
 Exports,Natural gas,Spain,2022,61262.838
 Exports,Natural gas,Spain,2023,66414.887
-Exports,Natural gas,Spain,2024,29466.106
+Exports,Natural gas,Spain,2024,29466.105
 Exports,Natural gas,Finland,2005,0.0
 Exports,Natural gas,Finland,2006,0.0
 Exports,Natural gas,Finland,2007,0.0
@@ -955,10 +955,10 @@ Exports,Natural gas,Netherlands,2017,216158.866
 Exports,Natural gas,Netherlands,2018,205911.814
 Exports,Natural gas,Netherlands,2019,198844.115
 Exports,Natural gas,Netherlands,2020,136309.887
-Exports,Natural gas,Netherlands,2021,138935.163
-Exports,Natural gas,Netherlands,2022,147136.101
-Exports,Natural gas,Netherlands,2023,166247.054
-Exports,Natural gas,Netherlands,2024,137278.425
+Exports,Natural gas,Netherlands,2021,138930.96
+Exports,Natural gas,Netherlands,2022,147203.271
+Exports,Natural gas,Netherlands,2023,166588.869
+Exports,Natural gas,Netherlands,2024,137609.184
 Exports,Natural gas,Poland,2005,416.75
 Exports,Natural gas,Poland,2006,436.25
 Exports,Natural gas,Poland,2007,419.25
@@ -1097,8 +1097,8 @@ Exports,Oil and petroleum products (excluding biofuel portion),Austria,2019,3293
 Exports,Oil and petroleum products (excluding biofuel portion),Austria,2020,32267.158
 Exports,Oil and petroleum products (excluding biofuel portion),Austria,2021,33638.151
 Exports,Oil and petroleum products (excluding biofuel portion),Austria,2022,19470.312
-Exports,Oil and petroleum products (excluding biofuel portion),Austria,2023,27119.88
-Exports,Oil and petroleum products (excluding biofuel portion),Austria,2024,27549.637
+Exports,Oil and petroleum products (excluding biofuel portion),Austria,2023,26807.721
+Exports,Oil and petroleum products (excluding biofuel portion),Austria,2024,27380.334
 Exports,Oil and petroleum products (excluding biofuel portion),Belgium,2005,301313.099
 Exports,Oil and petroleum products (excluding biofuel portion),Belgium,2006,283973.429
 Exports,Oil and petroleum products (excluding biofuel portion),Belgium,2007,291692.923
@@ -1198,7 +1198,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Germany,2020,2563
 Exports,Oil and petroleum products (excluding biofuel portion),Germany,2021,293933.798
 Exports,Oil and petroleum products (excluding biofuel portion),Germany,2022,317835.815
 Exports,Oil and petroleum products (excluding biofuel portion),Germany,2023,283341.404
-Exports,Oil and petroleum products (excluding biofuel portion),Germany,2024,325334.446
+Exports,Oil and petroleum products (excluding biofuel portion),Germany,2024,330421.974
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2005,211914.611
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2006,192316.083
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2007,167300.153
@@ -1216,9 +1216,9 @@ Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2018,1108
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2019,103708.421
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2020,94922.506
 Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2021,93473.404
-Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2022,76592.257
-Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2023,75453.031
-Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2024,68381.888
+Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2022,76592.242
+Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2023,75453.061
+Exports,Oil and petroleum products (excluding biofuel portion),Denmark,2024,68381.875
 Exports,Oil and petroleum products (excluding biofuel portion),Estonia,2005,2586.698
 Exports,Oil and petroleum products (excluding biofuel portion),Estonia,2006,2945.102
 Exports,Oil and petroleum products (excluding biofuel portion),Estonia,2007,4054.398
@@ -1298,7 +1298,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Finland,2020,1032
 Exports,Oil and petroleum products (excluding biofuel portion),Finland,2021,76429.486
 Exports,Oil and petroleum products (excluding biofuel portion),Finland,2022,92492.885
 Exports,Oil and petroleum products (excluding biofuel portion),Finland,2023,93677.143
-Exports,Oil and petroleum products (excluding biofuel portion),Finland,2024,81004.22
+Exports,Oil and petroleum products (excluding biofuel portion),Finland,2024,81016.738
 Exports,Oil and petroleum products (excluding biofuel portion),France,2005,320834.852
 Exports,Oil and petroleum products (excluding biofuel portion),France,2006,324859.621
 Exports,Oil and petroleum products (excluding biofuel portion),France,2007,306017.544
@@ -1315,10 +1315,10 @@ Exports,Oil and petroleum products (excluding biofuel portion),France,2017,24011
 Exports,Oil and petroleum products (excluding biofuel portion),France,2018,235872.019
 Exports,Oil and petroleum products (excluding biofuel portion),France,2019,203806.463
 Exports,Oil and petroleum products (excluding biofuel portion),France,2020,149941.322
-Exports,Oil and petroleum products (excluding biofuel portion),France,2021,147921.18
+Exports,Oil and petroleum products (excluding biofuel portion),France,2021,147921.202
 Exports,Oil and petroleum products (excluding biofuel portion),France,2022,161153.425
 Exports,Oil and petroleum products (excluding biofuel portion),France,2023,171741.637
-Exports,Oil and petroleum products (excluding biofuel portion),France,2024,187716.459
+Exports,Oil and petroleum products (excluding biofuel portion),France,2024,187388.494
 Exports,Oil and petroleum products (excluding biofuel portion),Croatia,2005,22293.242
 Exports,Oil and petroleum products (excluding biofuel portion),Croatia,2006,21990.618
 Exports,Oil and petroleum products (excluding biofuel portion),Croatia,2007,24108.008
@@ -1378,7 +1378,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2020,1795
 Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2021,18886.035
 Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2022,17365.194
 Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2023,14083.447
-Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2024,12800.395
+Exports,Oil and petroleum products (excluding biofuel portion),Ireland,2024,12806.727
 Exports,Oil and petroleum products (excluding biofuel portion),Italy,2005,345383.433
 Exports,Oil and petroleum products (excluding biofuel portion),Italy,2006,327530.378
 Exports,Oil and petroleum products (excluding biofuel portion),Italy,2007,368930.283
@@ -1438,7 +1438,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2020,3
 Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2021,9.355
 Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2022,11.298
 Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2023,8.454
-Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,1.457
+Exports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,50.456
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2005,5867.636
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2006,3143.978
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2007,1726.019
@@ -1458,7 +1458,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2020,3421.
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2021,4004.684
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2022,7078.492
 Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2023,6980.936
-Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2024,7977.34
+Exports,Oil and petroleum products (excluding biofuel portion),Latvia,2024,7928.484
 Exports,Oil and petroleum products (excluding biofuel portion),Malta,2005,0.0
 Exports,Oil and petroleum products (excluding biofuel portion),Malta,2006,0.0
 Exports,Oil and petroleum products (excluding biofuel portion),Malta,2007,0.0
@@ -1489,34 +1489,34 @@ Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2011,
 Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2012,1211645.257
 Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2013,1201517.278
 Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2014,1194758.932
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,1320219.622
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,1337716.42
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,1291049.475
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,1267636.961
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,1230610.24
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,1080662.779
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,1277319.297
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,1258711.542
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,1238985.271
-Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,1192085.291
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,1320963.696
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,1337661.976
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,1290624.498
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,1267609.301
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,1230679.409
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,1080609.324
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,1277158.41
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,1258590.623
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,1230291.23
+Exports,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,1191384.207
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2005,34724.18
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2006,36475.232
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2007,39482.877
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2008,38213.478
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2009,31530.326
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2010,40945.549
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2011,55645.364
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2012,68515.003
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2013,80255.083
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2014,86577.889
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2015,97532.413
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2016,83997.213
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2017,61583.277
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2018,71984.678
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2019,63098.887
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2020,54499.2
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2010,41120.549
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2011,55868.031
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2012,68771.669
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2013,80543.083
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2014,86899.333
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2015,97837.19
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2016,84276.547
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2017,61857.846
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2018,71647.902
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2019,62788.155
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2020,54347.875
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2021,47104.016
-Exports,Oil and petroleum products (excluding biofuel portion),Poland,2022,62204.84
+Exports,Oil and petroleum products (excluding biofuel portion),Poland,2022,62075.049
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2023,68104.69
 Exports,Oil and petroleum products (excluding biofuel portion),Poland,2024,69951.776
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2005,28089.675
@@ -1528,7 +1528,7 @@ Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2010,333
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2011,33277.361
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2012,43389.25
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2013,65151.833
-Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2014,55625.878
+Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2014,55566.306
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2015,80389.792
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2016,78961.514
 Exports,Oil and petroleum products (excluding biofuel portion),Portugal,2017,81884.656
@@ -1638,13 +1638,13 @@ Gross available energy,Solid fossil fuels,Austria,2020,28743.6
 Gross available energy,Solid fossil fuels,Austria,2021,29721.264
 Gross available energy,Solid fossil fuels,Austria,2022,28861.196
 Gross available energy,Solid fossil fuels,Austria,2023,27944.581
-Gross available energy,Solid fossil fuels,Austria,2024,27227.136
+Gross available energy,Solid fossil fuels,Austria,2024,26942.23
 Gross available energy,Solid fossil fuels,Belgium,2005,60168.639
 Gross available energy,Solid fossil fuels,Belgium,2006,57594.378
 Gross available energy,Solid fossil fuels,Belgium,2007,51384.188
 Gross available energy,Solid fossil fuels,Belgium,2008,53009.36
 Gross available energy,Solid fossil fuels,Belgium,2009,36463.253
-Gross available energy,Solid fossil fuels,Belgium,2010,44044.886
+Gross available energy,Solid fossil fuels,Belgium,2010,43987.342
 Gross available energy,Solid fossil fuels,Belgium,2011,40764.586
 Gross available energy,Solid fossil fuels,Belgium,2012,37630.796
 Gross available energy,Solid fossil fuels,Belgium,2013,41438.68
@@ -1718,7 +1718,7 @@ Gross available energy,Solid fossil fuels,Czechia,2020,143029.252
 Gross available energy,Solid fossil fuels,Czechia,2021,150113.591
 Gross available energy,Solid fossil fuels,Czechia,2022,156478.901
 Gross available energy,Solid fossil fuels,Czechia,2023,124696.868
-Gross available energy,Solid fossil fuels,Czechia,2024,111509.274
+Gross available energy,Solid fossil fuels,Czechia,2024,110815.448
 Gross available energy,Solid fossil fuels,Germany,2005,951816.254
 Gross available energy,Solid fossil fuels,Germany,2006,1001874.282
 Gross available energy,Solid fossil fuels,Germany,2007,1001448.724
@@ -1738,7 +1738,7 @@ Gross available energy,Solid fossil fuels,Germany,2020,519337.671
 Gross available energy,Solid fossil fuels,Germany,2021,627036.7
 Gross available energy,Solid fossil fuels,Germany,2022,646886.425
 Gross available energy,Solid fossil fuels,Germany,2023,487943.487
-Gross available energy,Solid fossil fuels,Germany,2024,439250.628
+Gross available energy,Solid fossil fuels,Germany,2024,441131.262
 Gross available energy,Solid fossil fuels,Denmark,2005,43192.308
 Gross available energy,Solid fossil fuels,Denmark,2006,63697.534
 Gross available energy,Solid fossil fuels,Denmark,2007,54098.988
@@ -1757,8 +1757,8 @@ Gross available energy,Solid fossil fuels,Denmark,2019,11268.613
 Gross available energy,Solid fossil fuels,Denmark,2020,9533.273
 Gross available energy,Solid fossil fuels,Denmark,2021,13025.799
 Gross available energy,Solid fossil fuels,Denmark,2022,11865.84
-Gross available energy,Solid fossil fuels,Denmark,2023,7736.236
-Gross available energy,Solid fossil fuels,Denmark,2024,5166.192
+Gross available energy,Solid fossil fuels,Denmark,2023,7736.235
+Gross available energy,Solid fossil fuels,Denmark,2024,5060.762
 Gross available energy,Solid fossil fuels,Estonia,2005,129.51
 Gross available energy,Solid fossil fuels,Estonia,2006,266.783
 Gross available energy,Solid fossil fuels,Estonia,2007,663.967
@@ -1855,10 +1855,10 @@ Gross available energy,Solid fossil fuels,France,2017,115387.063
 Gross available energy,Solid fossil fuels,France,2018,106206.598
 Gross available energy,Solid fossil fuels,France,2019,85231.388
 Gross available energy,Solid fossil fuels,France,2020,61626.136
-Gross available energy,Solid fossil fuels,France,2021,98472.618
-Gross available energy,Solid fossil fuels,France,2022,86770.439
-Gross available energy,Solid fossil fuels,France,2023,69769.455
-Gross available energy,Solid fossil fuels,France,2024,62302.644
+Gross available energy,Solid fossil fuels,France,2021,98472.626
+Gross available energy,Solid fossil fuels,France,2022,86770.447
+Gross available energy,Solid fossil fuels,France,2023,69769.448
+Gross available energy,Solid fossil fuels,France,2024,62303.61
 Gross available energy,Solid fossil fuels,Croatia,2005,7950.154
 Gross available energy,Solid fossil fuels,Croatia,2006,7380.738
 Gross available energy,Solid fossil fuels,Croatia,2007,8015.021
@@ -1917,8 +1917,8 @@ Gross available energy,Solid fossil fuels,Ireland,2019,4507.588
 Gross available energy,Solid fossil fuels,Ireland,2020,5209.01
 Gross available energy,Solid fossil fuels,Ireland,2021,10633.204
 Gross available energy,Solid fossil fuels,Ireland,2022,8457.579
-Gross available energy,Solid fossil fuels,Ireland,2023,5103.51
-Gross available energy,Solid fossil fuels,Ireland,2024,3359.459
+Gross available energy,Solid fossil fuels,Ireland,2023,5107.366
+Gross available energy,Solid fossil fuels,Ireland,2024,3358.741
 Gross available energy,Solid fossil fuels,Italy,2005,191533.537
 Gross available energy,Solid fossil fuels,Italy,2006,193911.251
 Gross available energy,Solid fossil fuels,Italy,2007,189892.568
@@ -1934,11 +1934,11 @@ Gross available energy,Solid fossil fuels,Italy,2016,127732.32
 Gross available energy,Solid fossil fuels,Italy,2017,108645.096
 Gross available energy,Solid fossil fuels,Italy,2018,99298.817
 Gross available energy,Solid fossil fuels,Italy,2019,75366.699
-Gross available energy,Solid fossil fuels,Italy,2020,59249.607
-Gross available energy,Solid fossil fuels,Italy,2021,64403.831
-Gross available energy,Solid fossil fuels,Italy,2022,86184.514
-Gross available energy,Solid fossil fuels,Italy,2023,56014.673
-Gross available energy,Solid fossil fuels,Italy,2024,26784.201
+Gross available energy,Solid fossil fuels,Italy,2020,60852.315
+Gross available energy,Solid fossil fuels,Italy,2021,66235.497
+Gross available energy,Solid fossil fuels,Italy,2022,87863.542
+Gross available energy,Solid fossil fuels,Italy,2023,57541.062
+Gross available energy,Solid fossil fuels,Italy,2024,27547.395
 Gross available energy,Solid fossil fuels,Lithuania,2005,1951.222
 Gross available energy,Solid fossil fuels,Lithuania,2006,2709.788
 Gross available energy,Solid fossil fuels,Lithuania,2007,2586.336
@@ -1994,7 +1994,7 @@ Gross available energy,Solid fossil fuels,Latvia,2016,468.843
 Gross available energy,Solid fossil fuels,Latvia,2017,469.683
 Gross available energy,Solid fossil fuels,Latvia,2018,526.065
 Gross available energy,Solid fossil fuels,Latvia,2019,456.838
-Gross available energy,Solid fossil fuels,Latvia,2020,267.09
+Gross available energy,Solid fossil fuels,Latvia,2020,267.098
 Gross available energy,Solid fossil fuels,Latvia,2021,199.636
 Gross available energy,Solid fossil fuels,Latvia,2022,130.575
 Gross available energy,Solid fossil fuels,Latvia,2023,130.214
@@ -2036,9 +2036,9 @@ Gross available energy,Solid fossil fuels,Netherlands,2018,96091.794
 Gross available energy,Solid fossil fuels,Netherlands,2019,74707.481
 Gross available energy,Solid fossil fuels,Netherlands,2020,47785.078
 Gross available energy,Solid fossil fuels,Netherlands,2021,65091.112
-Gross available energy,Solid fossil fuels,Netherlands,2022,64257.603
-Gross available energy,Solid fossil fuels,Netherlands,2023,43998.431
-Gross available energy,Solid fossil fuels,Netherlands,2024,47850.24
+Gross available energy,Solid fossil fuels,Netherlands,2022,64257.624
+Gross available energy,Solid fossil fuels,Netherlands,2023,44010.267
+Gross available energy,Solid fossil fuels,Netherlands,2024,47881.043
 Gross available energy,Solid fossil fuels,Poland,2005,635655.765
 Gross available energy,Solid fossil fuels,Poland,2006,665554.874
 Gross available energy,Solid fossil fuels,Poland,2007,648766.148
@@ -2056,9 +2056,9 @@ Gross available energy,Solid fossil fuels,Poland,2018,572778.42
 Gross available energy,Solid fossil fuels,Poland,2019,509869.725
 Gross available energy,Solid fossil fuels,Poland,2020,475838.038
 Gross available energy,Solid fossil fuels,Poland,2021,533979.883
-Gross available energy,Solid fossil fuels,Poland,2022,490153.472
+Gross available energy,Solid fossil fuels,Poland,2022,490153.466
 Gross available energy,Solid fossil fuels,Poland,2023,395861.441
-Gross available energy,Solid fossil fuels,Poland,2024,372247.241
+Gross available energy,Solid fossil fuels,Poland,2024,372247.248
 Gross available energy,Solid fossil fuels,Portugal,2005,38949.662
 Gross available energy,Solid fossil fuels,Portugal,2006,38484.687
 Gross available energy,Solid fossil fuels,Portugal,2007,33576.263
@@ -2184,21 +2184,21 @@ Gross available energy,Natural gas,Belgium,2006,175732.721
 Gross available energy,Natural gas,Belgium,2007,174779.107
 Gross available energy,Natural gas,Belgium,2008,173159.127
 Gross available energy,Natural gas,Belgium,2009,175802.144
-Gross available energy,Natural gas,Belgium,2010,195407.294
+Gross available energy,Natural gas,Belgium,2010,190258.182
 Gross available energy,Natural gas,Belgium,2011,168053.526
 Gross available energy,Natural gas,Belgium,2012,167777.726
 Gross available energy,Natural gas,Belgium,2013,169025.84
 Gross available energy,Natural gas,Belgium,2014,147516.893
 Gross available energy,Natural gas,Belgium,2015,162741.531
 Gross available energy,Natural gas,Belgium,2016,166020.247
-Gross available energy,Natural gas,Belgium,2017,169751.331
-Gross available energy,Natural gas,Belgium,2018,175191.988
-Gross available energy,Natural gas,Belgium,2019,177581.139
-Gross available energy,Natural gas,Belgium,2020,176543.309
-Gross available energy,Natural gas,Belgium,2021,177212.724
-Gross available energy,Natural gas,Belgium,2022,150867.227
-Gross available energy,Natural gas,Belgium,2023,142403.178
-Gross available energy,Natural gas,Belgium,2024,139464.784
+Gross available energy,Natural gas,Belgium,2017,169613.473
+Gross available energy,Natural gas,Belgium,2018,175077.056
+Gross available energy,Natural gas,Belgium,2019,177432.496
+Gross available energy,Natural gas,Belgium,2020,176407.884
+Gross available energy,Natural gas,Belgium,2021,177167.424
+Gross available energy,Natural gas,Belgium,2022,150728.14
+Gross available energy,Natural gas,Belgium,2023,142283.505
+Gross available energy,Natural gas,Belgium,2024,139190.174
 Gross available energy,Natural gas,Bulgaria,2005,32611.162
 Gross available energy,Natural gas,Bulgaria,2006,33734.252
 Gross available energy,Natural gas,Bulgaria,2007,35011.098
@@ -2244,12 +2244,12 @@ Gross available energy,Natural gas,Czechia,2006,88312.75
 Gross available energy,Natural gas,Czechia,2007,84185.5
 Gross available energy,Natural gas,Czechia,2008,83428.25
 Gross available energy,Natural gas,Czechia,2009,79133.5
-Gross available energy,Natural gas,Czechia,2010,93848.75
-Gross available energy,Natural gas,Czechia,2011,79190.5
-Gross available energy,Natural gas,Czechia,2012,79736.5
+Gross available energy,Natural gas,Czechia,2010,93847.851
+Gross available energy,Natural gas,Czechia,2011,79191.204
+Gross available energy,Natural gas,Czechia,2012,79736.533
 Gross available energy,Natural gas,Czechia,2013,80786.75
-Gross available energy,Natural gas,Czechia,2014,71898.0
-Gross available energy,Natural gas,Czechia,2015,75394.5
+Gross available energy,Natural gas,Czechia,2014,71897.972
+Gross available energy,Natural gas,Czechia,2015,75394.294
 Gross available energy,Natural gas,Czechia,2016,81599.067
 Gross available energy,Natural gas,Czechia,2017,83747.5
 Gross available energy,Natural gas,Czechia,2018,79306.188
@@ -2258,7 +2258,7 @@ Gross available energy,Natural gas,Czechia,2020,84621.075
 Gross available energy,Natural gas,Czechia,2021,90675.107
 Gross available energy,Natural gas,Czechia,2022,73753.43
 Gross available energy,Natural gas,Czechia,2023,66947.766
-Gross available energy,Natural gas,Czechia,2024,66819.31
+Gross available energy,Natural gas,Czechia,2024,66819.311
 Gross available energy,Natural gas,Germany,2005,904602.487
 Gross available energy,Natural gas,Germany,2006,922210.86
 Gross available energy,Natural gas,Germany,2007,889637.246
@@ -2298,7 +2298,7 @@ Gross available energy,Natural gas,Denmark,2020,24565.309
 Gross available energy,Natural gas,Denmark,2021,22443.333
 Gross available energy,Natural gas,Denmark,2022,16906.458
 Gross available energy,Natural gas,Denmark,2023,15352.909
-Gross available energy,Natural gas,Denmark,2024,16716.704
+Gross available energy,Natural gas,Denmark,2024,16716.382
 Gross available energy,Natural gas,Estonia,2005,9300.25
 Gross available energy,Natural gas,Estonia,2006,9398.75
 Gross available energy,Natural gas,Estonia,2007,9343.0
@@ -2358,7 +2358,7 @@ Gross available energy,Natural gas,Spain,2020,324901.811
 Gross available energy,Natural gas,Spain,2021,343242.973
 Gross available energy,Natural gas,Spain,2022,329741.565
 Gross available energy,Natural gas,Spain,2023,294725.081
-Gross available energy,Natural gas,Spain,2024,283158.928
+Gross available energy,Natural gas,Spain,2024,283158.927
 Gross available energy,Natural gas,Finland,2005,41945.75
 Gross available energy,Natural gas,Finland,2006,45185.5
 Gross available energy,Natural gas,Finland,2007,43395.239
@@ -2378,7 +2378,7 @@ Gross available energy,Natural gas,Finland,2020,24624.067
 Gross available energy,Natural gas,Finland,2021,24755.174
 Gross available energy,Natural gas,Finland,2022,12860.846
 Gross available energy,Natural gas,Finland,2023,15004.217
-Gross available energy,Natural gas,Finland,2024,16603.978
+Gross available energy,Natural gas,Finland,2024,16436.236
 Gross available energy,Natural gas,France,2005,477127.271
 Gross available energy,Natural gas,France,2006,460801.542
 Gross available energy,Natural gas,France,2007,447605.549
@@ -2393,12 +2393,12 @@ Gross available energy,Natural gas,France,2015,407517.639
 Gross available energy,Natural gas,France,2016,445299.437
 Gross available energy,Natural gas,France,2017,447657.066
 Gross available energy,Natural gas,France,2018,427731.134
-Gross available energy,Natural gas,France,2019,435676.246
-Gross available energy,Natural gas,France,2020,405183.865
-Gross available energy,Natural gas,France,2021,430061.593
-Gross available energy,Natural gas,France,2022,385821.187
-Gross available energy,Natural gas,France,2023,340109.402
-Gross available energy,Natural gas,France,2024,318189.84
+Gross available energy,Natural gas,France,2019,435676.239
+Gross available energy,Natural gas,France,2020,405201.806
+Gross available energy,Natural gas,France,2021,430176.258
+Gross available energy,Natural gas,France,2022,387173.885
+Gross available energy,Natural gas,France,2023,342267.6
+Gross available energy,Natural gas,France,2024,320760.979
 Gross available energy,Natural gas,Croatia,2005,27644.05
 Gross available energy,Natural gas,Croatia,2006,27339.0
 Gross available energy,Natural gas,Croatia,2007,31413.75
@@ -2478,7 +2478,7 @@ Gross available energy,Natural gas,Italy,2020,677864.094
 Gross available energy,Natural gas,Italy,2021,726066.08
 Gross available energy,Natural gas,Italy,2022,652488.827
 Gross available energy,Natural gas,Italy,2023,585332.272
-Gross available energy,Natural gas,Italy,2024,588807.187
+Gross available energy,Natural gas,Italy,2024,588807.185
 Gross available energy,Natural gas,Lithuania,2005,28801.25
 Gross available energy,Natural gas,Lithuania,2006,28540.75
 Gross available energy,Natural gas,Lithuania,2007,33629.5
@@ -2518,7 +2518,7 @@ Gross available energy,Natural gas,Luxembourg,2020,7225.362
 Gross available energy,Natural gas,Luxembourg,2021,7789.807
 Gross available energy,Natural gas,Luxembourg,2022,6117.396
 Gross available energy,Natural gas,Luxembourg,2023,5732.4
-Gross available energy,Natural gas,Luxembourg,2024,6033.957
+Gross available energy,Natural gas,Luxembourg,2024,6033.956
 Gross available energy,Natural gas,Latvia,2005,15792.25
 Gross available energy,Natural gas,Latvia,2006,16359.0
 Gross available energy,Natural gas,Latvia,2007,15811.75
@@ -2575,10 +2575,10 @@ Gross available energy,Natural gas,Netherlands,2017,362430.045
 Gross available energy,Natural gas,Netherlands,2018,357706.389
 Gross available energy,Natural gas,Netherlands,2019,373572.713
 Gross available energy,Natural gas,Netherlands,2020,367138.55
-Gross available energy,Natural gas,Netherlands,2021,352162.14
-Gross available energy,Natural gas,Netherlands,2022,272608.418
-Gross available energy,Natural gas,Netherlands,2023,260414.858
-Gross available energy,Natural gas,Netherlands,2024,266066.204
+Gross available energy,Natural gas,Netherlands,2021,352172.645
+Gross available energy,Natural gas,Netherlands,2022,272902.718
+Gross available energy,Natural gas,Netherlands,2023,260453.515
+Gross available energy,Natural gas,Netherlands,2024,266109.248
 Gross available energy,Natural gas,Poland,2005,142287.25
 Gross available energy,Natural gas,Poland,2006,146323.25
 Gross available energy,Natural gas,Poland,2007,145312.25
@@ -2598,7 +2598,7 @@ Gross available energy,Natural gas,Poland,2020,202831.135
 Gross available energy,Natural gas,Poland,2021,212022.84
 Gross available energy,Natural gas,Poland,2022,174961.731
 Gross available energy,Natural gas,Poland,2023,183325.345
-Gross available energy,Natural gas,Poland,2024,197330.877
+Gross available energy,Natural gas,Poland,2024,197331.127
 Gross available energy,Natural gas,Portugal,2005,43620.5
 Gross available energy,Natural gas,Portugal,2006,42328.5
 Gross available energy,Natural gas,Portugal,2007,44291.25
@@ -2717,8 +2717,8 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Au
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2020,129448.04
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2021,137251.518
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2022,132639.86
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2023,132464.826
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2024,129223.641
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2023,131269.516
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Austria,2024,128492.441
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Belgium,2005,375492.724
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Belgium,2006,369501.347
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Belgium,2007,371939.544
@@ -2758,7 +2758,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Bu
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Bulgaria,2021,54157.896
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Bulgaria,2022,56992.737
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Bulgaria,2023,56354.543
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Bulgaria,2024,59576.317
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Bulgaria,2024,59548.325
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Cyprus,2005,31897.291
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Cyprus,2006,33080.887
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Cyprus,2007,34017.268
@@ -2818,7 +2818,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Ge
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Germany,2021,1153298.581
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Germany,2022,1181772.381
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Germany,2023,1102579.427
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Germany,2024,1096970.994
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Germany,2024,1104359.745
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2005,104990.778
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2006,109680.347
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2007,110180.167
@@ -2836,9 +2836,9 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),De
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2019,89217.557
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2020,74530.234
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2021,75444.696
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2022,81849.187
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2023,80765.039
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2024,83366.378
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2022,81849.195
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2023,81857.881
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Denmark,2024,84757.278
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Estonia,2005,10890.145
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Estonia,2006,11939.83
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Estonia,2007,12408.943
@@ -2877,7 +2877,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Gr
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2020,130187.427
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2021,139549.512
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2022,161117.151
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2023,156169.06
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2023,156249.929
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Greece,2024,161637.782
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Spain,2005,915479.139
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Spain,2006,915928.861
@@ -2917,8 +2917,8 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Fi
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2020,94818.658
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2021,87898.275
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2022,94646.252
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2023,91932.867
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2024,87426.923
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2023,91920.839
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Finland,2024,87472.239
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2005,1120748.905
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2006,1114261.789
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2007,1101467.503
@@ -2935,10 +2935,10 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Fr
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2018,912790.169
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2019,919004.174
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2020,763684.397
-Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2021,812111.61
+Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2021,812111.588
 Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2022,818127.525
-Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2023,824429.034
-Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2024,794553.772
+Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2023,824522.263
+Gross available energy,Oil and petroleum products (excluding biofuel portion),France,2024,792773.641
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Croatia,2005,52874.616
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Croatia,2006,53925.356
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Croatia,2007,55038.692
@@ -2997,8 +2997,8 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Ir
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2020,74278.541
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2021,80136.667
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2022,84560.583
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2023,84374.602
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2024,85831.009
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2023,84364.81
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Ireland,2024,84726.16
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2005,995066.512
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2006,982272.237
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2007,958327.752
@@ -3018,7 +3018,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),It
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2021,622301.239
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2022,627978.476
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2023,633710.951
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2024,626974.155
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Italy,2024,626974.147
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Lithuania,2005,32927.831
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Lithuania,2006,32892.132
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Lithuania,2007,32679.758
@@ -3058,7 +3058,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Lu
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Luxembourg,2021,29903.255
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Luxembourg,2022,27225.14
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Luxembourg,2023,26218.141
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,25332.683
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,25590.773
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2005,20286.702
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2006,21151.572
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2007,22426.595
@@ -3078,7 +3078,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),La
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2021,19799.486
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2022,18795.566
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2023,18906.518
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2024,17616.964
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Latvia,2024,17663.299
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2005,18533.722
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2006,19642.667
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2007,20934.667
@@ -3098,7 +3098,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Ma
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2021,26955.782
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2022,30241.067
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2023,31751.082
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2024,30183.469
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Malta,2024,30187.121
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2005,585091.21
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2006,601598.423
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2007,607320.794
@@ -3109,34 +3109,34 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Ne
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2012,535440.131
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2013,514010.27
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2014,503305.446
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,491334.481
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,505236.823
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,515261.41
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,499018.642
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,482975.308
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,455617.253
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,460900.643
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,454724.559
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,451779.428
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,450625.844
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,491922.883
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,505302.797
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,515314.231
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,499062.179
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,482911.247
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,455857.554
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,460894.672
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,454853.262
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,461956.412
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,450799.124
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2005,259478.699
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2006,278740.876
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2007,284988.139
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2008,295880.366
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2009,288557.609
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2010,304352.264
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2011,306326.753
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2012,292064.984
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2013,266969.188
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2014,265424.086
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2015,282212.996
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2016,311106.485
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2017,351652.899
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2018,361284.05
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2019,367233.696
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2020,345852.708
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2021,367788.993
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2022,386042.061
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2010,304188.82
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2011,306111.753
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2012,291817.65
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2013,266687.965
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2014,265112.641
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2015,281907.329
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2016,310832.151
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2017,351380.592
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2018,361616.151
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2019,367538.583
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2020,346002.468
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2021,367800.042
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2022,386166.996
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2023,387294.887
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Poland,2024,387529.885
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2005,194387.654
@@ -3148,7 +3148,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Po
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2011,140666.08
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2012,126905.033
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2013,127037.504
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2014,125708.977
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2014,125768.55
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2015,127943.022
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2016,129379.769
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2017,132155.503
@@ -3158,7 +3158,7 @@ Gross available energy,Oil and petroleum products (excluding biofuel portion),Po
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2021,114006.427
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2022,127687.098
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2023,124411.616
-Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2024,121676.998
+Gross available energy,Oil and petroleum products (excluding biofuel portion),Portugal,2024,121677.908
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Romania,2005,113939.174
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Romania,2006,121727.849
 Gross available energy,Oil and petroleum products (excluding biofuel portion),Romania,2007,120004.824
@@ -3258,13 +3258,13 @@ Imports,Solid fossil fuels,Austria,2020,28417.762
 Imports,Solid fossil fuels,Austria,2021,29998.895
 Imports,Solid fossil fuels,Austria,2022,29248.445
 Imports,Solid fossil fuels,Austria,2023,28892.277
-Imports,Solid fossil fuels,Austria,2024,27576.209
+Imports,Solid fossil fuels,Austria,2024,27298.423
 Imports,Solid fossil fuels,Belgium,2005,69911.632
 Imports,Solid fossil fuels,Belgium,2006,64465.547
 Imports,Solid fossil fuels,Belgium,2007,60902.689
 Imports,Solid fossil fuels,Belgium,2008,65977.288
 Imports,Solid fossil fuels,Belgium,2009,39761.924
-Imports,Solid fossil fuels,Belgium,2010,51014.094
+Imports,Solid fossil fuels,Belgium,2010,50956.55
 Imports,Solid fossil fuels,Belgium,2011,49225.778
 Imports,Solid fossil fuels,Belgium,2012,45047.068
 Imports,Solid fossil fuels,Belgium,2013,46243.007
@@ -3338,7 +3338,7 @@ Imports,Solid fossil fuels,Czechia,2020,32337.466
 Imports,Solid fossil fuels,Czechia,2021,40441.561
 Imports,Solid fossil fuels,Czechia,2022,39926.639
 Imports,Solid fossil fuels,Czechia,2023,32933.737
-Imports,Solid fossil fuels,Czechia,2024,27030.38
+Imports,Solid fossil fuels,Czechia,2024,26888.782
 Imports,Solid fossil fuels,Germany,2005,309104.802
 Imports,Solid fossil fuels,Germany,2006,388352.153
 Imports,Solid fossil fuels,Germany,2007,379927.572
@@ -3358,7 +3358,7 @@ Imports,Solid fossil fuels,Germany,2020,245275.274
 Imports,Solid fossil fuels,Germany,2021,319226.038
 Imports,Solid fossil fuels,Germany,2022,346994.874
 Imports,Solid fossil fuels,Germany,2023,254334.1
-Imports,Solid fossil fuels,Germany,2024,218439.223
+Imports,Solid fossil fuels,Germany,2024,219646.221
 Imports,Solid fossil fuels,Denmark,2005,41417.719
 Imports,Solid fossil fuels,Denmark,2006,60385.283
 Imports,Solid fossil fuels,Denmark,2007,55579.888
@@ -3377,8 +3377,8 @@ Imports,Solid fossil fuels,Denmark,2019,16694.895
 Imports,Solid fossil fuels,Denmark,2020,7762.957
 Imports,Solid fossil fuels,Denmark,2021,5460.851
 Imports,Solid fossil fuels,Denmark,2022,12555.769
-Imports,Solid fossil fuels,Denmark,2023,8487.601
-Imports,Solid fossil fuels,Denmark,2024,2963.053
+Imports,Solid fossil fuels,Denmark,2023,8487.604
+Imports,Solid fossil fuels,Denmark,2024,2853.466
 Imports,Solid fossil fuels,Estonia,2005,407.34
 Imports,Solid fossil fuels,Estonia,2006,716.617
 Imports,Solid fossil fuels,Estonia,2007,1327.627
@@ -3475,10 +3475,10 @@ Imports,Solid fossil fuels,France,2017,117673.857
 Imports,Solid fossil fuels,France,2018,107662.378
 Imports,Solid fossil fuels,France,2019,84899.372
 Imports,Solid fossil fuels,France,2020,59442.535
-Imports,Solid fossil fuels,France,2021,72421.073
-Imports,Solid fossil fuels,France,2022,70880.316
-Imports,Solid fossil fuels,France,2023,52216.594
-Imports,Solid fossil fuels,France,2024,43050.108
+Imports,Solid fossil fuels,France,2021,72371.373
+Imports,Solid fossil fuels,France,2022,70795.561
+Imports,Solid fossil fuels,France,2023,52195.485
+Imports,Solid fossil fuels,France,2024,42176.593
 Imports,Solid fossil fuels,Croatia,2005,7258.51
 Imports,Solid fossil fuels,Croatia,2006,8042.715
 Imports,Solid fossil fuels,Croatia,2007,8162.188
@@ -3537,8 +3537,8 @@ Imports,Solid fossil fuels,Ireland,2019,3060.483
 Imports,Solid fossil fuels,Ireland,2020,3082.748
 Imports,Solid fossil fuels,Ireland,2021,11269.195
 Imports,Solid fossil fuels,Ireland,2022,10754.145
-Imports,Solid fossil fuels,Ireland,2023,4494.463
-Imports,Solid fossil fuels,Ireland,2024,1819.786
+Imports,Solid fossil fuels,Ireland,2023,4498.309
+Imports,Solid fossil fuels,Ireland,2024,1823.677
 Imports,Solid fossil fuels,Italy,2005,192273.345
 Imports,Solid fossil fuels,Italy,2006,195010.823
 Imports,Solid fossil fuels,Italy,2007,190183.529
@@ -3554,11 +3554,11 @@ Imports,Solid fossil fuels,Italy,2016,127511.059
 Imports,Solid fossil fuels,Italy,2017,111578.271
 Imports,Solid fossil fuels,Italy,2018,103174.429
 Imports,Solid fossil fuels,Italy,2019,76611.77
-Imports,Solid fossil fuels,Italy,2020,57556.606
-Imports,Solid fossil fuels,Italy,2021,64605.22
-Imports,Solid fossil fuels,Italy,2022,91039.365
-Imports,Solid fossil fuels,Italy,2023,55985.156
-Imports,Solid fossil fuels,Italy,2024,28850.259
+Imports,Solid fossil fuels,Italy,2020,59159.314
+Imports,Solid fossil fuels,Italy,2021,66436.887
+Imports,Solid fossil fuels,Italy,2022,92718.392
+Imports,Solid fossil fuels,Italy,2023,57511.545
+Imports,Solid fossil fuels,Italy,2024,29613.453
 Imports,Solid fossil fuels,Lithuania,2005,1983.568
 Imports,Solid fossil fuels,Lithuania,2006,2721.59
 Imports,Solid fossil fuels,Lithuania,2007,2479.118
@@ -3616,7 +3616,7 @@ Imports,Solid fossil fuels,Latvia,2018,549.151
 Imports,Solid fossil fuels,Latvia,2019,538.027
 Imports,Solid fossil fuels,Latvia,2020,269.794
 Imports,Solid fossil fuels,Latvia,2021,244.043
-Imports,Solid fossil fuels,Latvia,2022,297.284
+Imports,Solid fossil fuels,Latvia,2022,296.837
 Imports,Solid fossil fuels,Latvia,2023,113.757
 Imports,Solid fossil fuels,Latvia,2024,63.933
 Imports,Solid fossil fuels,Malta,2005,0.0
@@ -3656,9 +3656,9 @@ Imports,Solid fossil fuels,Netherlands,2018,96336.497
 Imports,Solid fossil fuels,Netherlands,2019,76995.771
 Imports,Solid fossil fuels,Netherlands,2020,46108.682
 Imports,Solid fossil fuels,Netherlands,2021,65230.548
-Imports,Solid fossil fuels,Netherlands,2022,66894.423
-Imports,Solid fossil fuels,Netherlands,2023,48869.8
-Imports,Solid fossil fuels,Netherlands,2024,47668.3
+Imports,Solid fossil fuels,Netherlands,2022,66894.444
+Imports,Solid fossil fuels,Netherlands,2023,48881.698
+Imports,Solid fossil fuels,Netherlands,2024,47699.091
 Imports,Solid fossil fuels,Poland,2005,25039.075
 Imports,Solid fossil fuels,Poland,2006,39074.818
 Imports,Solid fossil fuels,Poland,2007,44816.866
@@ -3676,7 +3676,7 @@ Imports,Solid fossil fuels,Poland,2018,140942.102
 Imports,Solid fossil fuels,Poland,2019,117101.427
 Imports,Solid fossil fuels,Poland,2020,89994.438
 Imports,Solid fossil fuels,Poland,2021,87622.503
-Imports,Solid fossil fuels,Poland,2022,132449.981
+Imports,Solid fossil fuels,Poland,2022,132449.975
 Imports,Solid fossil fuels,Poland,2023,113582.55
 Imports,Solid fossil fuels,Poland,2024,57853.649
 Imports,Solid fossil fuels,Portugal,2005,37508.938
@@ -3811,14 +3811,14 @@ Imports,Natural gas,Belgium,2013,179113.365
 Imports,Natural gas,Belgium,2014,157400.308
 Imports,Natural gas,Belgium,2015,178248.994
 Imports,Natural gas,Belgium,2016,173709.561
-Imports,Natural gas,Belgium,2017,170185.347
-Imports,Natural gas,Belgium,2018,189526.943
-Imports,Natural gas,Belgium,2019,224624.892
-Imports,Natural gas,Belgium,2020,208947.828
-Imports,Natural gas,Belgium,2021,205231.365
-Imports,Natural gas,Belgium,2022,235917.095
-Imports,Natural gas,Belgium,2023,223033.714
-Imports,Natural gas,Belgium,2024,185726.977
+Imports,Natural gas,Belgium,2017,170047.464
+Imports,Natural gas,Belgium,2018,189411.986
+Imports,Natural gas,Belgium,2019,224476.273
+Imports,Natural gas,Belgium,2020,208812.403
+Imports,Natural gas,Belgium,2021,205186.039
+Imports,Natural gas,Belgium,2022,235778.008
+Imports,Natural gas,Belgium,2023,222914.017
+Imports,Natural gas,Belgium,2024,185452.366
 Imports,Natural gas,Bulgaria,2005,28584.665
 Imports,Natural gas,Bulgaria,2006,30339.016
 Imports,Natural gas,Bulgaria,2007,32021.813
@@ -3864,12 +3864,12 @@ Imports,Natural gas,Czechia,2006,93038.0
 Imports,Natural gas,Czechia,2007,79474.75
 Imports,Natural gas,Czechia,2008,82535.75
 Imports,Natural gas,Czechia,2009,82573.0
-Imports,Natural gas,Czechia,2010,81135.25
-Imports,Natural gas,Czechia,2011,88882.0
+Imports,Natural gas,Czechia,2010,81134.304
+Imports,Natural gas,Czechia,2011,88882.777
 Imports,Natural gas,Czechia,2012,71030.75
 Imports,Natural gas,Czechia,2013,81038.5
 Imports,Natural gas,Czechia,2014,69228.75
-Imports,Natural gas,Czechia,2015,71691.75
+Imports,Natural gas,Czechia,2015,71691.542
 Imports,Natural gas,Czechia,2016,78096.073
 Imports,Natural gas,Czechia,2017,85302.75
 Imports,Natural gas,Czechia,2018,76798.413
@@ -3878,7 +3878,7 @@ Imports,Natural gas,Czechia,2020,72805.858
 Imports,Natural gas,Czechia,2021,83538.31
 Imports,Natural gas,Czechia,2022,83618.377
 Imports,Natural gas,Czechia,2023,67009.844
-Imports,Natural gas,Czechia,2024,56242.746
+Imports,Natural gas,Czechia,2024,56242.747
 Imports,Natural gas,Germany,2005,917603.77
 Imports,Natural gas,Germany,2006,906890.331
 Imports,Natural gas,Germany,2007,844087.689
@@ -3918,7 +3918,7 @@ Imports,Natural gas,Denmark,2020,25758.574
 Imports,Natural gas,Denmark,2021,24122.197
 Imports,Natural gas,Denmark,2022,26884.417
 Imports,Natural gas,Denmark,2023,86253.474
-Imports,Natural gas,Denmark,2024,83824.209
+Imports,Natural gas,Denmark,2024,83823.887
 Imports,Natural gas,Estonia,2005,9300.25
 Imports,Natural gas,Estonia,2006,9398.75
 Imports,Natural gas,Estonia,2007,9343.0
@@ -3978,7 +3978,7 @@ Imports,Natural gas,Spain,2020,328547.057
 Imports,Natural gas,Spain,2021,374062.428
 Imports,Natural gas,Spain,2022,401625.824
 Imports,Natural gas,Spain,2023,356790.789
-Imports,Natural gas,Spain,2024,305237.288
+Imports,Natural gas,Spain,2024,305237.286
 Imports,Natural gas,Finland,2005,41945.75
 Imports,Natural gas,Finland,2006,45185.5
 Imports,Natural gas,Finland,2007,43395.239
@@ -3998,7 +3998,7 @@ Imports,Natural gas,Finland,2020,24696.217
 Imports,Natural gas,Finland,2021,24662.23
 Imports,Natural gas,Finland,2022,13257.67
 Imports,Natural gas,Finland,2023,17188.118
-Imports,Natural gas,Finland,2024,21717.798
+Imports,Natural gas,Finland,2024,21517.883
 Imports,Natural gas,France,2005,484083.335
 Imports,Natural gas,France,2006,466920.708
 Imports,Natural gas,France,2007,440877.349
@@ -4013,12 +4013,12 @@ Imports,Natural gas,France,2015,436075.954
 Imports,Natural gas,France,2016,457551.128
 Imports,Natural gas,France,2017,479722.193
 Imports,Natural gas,France,2018,485385.969
-Imports,Natural gas,France,2019,550018.848
-Imports,Natural gas,France,2020,468273.553
-Imports,Natural gas,France,2021,469237.236
-Imports,Natural gas,France,2022,574926.187
-Imports,Natural gas,France,2023,478737.725
-Imports,Natural gas,France,2024,432068.802
+Imports,Natural gas,France,2019,550018.841
+Imports,Natural gas,France,2020,468291.495
+Imports,Natural gas,France,2021,469351.9
+Imports,Natural gas,France,2022,576278.884
+Imports,Natural gas,France,2023,480895.924
+Imports,Natural gas,France,2024,434639.941
 Imports,Natural gas,Croatia,2005,10833.629
 Imports,Natural gas,Croatia,2006,10701.75
 Imports,Natural gas,Croatia,2007,10023.5
@@ -4098,7 +4098,7 @@ Imports,Natural gas,Italy,2020,632391.706
 Imports,Natural gas,Italy,2021,695282.414
 Imports,Natural gas,Italy,2022,691432.685
 Imports,Natural gas,Italy,2023,588870.838
-Imports,Natural gas,Italy,2024,566368.532
+Imports,Natural gas,Italy,2024,566368.53
 Imports,Natural gas,Lithuania,2005,28988.75
 Imports,Natural gas,Lithuania,2006,28835.5
 Imports,Natural gas,Lithuania,2007,34606.25
@@ -4138,7 +4138,7 @@ Imports,Natural gas,Luxembourg,2020,7225.362
 Imports,Natural gas,Luxembourg,2021,7789.807
 Imports,Natural gas,Luxembourg,2022,6117.396
 Imports,Natural gas,Luxembourg,2023,5732.4
-Imports,Natural gas,Luxembourg,2024,6033.957
+Imports,Natural gas,Luxembourg,2024,6033.956
 Imports,Natural gas,Latvia,2005,16677.5
 Imports,Natural gas,Latvia,2006,17793.5
 Imports,Natural gas,Latvia,2007,15300.25
@@ -4195,10 +4195,10 @@ Imports,Natural gas,Netherlands,2017,200349.644
 Imports,Natural gas,Netherlands,2018,259172.752
 Imports,Natural gas,Netherlands,2019,296993.33
 Imports,Natural gas,Netherlands,2020,301682.875
-Imports,Natural gas,Netherlands,2021,257563.783
-Imports,Natural gas,Netherlands,2022,323276.458
-Imports,Natural gas,Netherlands,2023,336150.828
-Imports,Natural gas,Netherlands,2024,287562.405
+Imports,Natural gas,Netherlands,2021,257570.086
+Imports,Natural gas,Netherlands,2022,323376.685
+Imports,Natural gas,Netherlands,2023,336531.3
+Imports,Natural gas,Netherlands,2024,287936.208
 Imports,Natural gas,Poland,2005,99636.75
 Imports,Natural gas,Poland,2006,103934.0
 Imports,Natural gas,Poland,2007,96356.75
@@ -4218,7 +4218,7 @@ Imports,Natural gas,Poland,2020,168300.219
 Imports,Natural gas,Poland,2021,178275.817
 Imports,Natural gas,Poland,2022,147974.88
 Imports,Natural gas,Poland,2023,155904.914
-Imports,Natural gas,Poland,2024,156191.438
+Imports,Natural gas,Poland,2024,156191.688
 Imports,Natural gas,Portugal,2005,45275.5
 Imports,Natural gas,Portugal,2006,42585.0
 Imports,Natural gas,Portugal,2007,43736.75
@@ -4337,8 +4337,8 @@ Imports,Oil and petroleum products (excluding biofuel portion),Austria,2019,1763
 Imports,Oil and petroleum products (excluding biofuel portion),Austria,2020,158451.468
 Imports,Oil and petroleum products (excluding biofuel portion),Austria,2021,157669.7
 Imports,Oil and petroleum products (excluding biofuel portion),Austria,2022,145096.838
-Imports,Oil and petroleum products (excluding biofuel portion),Austria,2023,154615.546
-Imports,Oil and petroleum products (excluding biofuel portion),Austria,2024,152104.805
+Imports,Oil and petroleum products (excluding biofuel portion),Austria,2023,153089.394
+Imports,Oil and petroleum products (excluding biofuel portion),Austria,2024,151160.356
 Imports,Oil and petroleum products (excluding biofuel portion),Belgium,2005,679654.359
 Imports,Oil and petroleum products (excluding biofuel portion),Belgium,2006,656351.244
 Imports,Oil and petroleum products (excluding biofuel portion),Belgium,2007,653928.39
@@ -4438,7 +4438,7 @@ Imports,Oil and petroleum products (excluding biofuel portion),Germany,2020,1387
 Imports,Oil and petroleum products (excluding biofuel portion),Germany,2021,1395936.786
 Imports,Oil and petroleum products (excluding biofuel portion),Germany,2022,1463042.533
 Imports,Oil and petroleum products (excluding biofuel portion),Germany,2023,1335161.483
-Imports,Oil and petroleum products (excluding biofuel portion),Germany,2024,1389026.253
+Imports,Oil and petroleum products (excluding biofuel portion),Germany,2024,1400868.096
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2005,102254.917
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2006,97486.222
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2007,94362.069
@@ -4456,9 +4456,9 @@ Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2018,1271
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2019,143696.774
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2020,136168.335
 Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2021,116345.833
-Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2022,121141.888
-Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2023,117287.516
-Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2024,116801.196
+Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2022,121141.89
+Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2023,118380.383
+Imports,Oil and petroleum products (excluding biofuel portion),Denmark,2024,118192.099
 Imports,Oil and petroleum products (excluding biofuel portion),Estonia,2005,13351.26
 Imports,Oil and petroleum products (excluding biofuel portion),Estonia,2006,15525.015
 Imports,Oil and petroleum products (excluding biofuel portion),Estonia,2007,17092.285
@@ -4537,8 +4537,8 @@ Imports,Oil and petroleum products (excluding biofuel portion),Finland,2019,2104
 Imports,Oil and petroleum products (excluding biofuel portion),Finland,2020,200397.601
 Imports,Oil and petroleum products (excluding biofuel portion),Finland,2021,160370.809
 Imports,Oil and petroleum products (excluding biofuel portion),Finland,2022,188776.359
-Imports,Oil and petroleum products (excluding biofuel portion),Finland,2023,174985.371
-Imports,Oil and petroleum products (excluding biofuel portion),Finland,2024,167494.815
+Imports,Oil and petroleum products (excluding biofuel portion),Finland,2023,174973.343
+Imports,Oil and petroleum products (excluding biofuel portion),Finland,2024,167477.275
 Imports,Oil and petroleum products (excluding biofuel portion),France,2005,1434636.448
 Imports,Oil and petroleum products (excluding biofuel portion),France,2006,1422037.311
 Imports,Oil and petroleum products (excluding biofuel portion),France,2007,1385786.477
@@ -4558,7 +4558,7 @@ Imports,Oil and petroleum products (excluding biofuel portion),France,2020,90244
 Imports,Oil and petroleum products (excluding biofuel portion),France,2021,936809.813
 Imports,Oil and petroleum products (excluding biofuel portion),France,2022,969185.75
 Imports,Oil and petroleum products (excluding biofuel portion),France,2023,982981.498
-Imports,Oil and petroleum products (excluding biofuel portion),France,2024,980401.292
+Imports,Oil and petroleum products (excluding biofuel portion),France,2024,978271.208
 Imports,Oil and petroleum products (excluding biofuel portion),Croatia,2005,64272.358
 Imports,Oil and petroleum products (excluding biofuel portion),Croatia,2006,63287.266
 Imports,Oil and petroleum products (excluding biofuel portion),Croatia,2007,69017.274
@@ -4617,8 +4617,8 @@ Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2019,1047
 Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2020,94600.216
 Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2021,97651.793
 Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2022,102139.113
-Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2023,97610.089
-Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2024,99495.076
+Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2023,97610.161
+Imports,Oil and petroleum products (excluding biofuel portion),Ireland,2024,98396.578
 Imports,Oil and petroleum products (excluding biofuel portion),Italy,2005,1258897.037
 Imports,Oil and petroleum products (excluding biofuel portion),Italy,2006,1242753.43
 Imports,Oil and petroleum products (excluding biofuel portion),Italy,2007,1253121.607
@@ -4678,7 +4678,7 @@ Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2020,2
 Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2021,29867.707
 Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2022,27156.3
 Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2023,26106.505
-Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,25576.568
+Imports,Oil and petroleum products (excluding biofuel portion),Luxembourg,2024,25876.842
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2005,26595.318
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2006,24759.953
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2007,23759.627
@@ -4698,7 +4698,7 @@ Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2020,23471
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2021,22547.874
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2022,26163.699
 Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2023,25719.81
-Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2024,27055.898
+Imports,Oil and petroleum products (excluding biofuel portion),Latvia,2024,27055.976
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2005,18533.722
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2006,19642.667
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2007,20934.667
@@ -4718,7 +4718,7 @@ Imports,Oil and petroleum products (excluding biofuel portion),Malta,2020,31527.
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2021,27603.166
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2022,30877.423
 Imports,Oil and petroleum products (excluding biofuel portion),Malta,2023,32817.946
-Imports,Oil and petroleum products (excluding biofuel portion),Malta,2024,30537.331
+Imports,Oil and petroleum products (excluding biofuel portion),Malta,2024,30543.335
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2005,1457826.665
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2006,1524420.995
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2007,1466285.84
@@ -4729,34 +4729,34 @@ Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2011,
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2012,1735855.497
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2013,1691284.282
 Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2014,1654514.939
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,1818016.815
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,1818455.735
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,1756547.4
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,1736491.894
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,1718419.562
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,1538223.305
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,1672197.53
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,1747233.708
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,1657598.447
-Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,1635755.95
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,1819526.144
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,1818467.035
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,1756175.08
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,1736515.921
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,1718429.447
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,1538363.115
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,1672029.983
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,1747234.354
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,1658891.6
+Imports,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,1635226.058
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2005,290290.151
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2006,316880.077
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2007,340169.659
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2008,326256.409
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2009,319601.566
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2010,339829.579
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2011,352257.481
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2012,350721.529
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2013,329976.524
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2014,339929.065
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2015,378325.0
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2016,379414.336
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2017,408305.341
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2018,428825.917
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2019,420537.58
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2020,389496.781
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2010,339839.134
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2011,352265.37
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2012,350728.307
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2013,329983.413
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2014,339937.065
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2015,378325.222
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2016,379419.559
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2017,408309.572
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2018,428820.078
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2019,420535.44
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2020,389492.592
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2021,401625.506
-Imports,Oil and petroleum products (excluding biofuel portion),Poland,2022,441912.54
+Imports,Oil and petroleum products (excluding biofuel portion),Poland,2022,441905.931
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2023,443102.682
 Imports,Oil and petroleum products (excluding biofuel portion),Poland,2024,457749.435
 Imports,Oil and petroleum products (excluding biofuel portion),Portugal,2005,227030.182
@@ -4978,7 +4978,7 @@ Primary production,Solid fossil fuels,Germany,2020,271999.989
 Primary production,Solid fossil fuels,Germany,2021,320333.333
 Primary production,Solid fossil fuels,Germany,2022,331343.996
 Primary production,Solid fossil fuels,Germany,2023,254480.179
-Primary production,Solid fossil fuels,Germany,2024,229324.377
+Primary production,Solid fossil fuels,Germany,2024,229324.376
 Primary production,Solid fossil fuels,Denmark,2005,0.0
 Primary production,Solid fossil fuels,Denmark,2006,0.0
 Primary production,Solid fossil fuels,Denmark,2007,0.0
@@ -5298,7 +5298,7 @@ Primary production,Solid fossil fuels,Poland,2020,465569.257
 Primary production,Solid fossil fuels,Poland,2021,488951.133
 Primary production,Solid fossil fuels,Poland,2022,472954.551
 Primary production,Solid fossil fuels,Poland,2023,411140.748
-Primary production,Solid fossil fuels,Poland,2024,387064.468
+Primary production,Solid fossil fuels,Poland,2024,387064.475
 Primary production,Solid fossil fuels,Portugal,2005,0.0
 Primary production,Solid fossil fuels,Portugal,2006,0.0
 Primary production,Solid fossil fuels,Portugal,2007,0.0
@@ -5484,17 +5484,17 @@ Primary production,Natural gas,Czechia,2006,1713.25
 Primary production,Natural gas,Czechia,2007,1907.5
 Primary production,Natural gas,Czechia,2008,1867.0
 Primary production,Natural gas,Czechia,2009,2113.25
-Primary production,Natural gas,Czechia,2010,2345.5
-Primary production,Natural gas,Czechia,2011,2202.75
-Primary production,Natural gas,Czechia,2012,2487.75
-Primary production,Natural gas,Czechia,2013,2394.75
-Primary production,Natural gas,Czechia,2014,2464.75
-Primary production,Natural gas,Czechia,2015,2382.25
+Primary production,Natural gas,Czechia,2010,2345.486
+Primary production,Natural gas,Czechia,2011,2202.776
+Primary production,Natural gas,Czechia,2012,2487.728
+Primary production,Natural gas,Czechia,2013,2394.764
+Primary production,Natural gas,Czechia,2014,2464.721
+Primary production,Natural gas,Czechia,2015,2382.243
 Primary production,Natural gas,Czechia,2016,2095.994
 Primary production,Natural gas,Czechia,2017,2192.0
 Primary production,Natural gas,Czechia,2018,2088.82
 Primary production,Natural gas,Czechia,2019,2006.616
-Primary production,Natural gas,Czechia,2020,1891.401
+Primary production,Natural gas,Czechia,2020,1891.402
 Primary production,Natural gas,Czechia,2021,1941.065
 Primary production,Natural gas,Czechia,2022,2141.935
 Primary production,Natural gas,Czechia,2023,1548.743
@@ -5598,7 +5598,7 @@ Primary production,Natural gas,Spain,2020,483.995
 Primary production,Natural gas,Spain,2021,395.954
 Primary production,Natural gas,Spain,2022,342.832
 Primary production,Natural gas,Spain,2023,272.899
-Primary production,Natural gas,Spain,2024,225.897
+Primary production,Natural gas,Spain,2024,225.896
 Primary production,Natural gas,Finland,2005,0.0
 Primary production,Natural gas,Finland,2006,0.0
 Primary production,Natural gas,Finland,2007,0.0
@@ -5816,7 +5816,7 @@ Primary production,Natural gas,Netherlands,2018,324874.173
 Primary production,Natural gas,Netherlands,2019,277464.796
 Primary production,Natural gas,Netherlands,2020,200948.661
 Primary production,Natural gas,Netherlands,2021,180235.25
-Primary production,Natural gas,Netherlands,2022,149821.343
+Primary production,Natural gas,Netherlands,2022,150082.585
 Primary production,Natural gas,Netherlands,2023,98532.109
 Primary production,Natural gas,Netherlands,2024,83382.59
 Primary production,Natural gas,Poland,2005,45175.0
@@ -6058,7 +6058,7 @@ Primary production,Oil and petroleum products (excluding biofuel portion),German
 Primary production,Oil and petroleum products (excluding biofuel portion),Germany,2021,34606.328
 Primary production,Oil and petroleum products (excluding biofuel portion),Germany,2022,33047.162
 Primary production,Oil and petroleum products (excluding biofuel portion),Germany,2023,31756.541
-Primary production,Oil and petroleum products (excluding biofuel portion),Germany,2024,32673.839
+Primary production,Oil and petroleum products (excluding biofuel portion),Germany,2024,33101.714
 Primary production,Oil and petroleum products (excluding biofuel portion),Denmark,2005,221175.278
 Primary production,Oil and petroleum products (excluding biofuel portion),Denmark,2006,201132.5
 Primary production,Oil and petroleum products (excluding biofuel portion),Denmark,2007,181185.278
@@ -6177,7 +6177,7 @@ Primary production,Oil and petroleum products (excluding biofuel portion),France
 Primary production,Oil and petroleum products (excluding biofuel portion),France,2020,9405.031
 Primary production,Oil and petroleum products (excluding biofuel portion),France,2021,9852.426
 Primary production,Oil and petroleum products (excluding biofuel portion),France,2022,9115.28
-Primary production,Oil and petroleum products (excluding biofuel portion),France,2023,9124.101
+Primary production,Oil and petroleum products (excluding biofuel portion),France,2023,9217.331
 Primary production,Oil and petroleum products (excluding biofuel portion),France,2024,8891.312
 Primary production,Oil and petroleum products (excluding biofuel portion),Croatia,2005,12027.599
 Primary production,Oil and petroleum products (excluding biofuel portion),Croatia,2006,11653.076
@@ -6258,7 +6258,7 @@ Primary production,Oil and petroleum products (excluding biofuel portion),Italy,
 Primary production,Oil and petroleum products (excluding biofuel portion),Italy,2021,60802.542
 Primary production,Oil and petroleum products (excluding biofuel portion),Italy,2022,56101.336
 Primary production,Oil and petroleum products (excluding biofuel portion),Italy,2023,64522.724
-Primary production,Oil and petroleum products (excluding biofuel portion),Italy,2024,53984.306
+Primary production,Oil and petroleum products (excluding biofuel portion),Italy,2024,53984.296
 Primary production,Oil and petroleum products (excluding biofuel portion),Lithuania,2005,2558.4
 Primary production,Oil and petroleum products (excluding biofuel portion),Lithuania,2006,2143.844
 Primary production,Oil and petroleum products (excluding biofuel portion),Lithuania,2007,1830.033
@@ -6352,13 +6352,13 @@ Primary production,Oil and petroleum products (excluding biofuel portion),Nether
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2015,24020.595
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2016,18829.938
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2017,17623.318
-Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,17757.458
+Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2018,17757.47
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2019,13323.737
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2020,12449.37
-Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,13365.638
+Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2021,13365.625
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2022,8573.766
 Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2023,7817.903
-Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,7109.842
+Primary production,Oil and petroleum products (excluding biofuel portion),Netherlands,2024,7109.854
 Primary production,Oil and petroleum products (excluding biofuel portion),Poland,2005,10406.436
 Primary production,Oil and petroleum products (excluding biofuel portion),Poland,2006,9459.461
 Primary production,Oil and petroleum products (excluding biofuel portion),Poland,2007,8532.081
