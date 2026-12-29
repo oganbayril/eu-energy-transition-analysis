@@ -8,7 +8,7 @@ An end-to-end data analysis and machine learning project examining the EU's ener
 Interactive web dashboard with time series analysis, country archetypes, and rolling averages.
 
 **Power BI** — `dashboard/eu-energy-transition-analysis.pbix`
-5-page BI dashboard with dynamic DAX measures, synchronized slicers, and conditional formatting. The file still holds the energy data of March 2026, so some 2024 figures differ slightly (dependency 57.3% instead of 56.8%).
+5-page BI dashboard with dynamic DAX measures, synchronized slicers, and conditional formatting.
 
 ## Project Structure
 
