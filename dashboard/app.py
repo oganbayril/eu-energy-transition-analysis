@@ -234,7 +234,7 @@ with tabs[4]:
     st.markdown(
         "Germany (nuclear phaseout), France (nuclear retained), "
         "Italy (no nuclear since 1990), Denmark (wind pioneer). "
-        "France's EU rank by renewable share declined from 14th to ~20th as other countries built out renewables while France held steady."
+        "France's EU rank by renewable share declined from 14th in 2005 to 18th in 2024, after falling as low as 21st, as other countries built out renewables while France held steady."
     )
     st.info(
         "**The Denmark paradox.** Denmark is Europe's most celebrated wind success story -- "
@@ -260,7 +260,8 @@ with tabs[5]:
     st.markdown(
         "The EU nearly tripled its renewable share from 7.2% to 19.8% of all available energy over 19 years "
         "(the EU's official figure, 25.2%, is measured against final consumption only) -- "
-        "and absolute fossil consumption fell from ~15M to ~10.4M GWh, confirming real displacement. "
+        "and absolute fossil consumption fell from ~15M to ~10.4M GWh. "
+        "Total energy use also fell, by 3.7M GWh, so not all of that drop is renewables replacing fossil fuels. "
         "But look at both charts below together: while renewable share climbed steadily, "
         "EU import dependency went from 57.8% in 2005 to 57.3% in 2024 -- "
         "a reduction of just **0.5 percentage points** after nearly two decades of investment. "
