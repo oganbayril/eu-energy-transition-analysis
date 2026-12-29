@@ -1,8 +1,11 @@
 """The dashboard loads, and its headline numbers match the data."""
 import re
+import shutil
+import sys
 
 import pandas as pd
 import pytest
+import streamlit as st
 from streamlit.testing.v1 import AppTest
 
 from conftest import ROOT
@@ -43,3 +46,21 @@ def test_germany_gap_shows_a_nuclear_gain_below_zero():
     df = pd.read_csv(POWERBI / "pbi_germany.csv")
     loss = dict(zip(df["year"], chart_germany_gap(df).data[0].y))
     assert loss[2006] < 0 < loss[2024]
+
+
+def test_app_picks_up_new_files_without_a_restart(project_copy, monkeypatch):
+    """Streamlit Cloud swaps the files while the server keeps running (outage of 2026-12-29)."""
+    monkeypatch.setattr(sys, "path", list(sys.path))
+    for name in [n for n in sys.modules if n.split(".")[0] == "utils"]:
+        monkeypatch.delitem(sys.modules, name)
+    st.cache_data.clear()
+    shutil.copytree(ROOT / "dashboard", project_copy / "dashboard")
+    queries = project_copy / "utils" / "queries.py"
+    current = queries.read_text(encoding="utf-8")
+    app = AppTest.from_file(str(project_copy / "dashboard" / "app.py"), default_timeout=60)
+
+    queries.write_text(current.replace("net_imports_gwh_m", "old_name"), encoding="utf-8")
+    assert "net_imports_gwh_m" in app.run().exception[0].message
+
+    queries.write_text(current, encoding="utf-8")
+    assert not app.run().exception
