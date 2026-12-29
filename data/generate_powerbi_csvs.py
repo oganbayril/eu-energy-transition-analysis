@@ -1,6 +1,7 @@
 """
 Run this script to regenerate all Power BI CSVs from the SQLite database.
 Output files land in data/powerbi/. The .pbix refers to these column names, so keep them.
+It reads the files from the main branch on GitHub: merge them first, then refresh the .pbix and save it.
 """
 import sys
 from contextlib import closing
