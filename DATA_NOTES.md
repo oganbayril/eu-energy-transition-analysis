@@ -6,17 +6,17 @@ open. Raw material for the README.
 Definitions are applied in code in `utils/queries.py` (energy) and
 `notebooks/05_data_enrichment.ipynb` (GDP and prices). Numbers marked
 *(live check)* come from one-off comparisons with the Eurostat API on
-2026-12-23 and will drift as Eurostat revises its data.
+2026-12-29 and will drift as Eurostat revises its data.
 
 ## 1. Datasets
 
 | Measure | Eurostat code | Filter used | Unit | Years | Downloaded |
 |---|---|---|---|---|---|
-| Imports, exports, gross available energy | `nrg_bal_c` | total energy | GWh | 2005-2024 | file dated 2026-03-06 |
-| Fossil fuels: solid, gas, oil | `nrg_bal_c` | solid fossil fuels; natural gas; oil and petroleum products (excluding biofuel portion) | GWh | 2005-2024 | file dated 2026-03-06 |
-| Renewables, hydro, wind, solar PV, nuclear heat | `nrg_bal_c` | primary production, gross available energy | GWh | 2005-2024 | file dated 2026-03-06 |
-| GDP per capita | `nama_10_pc` | `na_item=B1GQ, unit=CP_PPS_EU27_2020_HAB` | PPS, current prices | 2005-2024 | API, 2026-12-23 |
-| Household electricity price | `nrg_pc_204` | `nrg_cons=KWH2500-4999, tax=I_TAX, currency=EUR, unit=KWH` | EUR per kWh, all taxes included | 2007-2024 | API, 2026-12-23 |
+| Imports, exports, gross available energy | `nrg_bal_c` | total energy | GWh | 2005-2024 | file dated 2026-12-17 |
+| Fossil fuels: solid, gas, oil | `nrg_bal_c` | solid fossil fuels; natural gas; oil and petroleum products (excluding biofuel portion) | GWh | 2005-2024 | file dated 2026-12-17 |
+| Renewables, hydro, wind, solar PV, nuclear heat | `nrg_bal_c` | primary production, gross available energy | GWh | 2005-2024 | file dated 2026-12-17 |
+| GDP per capita | `nama_10_pc` | `na_item=B1GQ, unit=CP_PPS_EU27_2020_HAB` | PPS, current prices | 2005-2024 | API, 2026-12-29 |
+| Household electricity price | `nrg_pc_204` | `nrg_cons=KWH2500-4999, tax=I_TAX, currency=EUR, unit=KWH` | EUR per kWh, all taxes included | 2007-2024 | API, 2026-12-29 |
 
 Scope: the 27 current EU members for every year, including years before a
 country joined.
@@ -41,7 +41,7 @@ against gross final consumption (`nrg_ind_ren`). The official figure is higher
 
 | EU | 2005 | 2015 | 2022 | 2024 |
 |---|---|---|---|---|
-| This project | 7.16% | 13.52% | 17.45% | 19.81% |
+| This project | 7.16% | 13.51% | 17.43% | 19.76% |
 | Official | 10.18% | 17.82% | 23.00% | 25.24% |
 
 Never compare the project's figure with EU targets. The app and README show the
@@ -51,8 +51,8 @@ production does to individual countries.
 ### D2. EU dependency is weighted by energy
 `(total imports - total exports) / total gross available energy * 100`, summed
 over all 27 countries first. A simple average of the country rates would count
-Malta as much as Germany. It gives 57.45% (2005) and 56.04% (2024), against
-57.82% and 57.31% weighted, so it overstates the fall: -1.4 instead of -0.5
+Malta as much as Germany. It gives 57.45% (2005) and 55.95% (2024), against
+57.82% and 56.77% weighted, so it overstates the fall: -1.5 instead of -1.1
 points. The project used the simple average until 2026-12-23.
 
 Trade between EU countries cancels out, because it is an import for one member
@@ -83,9 +83,14 @@ PPS removes price differences between countries, not inflation over time. Part
 of the rise in GDP is therefore inflation, which matters when reading the GDP
 coefficient in notebook 06.
 
-### D8. The energy data is a fixed snapshot; GDP and prices are not
-The files in `data/raw/` are never downloaded again. Notebook 05 fetches GDP and
-prices live, so running it again can change `country_panel` slightly.
+### D8. The energy data is a fixed snapshot that stops one year early
+`data/download_energy_data.py` downloads the energy files. They then stay as they
+are until it is run again (last run 2026-12-29). Notebook 05 fetches GDP and prices
+live, so running it again can change `country_panel` slightly.
+
+2025 is already available but not used, because the newest year is revised a lot
+(see L4). It would change little: EU dependency was 56.71% in 2025 and the
+renewable share 20.1% *(live check)*.
 
 ## 4. Known issues (data not altered)
 
@@ -99,13 +104,13 @@ what is available for use in the country:
 |---|---|---|
 | Latvia | 69.9% | 45.7% |
 | Estonia | 45.4% | 35.9% |
-| Denmark | 30.6% | 42.6% |
-| EU | 19.8% | 20.3% |
+| Denmark | 30.5% | 42.4% |
+| EU | 19.8% | 20.2% |
 
 The EU figure barely changes, but the rankings do:
 - **Highest share in 2024:** Latvia as used here; Sweden with the alternative.
 - **Most growth since 2005:** Estonia (+33.1 points) as used here; Denmark
-  (+28.4) with the alternative, ahead of Estonia (+25.4).
+  (+28.2) with the alternative, ahead of Estonia (+25.4).
 
 The project keeps the production view, and the app, README and notebooks say so
 next to the affected claims.
@@ -120,7 +125,7 @@ Change from 2005 to 2024:
 
 | Measured as | Nuclear | Renewables | Covered? |
 |---|---|---|---|
-| Primary energy (the chart) | -489,165 GWh | +380,778 GWh | No, 108,387 GWh short |
+| Primary energy (the chart) | -489,165 GWh | +388,047 GWh | No, 101,118 GWh short |
 | Electricity *(live check)* | -163,100 GWh | +221,500 GWh | Yes, 58,400 GWh more |
 
 In electricity, renewables were ahead in every year from 2006 to 2024. Source:
@@ -139,10 +144,11 @@ energy that year is neither renewable, nuclear nor in the three fossil groups.
 For the EU as a whole the effect is small: oil shale was 0.16% and peat 0.05%
 *(live check)*. No chart shows Estonia's fossil use on its own.
 
-### L4. The energy snapshot is older than Eurostat's current data
-Compared with the live data, 101 of 540 country totals for gross available
-energy have been revised, mostly recent years *(live check)*. EU energy in 2024
-is now 1.0% higher. Six values changed by more than 1%:
+### L4. The newest year changes after it is published
+Until 2026-12-29 the project used Eurostat's data of 2026-03-06. In the update of
+2026-12-17, 101 of 540 country totals for gross available energy were different by
+more than 0.01%, mostly in recent years and none before 2010. Six changed by more
+than 1%:
 
 | Country and year | Revision |
 |---|---|
@@ -153,13 +159,14 @@ is now 1.0% higher. Six values changed by more than 1%:
 | Romania 2023 | 1.06% |
 | Greece 2022 | 1.04% |
 
-Treat 2024 as provisional. Its EU dependency rate is 57.31% here and 56.76% in
-Eurostat's current data.
+The French revision is nuclear heat: 1,025,045 GWh became 1,153,090 GWh. Together
+the changes moved a headline: the fall in EU dependency since 2005 went from 0.5 to
+1.1 points (-0.51 to -1.05). Treat 2024 as provisional and quote it as "about 1 point".
 
 ### L5. Electricity prices: 2007 is thin, and some values are flagged
 - **2007:** for 20 of the 26 countries, only one half-year exists. Leaving 2007
-  out of the Ridge model in notebook 06 changes little: time +3.19 to +2.98,
-  GDP -0.79 to -0.69, price +1.72 to +1.68.
+  out of the Ridge model in notebook 06 changes little: time +3.20 to +2.98,
+  GDP -0.78 to -0.68, price +1.71 to +1.66.
 - **Estimated (`e`):** Sweden (8 half-years, 2015-2019), Austria (5, 2022-2024),
   Finland (2022-S2).
 - **Definition differs (`d`):** Romania, both halves of 2022.
@@ -184,11 +191,11 @@ negligible.
 ## 5. Checks
 
 **C1. EU dependency matches Eurostat's own indicator** (`nrg_ind_id`, *live
-check*). The differences in later years are in line with the revisions in L4:
+check*):
 
 | EU | 2005 | 2015 | 2022 | 2024 |
 |---|---|---|---|---|
-| This project | 57.82% | 56.00% | 62.51% | 57.31% |
+| This project | 57.82% | 56.01% | 62.51% | 56.77% |
 | Eurostat | 57.82% | 56.02% | 62.51% | 56.76% |
 
 **C2. Automatic checks** (`uv run pytest`, also on GitHub): the energy tables are

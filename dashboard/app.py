@@ -140,7 +140,8 @@ first, last = data['eu'].iloc[0], data['eu'].iloc[-1]
 first_year, last_year = int(first['year']), int(last['year'])
 period = f"{first_year} → {last_year}"
 energy_change = (last['energy_gwh_m'] / first['energy_gwh_m'] - 1) * 100
-dependency_change = last['dependency_rate'] - first['dependency_rate']
+# From the totals: subtracting the two rounded rates would show -1.0 instead of -1.1.
+dependency_change = (last['net_imports_gwh_m'] / last['energy_gwh_m'] - first['net_imports_gwh_m'] / first['energy_gwh_m']) * 100
 share_change = last['renewable_share'] - first['renewable_share']
 
 k1, k2, k3, k4 = st.columns(4)
@@ -171,7 +172,7 @@ with tabs[0]:
     st.subheader("Year-over-Year Changes")
     st.markdown(
         "EU renewable production grew in 16 of 19 years. "
-        "The only contractions were 2011 (−1.9%), 2014 (−0.1%), and 2022 (−0.6%). "
+        "The only contractions were 2011 (−2.0%), 2014 (−0.1%), and 2022 (−0.7%). "
         "Fossil fuel consumption has been on a structural decline since 2008."
     )
     col1, col2 = st.columns(2)
@@ -188,7 +189,7 @@ with tabs[1]:
         "A 3-year rolling average smooths out single-year shocks (COVID 2020, gas crisis 2022) "
         "to reveal the underlying trend. "
         "EU dependency peaked at 62.5% during the 2022 energy crisis before partially recovering -- "
-        "but even post-crisis it sits at nearly the same level as 2005. "
+        "but even post-crisis it sits only about 1 point below its 2005 level. "
         "Denmark stands out: its renewable share grew fastest of the four archetypes, "
         "yet its dependency story is far more complicated than the headline suggests (see tab 5)."
     )
@@ -206,7 +207,7 @@ with tabs[2]:
     st.subheader("Germany: The Nuclear Phaseout in Context")
     st.markdown(
         "All metrics indexed to 2005 = 100, so they can be compared on the same scale. "
-        "Nuclear reached zero by 2024, renewables grew to ~2.8× their 2005 level, "
+        "Nuclear reached zero by 2024, renewables grew to ~2.9× their 2005 level, "
         "fossil fuel use declined to ~70% — yet the dependency rate ended 10% *above* 2005, "
         "so Germany is more reliant on imports than it was at the start."
     )
@@ -218,7 +219,7 @@ with tabs[3]:
     st.markdown(
         "Cumulative change from the 2005 baseline. "
         "Renewable gains exceeded nuclear losses in most years, but the gap reopened in 2022–2024 "
-        "as the final reactors shut down. By 2024: +0.38M GWh renewable gain vs −0.49M GWh nuclear loss."
+        "as the final reactors shut down. By 2024: +0.39M GWh renewable gain vs −0.49M GWh nuclear loss."
     )
     st.info(
         "**Measured as electricity, the answer is yes.** This chart uses primary energy, which counts nuclear as the heat "
@@ -234,13 +235,13 @@ with tabs[4]:
     st.markdown(
         "Germany (nuclear phaseout), France (nuclear retained), "
         "Italy (no nuclear since 1990), Denmark (wind pioneer). "
-        "France's EU rank by renewable share declined from 14th in 2005 to 18th in 2024, after falling as low as 21st, as other countries built out renewables while France held steady."
+        "France's EU rank by renewable share declined from 14th in 2005 to 19th in 2024, after falling as low as 21st, as other countries built out renewables while France held steady."
     )
     st.info(
         "**The Denmark paradox.** Denmark is Europe's most celebrated wind success story -- "
         "and the renewable share chart confirms it grew fastest of these four countries. "
         "But look at the dependency chart: Denmark flipped from −51% in 2005 (a massive net *exporter*) "
-        "to +38% in 2024 (a net *importer*) -- an 89 percentage point reversal. "
+        "to +39% in 2024 (a net *importer*) -- an 89 percentage point reversal. "
         "The driver is the decline of North Sea oil and gas production: Denmark once exported enormous "
         "quantities of fossil energy, and as those reserves depleted, net export position collapsed. "
         "Wind couldn't offset this directly -- electricity and oil/gas serve partly different end uses "
@@ -261,10 +262,10 @@ with tabs[5]:
         "The EU nearly tripled its renewable share from 7.2% to 19.8% of all available energy over 19 years "
         "(the EU's official figure, 25.2%, is measured against final consumption only) -- "
         "and absolute fossil consumption fell from ~15M to ~10.4M GWh. "
-        "Total energy use also fell, by 3.7M GWh, so not all of that drop is renewables replacing fossil fuels. "
+        "Total energy use also fell, by 3.5M GWh, so not all of that drop is renewables replacing fossil fuels. "
         "But look at both charts below together: while renewable share climbed steadily, "
-        "EU import dependency went from 57.8% in 2005 to 57.3% in 2024 -- "
-        "a reduction of just **0.5 percentage points** after nearly two decades of investment. "
+        "EU import dependency went from 57.8% in 2005 to 56.8% in 2024 -- "
+        "a reduction of only about **1 percentage point** after nearly two decades of investment. "
         "Import dependency is shaped by far more than renewable share alone -- "
         "domestic fossil production, nuclear policy, total demand, and trade patterns all move it. "
         "Several countries that built renewables aggressively also closed nuclear plants over the same period, "

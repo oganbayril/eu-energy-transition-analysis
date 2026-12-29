@@ -78,6 +78,7 @@ def eu_trend(conn):
             ROUND(AVG(dependency_rate) OVER last3, 2) AS rolling_dependency,
             ROUND(fossil / 1e6, 3) AS fossil_gwh_m,
             total / 1e6 AS energy_gwh_m,
+            net_imports / 1e6 AS net_imports_gwh_m,
             wind / 1e6 AS wind_gwh_m
         FROM rates
         WINDOW last3 AS (ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW)
