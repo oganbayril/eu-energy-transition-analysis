@@ -140,7 +140,8 @@ first, last = data['eu'].iloc[0], data['eu'].iloc[-1]
 first_year, last_year = int(first['year']), int(last['year'])
 period = f"{first_year} → {last_year}"
 energy_change = (last['energy_gwh_m'] / first['energy_gwh_m'] - 1) * 100
-dependency_change = last['dependency_rate'] - first['dependency_rate']
+# From the totals: subtracting the two rounded rates would show -1.0 instead of -1.1.
+dependency_change = (last['net_imports_gwh_m'] / last['energy_gwh_m'] - first['net_imports_gwh_m'] / first['energy_gwh_m']) * 100
 share_change = last['renewable_share'] - first['renewable_share']
 
 k1, k2, k3, k4 = st.columns(4)
