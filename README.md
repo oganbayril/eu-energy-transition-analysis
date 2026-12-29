@@ -53,7 +53,7 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 
 ## Key Findings & Interpretation
 
-EU renewable share nearly tripled from 7.2% to 19.8% over 19 years, and absolute fossil consumption fell from ~15M to ~10.4M GWh — confirming real displacement. (This is the share of all available energy. The EU's official figure, 25.2% in 2024, is measured against final consumption only.)
+EU renewable share nearly tripled from 7.2% to 19.8% over 19 years, and absolute fossil consumption fell from ~15M to ~10.4M GWh. (This is the share of all available energy. The EU's official figure, 25.2% in 2024, is measured against final consumption only.) Not all of the fossil drop is renewables replacing fossil fuels: total energy use also fell, by 3.7M GWh, while renewables added 1.7M GWh and nuclear lost 1.0M GWh. With 2005's energy use, the 2024 share would be 16.0%.
 
 However, EU import dependency only fell from 57.8% to 57.3% (-0.5pp) over the same period. (This is the EU-wide rate: total net imports divided by total gross available energy.) Import dependency is shaped by far more than renewable share alone — domestic fossil production, nuclear policy, total demand, and trade patterns all move it. Several countries that built renewables aggressively also closed nuclear plants, pushing dependency in the opposite direction.
 
@@ -72,7 +72,7 @@ Additional findings:
 - **Germany** — completed nuclear phaseout by 2024 but energy dependency *rose* to 110.1 (index: 2005=100) even though renewables grew 2.8×
 - **Did renewables replace German nuclear?** It depends on how nuclear is counted. In primary energy, which counts reactor heat, renewables fell ~0.11M GWh short by 2024. Measured as electricity, they more than covered it: +0.22M GWh against −0.16M GWh.
 - **Estonia** led EU renewable growth (+33.1pp), **Malta** lagged (+1.8pp). This counts energy where it is produced, including exports; counting what is available for use in each country, Denmark leads (+28.4pp)
-- Post-2015 divergence: renewable YoY growth accelerated while fossil YoY consistently declined
+- Renewable production kept growing after 2015, but more slowly: 3.1% a year on average in 2016–2024, against 5.5% in 2006–2015. Fossil use fell in most of those later years, but rose in 2016, 2017 and 2021
 
 ## How to Run
 
@@ -100,7 +100,7 @@ The enrichment is validated with seven sanity checks before being stored: price 
 
 ### Panel Regression (notebook 06)
 
-The final notebook uses the enriched panel to explain *why* some countries transition faster. A regularised linear model — country fixed effects (26 dummies, Austria as reference) plus three continuous predictors — is evaluated with expanding-window cross-validation: each fold trains on all years up to *t* and tests on *t+1*, avoiding any leakage of future data.
+The final notebook uses the enriched panel to look at what goes together with a higher renewable share. Every country gets the same time trend, so it does not explain why some countries move faster than others. A regularised linear model — country fixed effects (26 dummies, Austria as reference) plus three continuous predictors — is evaluated with expanding-window cross-validation: each fold trains on all years up to *t* and tests on *t+1*, avoiding any leakage of future data.
 
 Key findings:
 - **Persistence is a hard baseline** — renewable share shifts by only about 1.2 pp per year per country, so "same as last year" (MAE 1.2 pp) beats both Ridge (2.1 pp) and Lasso (2.6 pp). The model describes differences between countries; it is not a better forecaster.
