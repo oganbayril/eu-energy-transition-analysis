@@ -8,6 +8,17 @@ import streamlit as st
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
+# Streamlit Cloud swaps in new files without restarting the server. If nobody has the
+# page open at that moment, Python keeps the old utils modules in memory, and this file
+# can crash against them. So forget them whenever a file has changed.
+files = [*project_root.glob('utils/*.py'), *project_root.glob('database/energy.db')]
+version = tuple(sorted((str(file), file.stat().st_mtime_ns) for file in files))
+if getattr(sys.modules.get('utils'), 'version', None) != version:
+    for name in [name for name in sys.modules if name.split('.')[0] == 'utils']:
+        sys.modules.pop(name, None)
+    import utils
+    utils.version = version
+
 from utils.charts import (
     chart_yoy_renewable_growth,
     chart_yoy_fossil_vs_renewable,
@@ -108,8 +119,8 @@ st.markdown(
 )
 
 # ── Data loading (cached) ─────────────────────────────────────────────────────
-@st.cache_data
-def load_all():
+@st.cache_data(max_entries=1)
+def load_all(version):  # a new version means new files, so the data is read again
     with closing(queries.connect()) as conn:
         return {
             'yoy':       queries.yoy_changes(conn),
@@ -121,7 +132,7 @@ def load_all():
 
 
 try:
-    data = load_all()
+    data = load_all(version)
 except FileNotFoundError as error:
     st.error(str(error))
     st.stop()
