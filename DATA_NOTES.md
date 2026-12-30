@@ -139,7 +139,8 @@ imported. Closing reactors raises the dependency rate partly for this reason.
 ### L3. Estonia's fossil use is mostly missing
 Oil shale is a separate Eurostat category and is not in the download. It was
 48.6% of Estonia's energy in 2024 *(live check)*. In the data, 55% of Estonia's
-energy that year is neither renewable, nuclear nor in the three fossil groups.
+energy that year is neither renewable, nuclear nor in the three fossil groups
+(renewables counted as available in the country, see L1).
 
 For the EU as a whole the effect is small: oil shale was 0.16% and peat 0.05%
 *(live check)*. No chart shows Estonia's fossil use on its own.
@@ -147,8 +148,8 @@ For the EU as a whole the effect is small: oil shale was 0.16% and peat 0.05%
 ### L4. The newest year changes after it is published
 Until 2026-12-29 the project used Eurostat's data of 2026-03-06. In the update of
 2026-12-17, 101 of 540 country totals for gross available energy were different by
-more than 0.01%, mostly in recent years and none before 2010. Six changed by more
-than 1%:
+more than 0.01%: none before 2010, 4 to 8 a year from 2010 to 2022, 13 in 2023 and
+21 in 2024. Six changed by more than 1%, all from 2022 on:
 
 | Country and year | Revision |
 |---|---|
@@ -203,6 +204,6 @@ complete, shares lie between 0 and 100%, `country_panel` matches the energy
 tables, EU dependency is weighted, and the Power BI files are up to date.
 
 **C3. Error found and corrected on 2026-12-23.** Notebook 05 had divided
-renewable production by the available energy of renewables only, so nearly every
-country was close to 100% (average 98%, instead of 16.5%). All results in
-notebook 06 were recalculated. C2 now guards against this.
+renewable production by the available energy of renewables only, so the shares were
+far too high: 64% to 144% by country, 98% on average instead of 16.5%. All results
+in notebook 06 were recalculated. C2 now guards against this.

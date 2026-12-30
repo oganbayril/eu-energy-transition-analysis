@@ -3,7 +3,7 @@ Download the energy balances (nrg_bal_c) from the Eurostat API into data/raw/.
 The files keep the layout of a Eurostat Data Browser export, which notebook 01 expects.
 
 After running this, run in order: notebook 01, data/generate_powerbi_csvs.py, notebook 05,
-then the other notebooks. Numbers written in text (README, app, notebooks) need checking by hand.
+then the other notebooks. Numbers written in text (README, web page, notebooks) need checking by hand.
 """
 import sys
 from datetime import datetime
