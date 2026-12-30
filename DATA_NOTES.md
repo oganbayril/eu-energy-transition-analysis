@@ -44,14 +44,14 @@ against gross final consumption (`nrg_ind_ren`). The official figure is higher
 | This project | 7.16% | 13.51% | 17.43% | 19.76% |
 | Official | 10.18% | 17.82% | 23.00% | 25.24% |
 
-Never compare the project's figure with EU targets. The app and README show the
+Never compare the project's figure with EU targets. The web page and README show the
 official 2024 figure next to it. See L1 for what using
 production does to individual countries.
 
 ### D2. EU dependency is weighted by energy
 `(total imports - total exports) / total gross available energy * 100`, summed
 over all 27 countries first. A simple average of the country rates would count
-Malta as much as Germany. It gives 57.45% (2005) and 55.95% (2024), against
+Malta as much as Germany. It gives 57.45% (2005) and 55.96% (2024), against
 57.82% and 56.77% weighted, so it overstates the fall: -1.5 instead of -1.1
 points. The project used the simple average until 2026-12-23.
 
@@ -112,7 +112,7 @@ The EU figure barely changes, but the rankings do:
 - **Most growth since 2005:** Estonia (+33.1 points) as used here; Denmark
   (+28.2) with the alternative, ahead of Estonia (+25.4).
 
-The project keeps the production view, and the app, README and notebooks say so
+The project keeps the production view, and the web page, README and notebooks say so
 next to the affected claims.
 
 ### L2. Nuclear is counted as heat, wind and solar as electricity
@@ -130,7 +130,7 @@ Change from 2005 to 2024:
 
 In electricity, renewables were ahead in every year from 2006 to 2024. Source:
 `nrg_bal_c`, `nrg_bal=GEP` (gross electricity production), `siec=RA000` and
-`N900H`. These figures are not in the database; the app, README and notebook 03
+`N900H`. These figures are not in the database; the web page, README and notebook 03
 quote them next to the chart.
 
 Nuclear heat also counts as domestic production, even though the uranium is

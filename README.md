@@ -4,8 +4,8 @@ An end-to-end data analysis and machine learning project examining the EU's ener
 
 ## Dashboards
 
-**Streamlit** — [Live App](https://oganbayril-eu-energy-transition-analysis-dashboardapp-stset4.streamlit.app/)
-Interactive web dashboard with time series analysis, country archetypes, and rolling averages.
+**Web page** — [eu-energy-transition.oganbayril.com](https://eu-energy-transition.oganbayril.com/)
+Interactive charts with time series analysis, country archetypes, and rolling averages, as a static page that needs no server-side code.
 
 **Power BI** — `dashboard/eu-energy-transition-analysis.pbix`
 5-page BI dashboard with dynamic DAX measures, synchronized slicers, and conditional formatting. It opens in Power BI Desktop. **Refresh** reads the CSV files in `data/powerbi/` from this repo's `main` branch on GitHub, so it works on any computer (choose "Anonymous" if asked how to connect).
@@ -14,7 +14,6 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 
 ```
 ├── dashboard/
-│   ├── app.py                        # Streamlit app
 │   └── eu-energy-transition-analysis.pbix  # Power BI dashboard
 ├── data/
 │   ├── raw/                          # Source CSVs (Eurostat)
@@ -31,13 +30,17 @@ Interactive web dashboard with time series analysis, country archetypes, and rol
 │   ├── 04_forecasting.ipynb          # ML forecasting (train/test, baselines, evaluation)
 │   ├── 05_data_enrichment.ipynb      # Eurostat API: GDP & electricity price panel
 │   └── 06_modeling.ipynb             # Panel regression, Ridge/Lasso, expanding-window CV
-├── tests/                            # Data, dashboard and notebook checks
-└── utils/                            # Shared utility functions
+├── page/                             # Source of the web page: text, styles, scripts
+├── site/                             # The built page, exactly as it is online
+├── deploy/                           # Uploads site/ to the server
+├── tests/                            # Data, web page and notebook checks
+├── utils/                            # Shared utility functions
+└── build_site.py                     # Builds site/ from the database, the chart code and page/
 ```
 
 ## Dashboards Overview
 
-### Streamlit (6 tabs)
+### Web page (6 topics)
 - **Year-over-Year** — EU renewable and fossil YoY % change (bar charts)
 - **Rolling Averages** — 3-year rolling average for dependency and renewable share across four country archetypes
 - **Germany: Phaseout** — Indexed energy mix showing nuclear phaseout in context (2005=100)
@@ -83,8 +86,11 @@ This project uses [uv](https://github.com/astral-sh/uv) for dependency managemen
 # Install dependencies
 uv sync
 
-# Run Streamlit app
-uv run streamlit run dashboard/app.py
+# Open the web page locally, at http://localhost:8000
+uv run python -m http.server -d site
+
+# Build it again after changing the data, page/ or utils/
+uv run python build_site.py
 
 # Refresh the raw energy data from Eurostat (what to run next is listed in the script)
 uv run python data/download_energy_data.py
@@ -92,8 +98,13 @@ uv run python data/download_energy_data.py
 # Regenerate Power BI CSVs (once they are on main, refresh the .pbix and save it)
 uv run python data/generate_powerbi_csvs.py
 
-# Run the checks (also run on GitHub for every pull request)
+# Run the checks (also run on GitHub for every pull request, except
+# tests/test_browser.py, which opens the page in Edge or Chrome)
 uv run pytest
+
+# Put the page online (with access to the server)
+bash deploy/upload.sh --check   # only list what differs
+bash deploy/upload.sh
 ```
 
 ### Data Enrichment (notebook 05)
@@ -123,8 +134,8 @@ Definitions, decisions and known data issues: [DATA_NOTES.md](DATA_NOTES.md).
 
 ## Tech Stack
 
-**Languages:** Python, SQL, DAX
+**Languages:** Python, SQL, DAX, HTML, CSS, JavaScript
 
-**Libraries:** Pandas, Plotly, Matplotlib, Streamlit, scikit-learn, Requests, SQLite3
+**Libraries:** Pandas, Plotly, Matplotlib, scikit-learn, Requests, SQLite3
 
 **Tools:** Power BI Desktop, Jupyter, uv

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+__SHARE_TAGS__
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>__EARLY_THEME__</script>
+<script src="__PLOTLY__" defer></script>
+<style>
+__CSS__
+</style>
+<noscript><style>[hidden] { display: block; } .topics, .charts { display: none; }</style></noscript>
+</head>
+<body>
+<main>
+<header>
+<h1>__TITLE__</h1>
+<div class="segmented" role="group" aria-label="Colour theme">
+  <button type="button" data-theme-button="system" aria-pressed="true">System</button>
+  <button type="button" data-theme-button="light" aria-pressed="false">Light</button>
+  <button type="button" data-theme-button="dark" aria-pressed="false">Dark</button>
+</div>
+</header>
+
+<p>Exploring how the European Union's energy mix has shifted between 2005 and 2024
+using Eurostat data across 27 member states.
+Data source: <a href="https://ec.europa.eu/eurostat">Eurostat</a>.</p>
+
+<h2>Quick Stats</h2>
+<dl class="stats">
+__STATS__
+</dl>
+<p class="caption">The renewable share is the share of all energy available in the EU. The EU's official figure (25.2% in 2024)
+is higher because it is measured against final energy consumption only.</p>
+
+<h2>Interactive Charts</h2>
+<p>Choose a topic. Hover over a chart (or tap it) to see the exact values, and click a name in a legend to hide or show it.</p>
+<div class="segmented topics" role="group" aria-label="Topic">
+  <button type="button" data-topic-button="yoy" aria-pressed="true">Year-over-Year</button>
+  <button type="button" data-topic-button="rolling" aria-pressed="false">Rolling Averages</button>
+  <button type="button" data-topic-button="phaseout" aria-pressed="false">Germany: Phaseout</button>
+  <button type="button" data-topic-button="gap" aria-pressed="false">Germany: The Gap</button>
+  <button type="button" data-topic-button="archetypes" aria-pressed="false">Country Archetypes</button>
+  <button type="button" data-topic-button="reality" aria-pressed="false">Reality Check</button>
+</div>
+<noscript><p>The charts need JavaScript. The rest of the page works without it.</p></noscript>
+
+<section id="topic-yoy">
+<h3>Year-over-Year Changes</h3>
+<p>EU renewable production grew in 16 of 19 years.
+The only contractions were 2011 (−2.0%), 2014 (−0.1%), and 2022 (−0.7%).
+Fossil fuel consumption has been on a structural decline since 2008.</p>
+<div class="charts">
+__CHART_yoy_renewable__
+__CHART_yoy_comparison__
+</div>
+</section>
+
+<section id="topic-rolling" hidden>
+<h3>Rolling Averages</h3>
+<p>A 3-year rolling average smooths out single-year shocks (COVID 2020, gas crisis 2022)
+to reveal the underlying trend.
+EU dependency peaked at 62.5% during the 2022 energy crisis before partially recovering —
+but even post-crisis it sits only about 1 point below its 2005 level.
+Denmark stands out: its renewable share grew fastest of the four archetypes,
+yet its dependency story is far more complicated than the headline suggests (see Country Archetypes).</p>
+<div class="charts">
+__CHART_rolling_dependency__
+__CHART_rolling_share__
+</div>
+</section>
+
+<section id="topic-phaseout" hidden>
+<h3>Germany: The Nuclear Phaseout in Context</h3>
+<p>All metrics indexed to 2005 = 100, so they can be compared on the same scale.
+Nuclear reached zero by 2024, renewables grew to ~2.9× their 2005 level,
+fossil fuel use declined to ~70% — yet the dependency rate ended 10% <em>above</em> 2005,
+so Germany is more reliant on imports than it was at the start.</p>
+<div class="charts">
+__CHART_germany_indexed__
+</div>
+</section>
+
+<section id="topic-gap" hidden>
+<h3>Germany: Did Renewables Cover the Nuclear Gap?</h3>
+<p>Cumulative change from the 2005 baseline.
+Renewable gains exceeded nuclear losses in most years, but the gap reopened in 2022–2024
+as the final reactors shut down. By 2024: +0.39M GWh renewable gain vs −0.49M GWh nuclear loss.</p>
+<p class="note"><strong>Measured as electricity, the answer is yes.</strong> This chart uses primary energy, which counts nuclear as the heat
+a reactor produces, about three times the electricity that comes out. Wind and solar are counted as electricity.
+Comparing electricity only, renewables had gained 0.22M GWh by 2024 while nuclear had lost 0.16M GWh,
+and renewables were ahead in every year since 2006.</p>
+<div class="charts">
+__CHART_germany_gap__
+</div>
+</section>
+
+<section id="topic-archetypes" hidden>
+<h3>Four Country Archetypes</h3>
+<p>Germany (nuclear phaseout), France (nuclear retained),
+Italy (no nuclear since 1990), Denmark (wind pioneer).
+France's EU rank by renewable share declined from 14th in 2005 to 19th in 2024, after falling as low as 21st,
+as other countries built out renewables while France held steady.</p>
+<p class="note"><strong>The Denmark paradox.</strong> Denmark is Europe's most celebrated wind success story —
+and the renewable share chart confirms it grew fastest of these four countries.
+But look at the dependency chart: Denmark flipped from −51% in 2005 (a massive net <em>exporter</em>)
+to +39% in 2024 (a net <em>importer</em>) — an 89 percentage point reversal.
+The driver is the decline of North Sea oil and gas production: Denmark once exported enormous
+quantities of fossil energy, and as those reserves depleted, net export position collapsed.
+Wind couldn't offset this directly — electricity and oil/gas serve partly different end uses
+(transport, heating, export revenue). The lesson: a country can lead on renewable electricity
+and still become more import-dependent if its legacy fossil exports disappear underneath it.</p>
+<div class="charts">
+__CHART_archetype_share__
+__CHART_archetype_dependency__
+__CHART_archetype_rank__
+</div>
+</section>
+
+<section id="topic-reality" hidden>
+<h3>EU Green Energy Reality Check</h3>
+<p>The EU nearly tripled its renewable share from 7.2% to 19.8% of all available energy over 19 years
+(the EU's official figure, 25.2%, is measured against final consumption only) —
+and absolute fossil consumption fell from ~15M to ~10.4M GWh.
+Total energy use also fell, by 3.5M GWh, so not all of that drop is renewables replacing fossil fuels.
+But look at both charts below together: while renewable share climbed steadily,
+EU import dependency went from 57.8% in 2005 to 56.8% in 2024 —
+a reduction of only about <strong>1 percentage point</strong> after nearly two decades of investment.
+Import dependency is shaped by far more than renewable share alone —
+domestic fossil production, nuclear policy, total demand, and trade patterns all move it.
+Several countries that built renewables aggressively also closed nuclear plants over the same period,
+which pushed dependency in the opposite direction.
+What the data can say: renewables grew substantially and fossil consumption fell in real terms.
+What it cannot say: whether a different mix of investments would have reduced dependency more significantly.</p>
+<div class="charts">
+__CHART_eu_share__
+__CHART_eu_dependency__
+</div>
+<div class="charts">
+__CHART_fossil_absolute__
+</div>
+<p><strong>Who actually moved?</strong> Estonia (+33pp) and Latvia (+32pp) lead the EU scorecard —
+Baltic states, not the large western economies that dominate the policy narrative.
+Germany ranks 9th despite being the most discussed case.
+The ranking counts renewable energy where it is produced, including exports.
+Counting what is available for use in each country instead, Denmark leads (+28pp), ahead of Estonia (+25pp).</p>
+<div class="charts">
+__CHART_scorecard__
+</div>
+</section>
+</main>
+
+<footer>
+<p>Data: Eurostat | Analysis: 2005-2024<br>
+<a href="https://github.com/oganbayril/eu-energy-transition-analysis">View on GitHub</a>
+for detailed methodology, Jupyter notebooks and the Power BI dashboard</p>
+<p><a href="https://oganbayril.com/projects">Part of oganbayril.com</a></p>
+</footer>
+<script type="application/json" id="chart-data">__CHART_DATA__</script>
+<script>__SCRIPT__</script>
+</body>
+</html>

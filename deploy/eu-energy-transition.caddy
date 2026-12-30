@@ -1,0 +1,30 @@
+# eu-energy-transition: static site served from /srv/eu-energy-transition.
+# Install with vps-infra's add-site (it replaces __DOMAIN__):
+#   add-site eu-energy-transition /root/eu-energy-transition.caddy eu-energy-transition.oganbayril.com
+# DNS: Cloudflare A record, DNS only (not proxied). Caddy gets and renews the
+# TLS certificate itself. Based on vps-infra's templates/static.caddy, plus the
+# frame-ancestors header.
+
+__DOMAIN__ {
+	root * /srv/eu-energy-transition
+	file_server
+	encode zstd gzip
+
+	header {
+		# HSTS for this host only: no includeSubDomains, no preload.
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "no-referrer"
+		# The page carries its full Content-Security-Policy in a <meta> tag
+		# (written by build_site.py). frame-ancestors only works as a header,
+		# so it is set here; browsers enforce both policies.
+		Content-Security-Policy "frame-ancestors 'none'"
+		-Server
+	}
+
+	log {
+		output file /var/log/caddy/eu-energy-transition.log
+		format json
+	}
+}

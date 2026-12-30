@@ -10,15 +10,16 @@ dependencies = [
     "nbconvert>=7.17.2",
     "nbformat>=5.10.4",
     "pandas>=3.0.1",
+    "pillow>=12",
     "plotly>=6.7.0",
     "requests>=2.32.0",
     "scikit-learn>=1.9.0",
     "seaborn>=0.13.2",
-    "streamlit>=1.56.0",
 ]
 
 [dependency-groups]
 dev = [
+    "choreographer>=1.3",
     "pytest>=9.2.0",
 ]
 

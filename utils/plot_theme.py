@@ -1,15 +1,13 @@
-"""Shared chart look for the dashboard (portfolio theme, light and dark).
+"""Shared chart look for the web page (portfolio theme, light and dark).
 
 Colours come only from data_palette.py (copied unchanged from the
 typical-vs-average repo). Fonts: Inter for text, Fraunces for titles; the
-browser gets them from the app's self-hosted @font-face rules
-(.streamlit/config.toml).
+browser gets them from site/fonts (page/page.css).
 """
 import plotly.graph_objects as go
 
 from . import data_palette as dp
 
-THEMES = dp.THEMES
 TEXT_FONT = "Inter, sans-serif"
 TITLE_FONT = "Fraunces, serif"
 
@@ -55,12 +53,7 @@ def rgba(hex_colour, alpha):
 
 
 def page_layout(theme="light"):
-    """Background and text, set on each figure as well as in the template.
-
-    Streamlit's chart wrapper fills paper_bgcolor, plot_bgcolor and font from
-    the page's *current* theme whenever the figure leaves them unset (a
-    template value does not count).
-    """
+    """Background and text, set on each figure as well as in the template."""
     t = dp.TOKENS[theme]
     return dict(
         paper_bgcolor=t["paper"],
@@ -113,44 +106,39 @@ def styled(fig, theme="light"):
     return fig
 
 
-# --- phones (about 480px wide or less) ---------------------------------------------
+# --- the web page ------------------------------------------------------------------
 
-def _wrap_title(text):
-    """Break a one-line title at the space nearest its middle (same words, two lines)."""
-    if not text or "<br>" in text or " " not in text:
-        return text
-    middle = len(text) / 2
-    cut = min((i for i, ch in enumerate(text) if ch == " "), key=lambda i: abs(i - middle))
-    return text[:cut] + "<br>" + text[cut + 1:]
+TOOLBAR = 36  # pixels above the plot, for Plotly's toolbar
 
 
-def phone_layout(fig):
-    """Copy of a chart laid out for phones: the title wraps onto two lines at a
-    smaller size, and the legend runs horizontally under the plot. Data and
-    hover are untouched."""
+def _outside_labels(fig):
+    """Bar labels drawn outside the bars (the scorecard) need room on the right."""
+    return any(getattr(tr, "textposition", None) == "outside" for tr in fig.data)
+
+
+def _has_legend(fig):
+    return fig.layout.showlegend is not False and len(fig.data) > 1
+
+
+def wide_layout(fig):
+    """Copy of a chart laid out for the web page: without its title, which is text
+    on the page there, and as high as the page makes it (page/page.css)."""
     fig = go.Figure(fig)
-    has_legend = fig.layout.showlegend is not False and len(fig.data) > 1
-    # Bar labels drawn outside the bars (the scorecard) need room on the right.
-    outside_labels = any(getattr(tr, "textposition", None) == "outside" for tr in fig.data)
     fig.update_layout(
-        # The title starts below a 36px strip that Streamlit's chart toolbar covers.
-        title=dict(text=_wrap_title(fig.layout.title.text), font=dict(size=16), x=0.02,
-                   y=1, yanchor="top", yref="container", pad=dict(t=36)),
-        margin=dict(t=112, r=(60 if outside_labels else 8), b=(96 if has_legend else 40)),
-        # Legend at the foot of the chart, clear of the x-axis years.
-        legend=dict(orientation="h", x=0, xanchor="left", y=0, yanchor="bottom", yref="container"),
+        title=None, height=None,
+        # The left side grows to fit the labels (automargin). The legend stands
+        # between the toolbar and the plot.
+        margin=dict(l=8, r=(60 if _outside_labels(fig) else 16), t=TOOLBAR + (28 if _has_legend(fig) else 0), b=40),
     )
     return fig
 
 
-def variants(build, *args, chart):
-    """The four versions of one chart (light/dark x wide/phone), each tagged in
-    layout.meta so the page's theme watcher can swap between them in place."""
-    out = {}
-    for theme in THEMES:
-        wide = build(*args, theme=theme)
-        for size, fig in (("wide", wide), ("phone", phone_layout(wide))):
-            key = f"{theme}_{size}"
-            fig.update_layout(meta=dict(chart=chart, variant=key), uirevision=chart)
-            out[key] = fig
-    return out
+def phone_layout(fig):
+    """The same for narrow windows (600px or less, see page/page.js): the legend runs along the
+    foot of the chart, clear of the x-axis years. Data and hover are untouched."""
+    fig = wide_layout(fig)
+    fig.update_layout(
+        margin=dict(r=(60 if _outside_labels(fig) else 8), t=TOOLBAR, b=(96 if _has_legend(fig) else 40)),
+        legend=dict(orientation="h", x=0, xanchor="left", y=0, yanchor="bottom", yref="container"),
+    )
+    return fig

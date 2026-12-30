@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Always LF: uploads compare these files byte by byte, and the server's shell cannot run CRLF scripts.
+/site/** text=auto eol=lf
+/page/** text=auto eol=lf
+/deploy/** text eol=lf
+/site/plotly-basic-*.min.js linguist-vendored
