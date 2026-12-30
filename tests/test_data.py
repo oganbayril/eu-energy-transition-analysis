@@ -45,7 +45,7 @@ def test_renewable_shares_are_percentages(rates):
 
 
 def test_country_panel_matches_the_energy_tables(conn, rates):
-    """Notebook 05 once divided by renewable energy only, so every share was near 100%."""
+    """Notebook 05 once divided by renewable energy only, so shares averaged 98%."""
     panel = pd.read_sql("SELECT * FROM country_panel", conn).set_index(["year", "country"])
     assert panel.index.is_unique
     assert panel.notna().all().all()
