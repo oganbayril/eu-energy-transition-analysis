@@ -51,7 +51,7 @@ production does to individual countries.
 ### D2. EU dependency is weighted by energy
 `(total imports - total exports) / total gross available energy * 100`, summed
 over all 27 countries first. A simple average of the country rates would count
-Malta as much as Germany. It gives 57.45% (2005) and 55.95% (2024), against
+Malta as much as Germany. It gives 57.45% (2005) and 55.96% (2024), against
 57.82% and 56.77% weighted, so it overstates the fall: -1.5 instead of -1.1
 points. The project used the simple average until 2026-12-23.
 

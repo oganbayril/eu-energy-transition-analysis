@@ -90,13 +90,14 @@ def country_trends(conn):
     """Rates for all 27 countries, with a 3-year rolling share and the EU rank by share."""
     return pd.read_sql(f"""
         WITH {_BASE},
-        rates AS (SELECT year, country, {_RATES} FROM base)
+        rates AS (SELECT year, country, renewable / total AS exact_share, {_RATES} FROM base)
         SELECT year, country, renewable_share,
             ROUND(AVG(renewable_share) OVER (
                 PARTITION BY country ORDER BY year ROWS BETWEEN 2 PRECEDING AND CURRENT ROW
             ), 2) AS rolling_share,
             dependency_rate,
-            RANK() OVER (PARTITION BY year ORDER BY renewable_share DESC) AS rank
+            -- Not by the rounded share: Romania and Italy would share a place in 2021.
+            RANK() OVER (PARTITION BY year ORDER BY exact_share DESC) AS rank
         FROM rates ORDER BY country, year
     """, conn)
 

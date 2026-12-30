@@ -43,6 +43,13 @@ def test_notebook_03_agrees_with_the_shared_queries(conn):
         pd.testing.assert_frame_equal(pd.read_sql(query, conn), shared.reset_index(drop=True), atol=0.011, rtol=0)
 
 
+def test_ranks_come_from_the_exact_shares(conn):
+    """Shares rounded to two decimals once put Italy level with Romania in 2021 (10th instead of 11th)."""
+    ranks = queries.country_trends(conn).set_index(["year", "country"])["rank"]
+    assert ranks[2021, "Italy"] == ranks[2021, "Romania"] + 1 == 11
+    assert not ranks.reset_index().duplicated(["year", "rank"]).any()
+
+
 def test_missing_database_gives_a_clear_error(tmp_path):
     missing = tmp_path / "energy.db"
     with pytest.raises(FileNotFoundError, match="01_cleaning"):
