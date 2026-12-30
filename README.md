@@ -1,6 +1,6 @@
 # EU Energy Transition Analysis (2005–2024)
 
-An end-to-end data analysis and machine learning project examining the EU's energy transition over two decades — from exploratory analysis of 27 member states to a regularised panel regression that quantifies what drives each country's renewable share.
+An end-to-end data analysis and machine learning project examining the EU's energy transition over two decades — from exploratory analysis of 27 member states to a regularised panel regression that shows what goes together with a higher renewable share.
 
 ## Dashboards
 
@@ -107,7 +107,7 @@ The enrichment is validated with seven sanity checks before being stored: price 
 The final notebook uses the enriched panel to look at what goes together with a higher renewable share. Every country gets the same time trend, so it does not explain why some countries move faster than others. A regularised linear model — country fixed effects (26 dummies, Austria as reference) plus three continuous predictors — is evaluated with expanding-window cross-validation: each fold trains on all years up to *t* and tests on *t+1*, avoiding any leakage of future data.
 
 Key findings:
-- **Persistence is a hard baseline** — renewable share shifts by only about 1.2 pp per year per country, so "same as last year" (MAE 1.2 pp) beats both Ridge (2.1 pp) and Lasso (2.6 pp). The model describes differences between countries; it is not a better forecaster.
+- **Persistence is a hard baseline** — renewable share shifts by only about 1.2 pp per year per country, so "same as last year" (MAE 1.2 pp) beats both Ridge (2.1 pp) and Lasso (2.6 pp). The model shows what goes together with a higher share within a country over time. It is not a better forecaster, and it does not explain why countries differ: the country dummies absorb those differences.
 - **Time trend (+3.2 pp per SD, roughly +0.6 pp per year)** — the largest of the three continuous predictors: most of the growth is a steady rise shared across the EU.
 - **Electricity price (+1.7 pp per SD, about €0.065/kWh)** — higher household prices go together with higher renewable shares. This is an association; the model does not show which causes which.
 - **GDP per capita (−0.8 pp per SD)** — a weak effect that Lasso drops entirely, the only one of 29 features it removes. Once country and time are accounted for, GDP adds little. GDP is in current prices, so it also carries inflation.
