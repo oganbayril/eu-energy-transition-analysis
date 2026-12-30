@@ -17,8 +17,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          # GitHub only lets a pull request be merged after checks with exactly these names.
+          # The browser tests are run on the owner's computer, before each upload.
           - name: Data and app
-            tests: tests/test_data.py tests/test_queries.py tests/test_app.py
+            tests: tests/test_data.py tests/test_queries.py tests/test_site.py
           - name: Notebooks
             tests: tests/test_notebooks.py
     steps:

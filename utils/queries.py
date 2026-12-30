@@ -1,4 +1,4 @@
-"""The SQL behind the dashboard, the Power BI files and notebooks 04 and 05.
+"""The SQL behind the web page, the Power BI files and notebooks 04 and 05.
 
 Each function takes a database connection and returns a DataFrame. Definitions:
 
